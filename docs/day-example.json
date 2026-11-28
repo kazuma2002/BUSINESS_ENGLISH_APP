@@ -1,0 +1,118 @@
+{
+ "day": 88,
+ "date": "2026-11-28",
+ "scenes": [
+  {
+   "title": "相手を楽にする一言（気軽に質問していいと伝える・Day 19とは別表現）",
+   "channel": "Teams",
+   "setting": "グループ会社の新任担当Priyaに、来週から使う申請ワークフローを引き継いだ。遠慮して質問を溜めないよう、Teamsで声をかけたい。",
+   "dialogue": {
+    "kind": "chat",
+    "learner": "Ken",
+    "lines": [
+     { "who": "Ken", "text": "Hi Priya, just checking in after yesterday's handover." },
+     { "who": "Priya", "text": "Hi Ken! Thanks, the walkthrough was really helpful." },
+     { "who": "Ken", "text": "Glad to hear it. **There's no such thing as a silly question** with this tool, honestly." },
+     { "who": "Priya", "text": "That's reassuring. Some of the approval rules still feel a bit confusing." },
+     { "who": "Ken", "text": "Totally normal. **If something doesn't look right, run it by me** before you submit." },
+     { "who": "Priya", "text": "Will do. Is it OK to message you here, or should I email?" },
+     { "who": "Ken", "text": "Here is perfect. **Could you elaborate on** which rules are confusing, by the way?" },
+     { "who": "Priya", "text": "Mainly the ones for purchases over the budget threshold." },
+     { "who": "Ken", "text": "Got it. I'll send you the decision table later today." },
+     { "who": "Priya", "text": "Perfect, that would help a lot." },
+     { "who": "Ken", "text": "No problem. Good luck with your first requests!" },
+     { "who": "Priya", "text": "Thanks, Ken!" }
+    ]
+   },
+   "items": [
+    { "ja": "このツールについては、くだらない質問なんてないと伝える", "frame": "There's no such thing as a silly question (when it comes to ___).", "review": false,
+      "tone": "遠慮を外す定番の一言。チャット・口頭向けで、メールでは No question is too small に寄せる。",
+      "examples": ["There's no such thing as a silly question here, so just ask.", "When it comes to the new process, there is no such thing as a silly question."],
+      "subs": ["the new portal", "access requests", "the migration"] },
+    { "ja": "おかしいと思ったら提出前に一度見せてほしいと頼む", "frame": "If something doesn't look right, run it by me (before ___).", "review": false,
+      "tone": "相手の判断を尊重しつつ、事前相談の窓口を開く。上下関係を感じさせにくい。",
+      "examples": ["If something doesn't look right, just run it by me.", "If anything in the report does not look right, please run it by me before sending it out."],
+      "subs": ["you submit", "it goes to the client", "the cut-over"] },
+    { "ja": "どのルールがわかりにくいか、もう少し詳しく教えてほしいと頼む", "frame": "Could you elaborate (a little) on ___?", "review": true,
+      "tone": "詳しい説明を求める丁寧な型。口頭では Could you say a bit more about ___? に下げる。",
+      "examples": ["Could you elaborate a little on the error you saw?", "Could you elaborate on the scope of the second phase?"],
+      "subs": ["the timeline", "the root cause", "the pricing model"] }
+   ]
+  },
+  {
+   "title": "依頼（ベンダーに見積もりの内訳を頼む）",
+   "channel": "Outlook",
+   "setting": "ベンダーから届いた保守費用の見積もりが一式表示だった。社内説明のため、内訳を丁寧にメールで依頼したい。",
+   "dialogue": {
+    "kind": "mail",
+    "learner": "Ken Sato",
+    "mails": [
+     { "from": "Ken Sato", "to": "Daniel Lee", "subject": "Maintenance quote – breakdown request",
+       "body": "Hi Daniel,\n\nThank you for sending over the maintenance quote.\n\n**Would you be able to share a breakdown of** the annual fee by service item? **We'll need this for** our internal budget review next week.\n\n**It would be ideal to receive it by** Wednesday, if possible.\n\nBest regards,\nKen" },
+     { "from": "Daniel Lee", "to": "Ken Sato", "subject": "RE: Maintenance quote – breakdown request",
+       "body": "Hi Ken,\n\nOf course. I'll prepare the breakdown and send it to you by Tuesday.\n\nBest,\nDaniel" }
+    ]
+   },
+   "items": [
+    { "ja": "年額費用の内訳を出してもらえるか丁寧に頼む", "frame": "Would you be able to share a breakdown of ___ (by ___)?", "review": false,
+      "tone": "内訳を求める丁寧な型。チャットでは Can you break down ___? に縮める。",
+      "examples": ["Can you share a breakdown of the costs?", "Would you be able to share a breakdown of the license fees by region?"],
+      "subs": ["the effort estimate", "the one-off costs", "the headcount"] },
+    { "ja": "来週の社内予算レビューで必要だと理由を添える", "frame": "We'll need this for ___.", "review": false,
+      "tone": "依頼の目的を一言で示し、相手が優先度を判断しやすくする。",
+      "examples": ["We'll need this for the steering meeting.", "We will need this for our quarterly report to headquarters."],
+      "subs": ["the audit", "the board pack", "the kickoff"] },
+    { "ja": "できれば水曜までにもらえると理想的だと伝える", "frame": "It would be ideal to receive ___ by ___.", "review": false,
+      "tone": "期限を希望として柔らかく示す。強く求めるなら We'll need ___ by ___ at the latest. を使う。",
+      "examples": ["Ideally we'd get it by Friday.", "It would be ideal to receive the final version by the end of the month."],
+      "subs": ["the revised quote", "your comments", "the signed form"] }
+   ]
+  },
+  {
+   "title": "会議の入り（画面共有して説明に入る・Day 36とは別表現）",
+   "channel": "会議",
+   "setting": "週次の定例で、移行計画の資料を画面共有して説明を始めたい。相手側の表示も確認する。",
+   "dialogue": {
+    "kind": "chat",
+    "learner": "Ken",
+    "lines": [
+     { "who": "Ken", "text": "Shall we get started? **I'm going to share my screen** now." },
+     { "who": "Anna", "text": "Sure, go ahead." },
+     { "who": "Ken", "text": "**Let me know when you can see** the migration plan." },
+     { "who": "Anna", "text": "I can see it now. It's a bit small, though." },
+     { "who": "Ken", "text": "Let me zoom in. Is that better?" },
+     { "who": "Anna", "text": "Much better, thanks." },
+     { "who": "Ken", "text": "**I'll start with** the timeline, then move on to the risks." },
+     { "who": "Anna", "text": "Sounds good." },
+     { "who": "Ken", "text": "So, the cut-over is still planned for mid-January." },
+     { "who": "Anna", "text": "And the rehearsal?" },
+     { "who": "Ken", "text": "Two weeks before that. I'll show the details on the next slide." },
+     { "who": "Anna", "text": "Great, please go on." }
+    ]
+   },
+   "items": [
+    { "ja": "これから画面を共有すると告げる", "frame": "I'm going to share my screen (now).", "review": false,
+      "tone": "共有の直前に一言添える定型。チャットでは Sharing my screen now. で足りる。",
+      "examples": ["I'm going to share my screen, one sec.", "I am going to share my screen to walk you through the figures."],
+      "subs": ["the dashboard", "the draft", "the slides"] },
+    { "ja": "移行計画が見えたら教えてほしいと頼む", "frame": "Let me know when you can see ___.", "review": false,
+      "tone": "相手の表示を確認する気づかいの型。Can everyone see it OK? より相手主導で待てる。",
+      "examples": ["Let me know when you can see it.", "Please let me know when you can see the shared document."],
+      "subs": ["the slide", "the spreadsheet", "my screen"] },
+    { "ja": "まずタイムラインから始めると予告する", "frame": "I'll start with ___, then move on to ___.", "review": false,
+      "tone": "説明の順序を先に示す型。聞き手が全体像をつかみやすくなる。",
+      "examples": ["I'll start with the numbers, then move on to next steps.", "I will start with a short recap, then move on to the open issues."],
+      "subs": ["the background", "the budget", "the demo"] }
+   ]
+  }
+ ],
+ "backfill": [
+  { "expr": "e0001", "tone": "状況確認を求める軽い型。社外にもそのまま使える。",
+    "examples": ["Could you give us a quick update on the test results?", "Could you give us a quick update on the status of the data migration?"],
+    "subs": ["the invoice", "the hiring", "the fix"] },
+  { "expr": "e0002", "tone": "懸念を穏やかに伝える型。a bit で角を取っている。",
+    "examples": ["We're a bit concerned about the timeline for testing.", "We are a bit concerned about the timeline for the second release."],
+    "subs": ["the rollout", "the vendor selection", "the sign-off"] }
+ ],
+ "handoff": "（見本）次回は〜を扱うとよい。"
+}

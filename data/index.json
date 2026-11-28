@@ -1,0 +1,4804 @@
+{
+ "version": 1,
+ "app": "Daily Business English",
+ "latestDay": 87,
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-09-02",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "クライアント・ベンダー管理",
+     "channel": "",
+     "expr": [
+      {
+       "id": "e0001",
+       "review": false
+      },
+      {
+       "id": "e0002",
+       "review": false
+      },
+      {
+       "id": "e0003",
+       "review": false
+      },
+      {
+       "id": "e0004",
+       "review": false
+      },
+      {
+       "id": "e0005",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "date": "2026-09-03",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "親会社・ガバナンス",
+     "channel": "",
+     "expr": [
+      {
+       "id": "e0006",
+       "review": false
+      },
+      {
+       "id": "e0007",
+       "review": false
+      },
+      {
+       "id": "e0008",
+       "review": false
+      },
+      {
+       "id": "e0009",
+       "review": false
+      },
+      {
+       "id": "e0010",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "date": "2026-09-04",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "プレゼン・説明",
+     "channel": "",
+     "expr": [
+      {
+       "id": "e0011",
+       "review": false
+      },
+      {
+       "id": "e0012",
+       "review": false
+      },
+      {
+       "id": "e0013",
+       "review": false
+      },
+      {
+       "id": "e0014",
+       "review": false
+      },
+      {
+       "id": "e0015",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "date": "2026-09-05",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "メール定型",
+     "channel": "",
+     "expr": [
+      {
+       "id": "e0016",
+       "review": false
+      },
+      {
+       "id": "e0017",
+       "review": false
+      },
+      {
+       "id": "e0018",
+       "review": false
+      },
+      {
+       "id": "e0019",
+       "review": false
+      },
+      {
+       "id": "e0020",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "date": "2026-09-07",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "会議進行",
+     "channel": "",
+     "expr": [
+      {
+       "id": "e0021",
+       "review": false
+      },
+      {
+       "id": "e0022",
+       "review": false
+      },
+      {
+       "id": "e0023",
+       "review": false
+      },
+      {
+       "id": "e0024",
+       "review": false
+      },
+      {
+       "id": "e0025",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "date": "2026-09-08",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "交渉・押し返し",
+     "channel": "",
+     "expr": [
+      {
+       "id": "e0026",
+       "review": false
+      },
+      {
+       "id": "e0027",
+       "review": false
+      },
+      {
+       "id": "e0028",
+       "review": false
+      },
+      {
+       "id": "e0029",
+       "review": false
+      },
+      {
+       "id": "e0030",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 8,
+   "date": "2026-09-09",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "クライアント・ベンダー管理",
+     "channel": "",
+     "expr": [
+      {
+       "id": "e0031",
+       "review": false
+      },
+      {
+       "id": "e0032",
+       "review": false
+      },
+      {
+       "id": "e0033",
+       "review": false
+      },
+      {
+       "id": "e0034",
+       "review": false
+      },
+      {
+       "id": "e0035",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 9,
+   "date": "2026-09-10",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "親会社・ガバナンス",
+     "channel": "",
+     "expr": [
+      {
+       "id": "e0036",
+       "review": false
+      },
+      {
+       "id": "e0037",
+       "review": false
+      },
+      {
+       "id": "e0038",
+       "review": false
+      },
+      {
+       "id": "e0039",
+       "review": false
+      },
+      {
+       "id": "e0040",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 10,
+   "date": "2026-09-11",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "プレゼン・説明",
+     "channel": "",
+     "expr": [
+      {
+       "id": "e0041",
+       "review": false
+      },
+      {
+       "id": "e0042",
+       "review": false
+      },
+      {
+       "id": "e0043",
+       "review": false
+      },
+      {
+       "id": "e0044",
+       "review": false
+      },
+      {
+       "id": "e0045",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 11,
+   "date": "2026-09-12",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "メール定型",
+     "channel": "",
+     "expr": [
+      {
+       "id": "e0046",
+       "review": false
+      },
+      {
+       "id": "e0047",
+       "review": false
+      },
+      {
+       "id": "e0048",
+       "review": false
+      },
+      {
+       "id": "e0049",
+       "review": false
+      },
+      {
+       "id": "e0050",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 13,
+   "date": "2026-09-14",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "会議進行",
+     "channel": "",
+     "expr": [
+      {
+       "id": "e0051",
+       "review": false
+      },
+      {
+       "id": "e0052",
+       "review": false
+      },
+      {
+       "id": "e0053",
+       "review": false
+      },
+      {
+       "id": "e0054",
+       "review": false
+      },
+      {
+       "id": "e0055",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 14,
+   "date": "2026-09-15",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "交渉・押し返し",
+     "channel": "",
+     "expr": [
+      {
+       "id": "e0056",
+       "review": false
+      },
+      {
+       "id": "e0057",
+       "review": false
+      },
+      {
+       "id": "e0058",
+       "review": false
+      },
+      {
+       "id": "e0059",
+       "review": false
+      },
+      {
+       "id": "e0060",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 15,
+   "date": "2026-09-16",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "クライアント・ベンダー管理",
+     "channel": "",
+     "expr": [
+      {
+       "id": "e0061",
+       "review": false
+      },
+      {
+       "id": "e0062",
+       "review": false
+      },
+      {
+       "id": "e0063",
+       "review": false
+      },
+      {
+       "id": "e0064",
+       "review": false
+      },
+      {
+       "id": "e0065",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 16,
+   "date": "2026-09-17",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "親会社・ガバナンス",
+     "channel": "",
+     "expr": [
+      {
+       "id": "e0066",
+       "review": false
+      },
+      {
+       "id": "e0067",
+       "review": false
+      },
+      {
+       "id": "e0068",
+       "review": false
+      },
+      {
+       "id": "e0069",
+       "review": false
+      },
+      {
+       "id": "e0070",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 17,
+   "date": "2026-09-18",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "プロジェクトメンバーへの最初の挨拶",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0071",
+       "review": false
+      },
+      {
+       "id": "e0072",
+       "review": false
+      },
+      {
+       "id": "e0073",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "初めての相手への丁寧な依頼",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0074",
+       "review": false
+      },
+      {
+       "id": "e0075",
+       "review": false
+      },
+      {
+       "id": "e0048",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "聞き返し・意図確認・認識合わせ",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0076",
+       "review": false
+      },
+      {
+       "id": "e0077",
+       "review": false
+      },
+      {
+       "id": "e0053",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 18,
+   "date": "2026-09-19",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "日程調整（社外に候補日を出す・時差を踏まえる）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0016",
+       "review": true
+      },
+      {
+       "id": "e0078",
+       "review": false
+      },
+      {
+       "id": "e0079",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "催促・フォロー（返信をやんわり催促する）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0080",
+       "review": false
+      },
+      {
+       "id": "e0081",
+       "review": false
+      },
+      {
+       "id": "e0049",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "会議の締め（要点のまとめ・次のアクション確認）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0082",
+       "review": false
+      },
+      {
+       "id": "e0023",
+       "review": true
+      },
+      {
+       "id": "e0083",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 19,
+   "date": "2026-09-20",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "依頼をやんわり断り、代案を出す",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0047",
+       "review": true
+      },
+      {
+       "id": "e0084",
+       "review": false
+      },
+      {
+       "id": "e0085",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "相手を楽にする一言（急ぎでない／気軽に聞いて）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0086",
+       "review": false
+      },
+      {
+       "id": "e0087",
+       "review": false
+      },
+      {
+       "id": "e0035",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "スモールトーク（出張・時差）から議題へ",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0088",
+       "review": false
+      },
+      {
+       "id": "e0089",
+       "review": false
+      },
+      {
+       "id": "e0051",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 20,
+   "date": "2026-09-21",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "進捗共有（状況を短く報告する・遅れを伝える）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0090",
+       "review": false
+      },
+      {
+       "id": "e0091",
+       "review": false
+      },
+      {
+       "id": "e0027",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "会議の入り（アジェンダ確認・画面共有）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0092",
+       "review": false
+      },
+      {
+       "id": "e0055",
+       "review": true
+      },
+      {
+       "id": "e0093",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "進捗共有（完了を知らせる）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0094",
+       "review": false
+      },
+      {
+       "id": "e0095",
+       "review": false
+      },
+      {
+       "id": "e0075",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 21,
+   "date": "2026-09-22",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "関係づくり（新メンバーを歓迎する）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0096",
+       "review": false
+      },
+      {
+       "id": "e0073",
+       "review": true
+      },
+      {
+       "id": "e0097",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "依頼（レビューを頼む）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0098",
+       "review": false
+      },
+      {
+       "id": "e0099",
+       "review": false
+      },
+      {
+       "id": "e0057",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "催促・フォロー（会議後のフォローメール）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0100",
+       "review": false
+      },
+      {
+       "id": "e0101",
+       "review": false
+      },
+      {
+       "id": "e0102",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 22,
+   "date": "2026-09-23",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "感謝・お詫び（返信の遅れを詫びる・対応に礼を言う）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0020",
+       "review": true
+      },
+      {
+       "id": "e0103",
+       "review": false
+      },
+      {
+       "id": "e0104",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "日程調整（リスケをお願いする）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0105",
+       "review": false
+      },
+      {
+       "id": "e0106",
+       "review": false
+      },
+      {
+       "id": "e0085",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "スモールトーク（週末・休暇）から議題へ",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0107",
+       "review": false
+      },
+      {
+       "id": "e0108",
+       "review": false
+      },
+      {
+       "id": "e0042",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 23,
+   "date": "2026-09-24",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "関係づくり（キックオフ通話で自己紹介する）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0109",
+       "review": false
+      },
+      {
+       "id": "e0110",
+       "review": false
+      },
+      {
+       "id": "e0072",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "依頼（資料や情報の提供を頼む）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0111",
+       "review": false
+      },
+      {
+       "id": "e0112",
+       "review": false
+      },
+      {
+       "id": "e0050",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "催促・フォロー（期限前にリマインドする）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0113",
+       "review": false
+      },
+      {
+       "id": "e0114",
+       "review": false
+      },
+      {
+       "id": "e0095",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 24,
+   "date": "2026-09-25",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "確認・認識合わせ（仕様変更の理解を確かめる）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0115",
+       "review": false
+      },
+      {
+       "id": "e0116",
+       "review": false
+      },
+      {
+       "id": "e0046",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "会議の入り（アイスブレイクからアジェンダへ）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0117",
+       "review": false
+      },
+      {
+       "id": "e0118",
+       "review": false
+      },
+      {
+       "id": "e0092",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "感謝（対応に礼を言う・短く返す）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0119",
+       "review": false
+      },
+      {
+       "id": "e0120",
+       "review": false
+      },
+      {
+       "id": "e0100",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 25,
+   "date": "2026-09-26",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "相手を楽にする一言（何かあれば連絡してほしい）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0121",
+       "review": false
+      },
+      {
+       "id": "e0122",
+       "review": false
+      },
+      {
+       "id": "e0081",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "会議の締め（次のアクションの確認）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0123",
+       "review": false
+      },
+      {
+       "id": "e0124",
+       "review": false
+      },
+      {
+       "id": "e0054",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "進捗共有（遅れを丁寧に伝える）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0125",
+       "review": false
+      },
+      {
+       "id": "e0126",
+       "review": false
+      },
+      {
+       "id": "e0103",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 26,
+   "date": "2026-09-27",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "確認・聞き返し（回線が悪く聞き取れない）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0127",
+       "review": false
+      },
+      {
+       "id": "e0128",
+       "review": false
+      },
+      {
+       "id": "e0053",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "依頼（レビューを頼む・観点と期限を示す）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0129",
+       "review": false
+      },
+      {
+       "id": "e0130",
+       "review": false
+      },
+      {
+       "id": "e0087",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "スモールトーク（天気・時差）から本題へ",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0131",
+       "review": false
+      },
+      {
+       "id": "e0132",
+       "review": false
+      },
+      {
+       "id": "e0104",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 27,
+   "date": "2026-09-28",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "催促・フォロー（返信をやんわり催促する・丁寧な型）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0133",
+       "review": false
+      },
+      {
+       "id": "e0134",
+       "review": false
+      },
+      {
+       "id": "e0090",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "関係づくり（既存メンバーと近況共有・雑談から入る）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0135",
+       "review": false
+      },
+      {
+       "id": "e0136",
+       "review": false
+      },
+      {
+       "id": "e0128",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "やんわり断る・保留する（短く返す）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0137",
+       "review": false
+      },
+      {
+       "id": "e0138",
+       "review": false
+      },
+      {
+       "id": "e0084",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 28,
+   "date": "2026-09-29",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "日程調整（時差を踏まえて調整する）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0139",
+       "review": false
+      },
+      {
+       "id": "e0140",
+       "review": false
+      },
+      {
+       "id": "e0105",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "進捗共有（完了を知らせる）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0141",
+       "review": false
+      },
+      {
+       "id": "e0142",
+       "review": false
+      },
+      {
+       "id": "e0124",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "相手を楽にする一言（気軽に質問していいと伝える）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0143",
+       "review": false
+      },
+      {
+       "id": "e0144",
+       "review": false
+      },
+      {
+       "id": "e0086",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 29,
+   "date": "2026-09-30",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "会議の締め（要点のまとめ・着地点の確認）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0145",
+       "review": false
+      },
+      {
+       "id": "e0101",
+       "review": true
+      },
+      {
+       "id": "e0146",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "依頼（初めての相手に短く依頼する）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0147",
+       "review": false
+      },
+      {
+       "id": "e0148",
+       "review": false
+      },
+      {
+       "id": "e0074",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "感謝（対応に礼を言う・本題の前に）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0149",
+       "review": false
+      },
+      {
+       "id": "e0119",
+       "review": true
+      },
+      {
+       "id": "e0150",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 30,
+   "date": "2026-10-01",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "確認・認識合わせ（仕様変更の理解を確かめる・丁寧な型）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0151",
+       "review": false
+      },
+      {
+       "id": "e0152",
+       "review": false
+      },
+      {
+       "id": "e0111",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "スモールトーク（週末）から本題へ",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0153",
+       "review": false
+      },
+      {
+       "id": "e0154",
+       "review": false
+      },
+      {
+       "id": "e0080",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "催促・フォロー（会議後のフォロー通話）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0155",
+       "review": false
+      },
+      {
+       "id": "e0156",
+       "review": false
+      },
+      {
+       "id": "e0134",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 31,
+   "date": "2026-10-02",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "依頼（資料や情報の提供を口頭で頼む）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0157",
+       "review": false
+      },
+      {
+       "id": "e0158",
+       "review": false
+      },
+      {
+       "id": "e0123",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "会議の入り（アジェンダを事前にメールで送る）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0159",
+       "review": false
+      },
+      {
+       "id": "e0160",
+       "review": false
+      },
+      {
+       "id": "e0118",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "やんわり断る・代案を出す",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0161",
+       "review": false
+      },
+      {
+       "id": "e0162",
+       "review": false
+      },
+      {
+       "id": "e0143",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 32,
+   "date": "2026-10-03",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "関係づくり（新メンバーをチームに紹介する・歓迎メール）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0163",
+       "review": false
+      },
+      {
+       "id": "e0164",
+       "review": false
+      },
+      {
+       "id": "e0097",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "進捗共有（状況を短く口頭で報告する）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0125",
+       "review": true
+      },
+      {
+       "id": "e0165",
+       "review": false
+      },
+      {
+       "id": "e0166",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "確認・聞き返し（相手の意図を確認する・短い型）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0077",
+       "review": true
+      },
+      {
+       "id": "e0167",
+       "review": false
+      },
+      {
+       "id": "e0168",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 33,
+   "date": "2026-10-04",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "日程調整（社外に候補日を出す・短い型）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0169",
+       "review": false
+      },
+      {
+       "id": "e0132",
+       "review": true
+      },
+      {
+       "id": "e0170",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "会議の締め（次のアクションの確認・フォローメール）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0155",
+       "review": true
+      },
+      {
+       "id": "e0171",
+       "review": false
+      },
+      {
+       "id": "e0172",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "スモールトーク（出張）から本題へ",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0089",
+       "review": true
+      },
+      {
+       "id": "e0173",
+       "review": false
+      },
+      {
+       "id": "e0174",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 34,
+   "date": "2026-10-05",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "催促・フォロー（期限前にリマインドする・丁寧な型）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0175",
+       "review": false
+      },
+      {
+       "id": "e0176",
+       "review": false
+      },
+      {
+       "id": "e0144",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "依頼（レビューを頼む・口頭の短い型）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0177",
+       "review": false
+      },
+      {
+       "id": "e0178",
+       "review": false
+      },
+      {
+       "id": "e0098",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "感謝・お詫び（返信の遅れを詫びる・短い型）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0179",
+       "review": false
+      },
+      {
+       "id": "e0180",
+       "review": false
+      },
+      {
+       "id": "e0161",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 35,
+   "date": "2026-10-06",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "関係づくり（自己紹介する・初回メール）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0181",
+       "review": false
+      },
+      {
+       "id": "e0109",
+       "review": true
+      },
+      {
+       "id": "e0182",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "やんわり断る・代案を出す（口頭）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0183",
+       "review": false
+      },
+      {
+       "id": "e0085",
+       "review": true
+      },
+      {
+       "id": "e0184",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "進捗共有（完了を知らせる・短い型）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0141",
+       "review": true
+      },
+      {
+       "id": "e0185",
+       "review": false
+      },
+      {
+       "id": "e0186",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 36,
+   "date": "2026-10-07",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "会議の入り（画面共有して説明に入る）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0187",
+       "review": false
+      },
+      {
+       "id": "e0092",
+       "review": true
+      },
+      {
+       "id": "e0188",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "催促・フォロー（会議直後のフォロー・短い型）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0146",
+       "review": true
+      },
+      {
+       "id": "e0189",
+       "review": false
+      },
+      {
+       "id": "e0190",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "日程調整（リスケをお願いする・丁寧な型）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0191",
+       "review": false
+      },
+      {
+       "id": "e0192",
+       "review": false
+      },
+      {
+       "id": "e0106",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 37,
+   "date": "2026-10-08",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "相手を楽にする一言（何かあれば連絡してほしい・丁寧な型）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0193",
+       "review": false
+      },
+      {
+       "id": "e0194",
+       "review": false
+      },
+      {
+       "id": "e0048",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "確認・聞き返し（聞き取れなかったときに聞き返す）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0195",
+       "review": false
+      },
+      {
+       "id": "e0127",
+       "review": true
+      },
+      {
+       "id": "e0196",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "進捗共有（遅れを伝える・短い型）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0197",
+       "review": false
+      },
+      {
+       "id": "e0198",
+       "review": false
+      },
+      {
+       "id": "e0180",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 38,
+   "date": "2026-10-09",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "会議の入り（会議直前の確認からアジェンダへ）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0199",
+       "review": false
+      },
+      {
+       "id": "e0160",
+       "review": true
+      },
+      {
+       "id": "e0200",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "依頼（初めての相手に丁寧に依頼する・別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0201",
+       "review": false
+      },
+      {
+       "id": "e0202",
+       "review": false
+      },
+      {
+       "id": "e0112",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "感謝（対応に礼を言う・短い型）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0120",
+       "review": true
+      },
+      {
+       "id": "e0203",
+       "review": false
+      },
+      {
+       "id": "e0204",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 39,
+   "date": "2026-10-10",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "日程調整（社外に候補日を出す・口頭）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0205",
+       "review": false
+      },
+      {
+       "id": "e0140",
+       "review": true
+      },
+      {
+       "id": "e0206",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "進捗共有（定例の状況報告メール）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0207",
+       "review": false
+      },
+      {
+       "id": "e0208",
+       "review": false
+      },
+      {
+       "id": "e0165",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "会議の締め（要点のまとめ・チャットで共有）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0209",
+       "review": false
+      },
+      {
+       "id": "e0210",
+       "review": false
+      },
+      {
+       "id": "e0186",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 40,
+   "date": "2026-10-11",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "関係づくり（プロジェクトメンバーへの最初の挨拶・初回メール）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0211",
+       "review": false
+      },
+      {
+       "id": "e0212",
+       "review": false
+      },
+      {
+       "id": "e0072",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "やんわり断る・保留する（丁寧な型）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0084",
+       "review": true
+      },
+      {
+       "id": "e0213",
+       "review": false
+      },
+      {
+       "id": "e0214",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "確認・認識合わせ（スコープの認識を合わせる）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0177",
+       "review": true
+      },
+      {
+       "id": "e0215",
+       "review": false
+      },
+      {
+       "id": "e0216",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 41,
+   "date": "2026-10-12",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "相手を楽にする一言（急ぎでないと伝える・通話）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0136",
+       "review": true
+      },
+      {
+       "id": "e0217",
+       "review": false
+      },
+      {
+       "id": "e0218",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "依頼（レビューを頼む・短い型）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0219",
+       "review": false
+      },
+      {
+       "id": "e0220",
+       "review": false
+      },
+      {
+       "id": "e0178",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "確認・聞き返し（意図を確認する・丁寧な型）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0221",
+       "review": false
+      },
+      {
+       "id": "e0202",
+       "review": true
+      },
+      {
+       "id": "e0222",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 42,
+   "date": "2026-10-13",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "催促・フォロー（返信をやんわり催促する・通話）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0223",
+       "review": false
+      },
+      {
+       "id": "e0224",
+       "review": false
+      },
+      {
+       "id": "e0139",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "依頼（資料や情報の提供を頼む・短い型）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0182",
+       "review": true
+      },
+      {
+       "id": "e0225",
+       "review": false
+      },
+      {
+       "id": "e0226",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "感謝・お詫び（返信の遅れを詫びる・Day 22とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0227",
+       "review": false
+      },
+      {
+       "id": "e0228",
+       "review": false
+      },
+      {
+       "id": "e0207",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 43,
+   "date": "2026-10-14",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "関係づくり（新メンバーを通話で歓迎する）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0149",
+       "review": true
+      },
+      {
+       "id": "e0229",
+       "review": false
+      },
+      {
+       "id": "e0230",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "会議の締め（次のアクションの確認・短い型）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0189",
+       "review": true
+      },
+      {
+       "id": "e0231",
+       "review": false
+      },
+      {
+       "id": "e0232",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "進捗共有（遅れを伝える・Day 25とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0213",
+       "review": true
+      },
+      {
+       "id": "e0233",
+       "review": false
+      },
+      {
+       "id": "e0234",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 44,
+   "date": "2026-10-15",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "スモールトーク（休暇明けの相手へのメール冒頭・依頼）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0235",
+       "review": false
+      },
+      {
+       "id": "e0236",
+       "review": false
+      },
+      {
+       "id": "e0217",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "催促・フォロー（通話の終わりにリマインドする）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0237",
+       "review": false
+      },
+      {
+       "id": "e0156",
+       "review": true
+      },
+      {
+       "id": "e0238",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "感謝（対応に礼を言う・Day 38とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0239",
+       "review": false
+      },
+      {
+       "id": "e0240",
+       "review": false
+      },
+      {
+       "id": "e0193",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 45,
+   "date": "2026-10-16",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "スモールトーク（天気・季節）から本題へ",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0241",
+       "review": false
+      },
+      {
+       "id": "e0242",
+       "review": false
+      },
+      {
+       "id": "e0200",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "日程調整（時差を踏まえて候補を出す・Day 18とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0243",
+       "review": false
+      },
+      {
+       "id": "e0244",
+       "review": false
+      },
+      {
+       "id": "e0159",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "催促・フォロー（返信をやんわり催促する・Day 18とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0245",
+       "review": false
+      },
+      {
+       "id": "e0246",
+       "review": false
+      },
+      {
+       "id": "e0224",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 46,
+   "date": "2026-10-17",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "関係づくり（グループチャットで短く自己紹介する）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0247",
+       "review": false
+      },
+      {
+       "id": "e0248",
+       "review": false
+      },
+      {
+       "id": "e0167",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "会議の入り（会議前にチャットで資料を共有する）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0249",
+       "review": false
+      },
+      {
+       "id": "e0250",
+       "review": false
+      },
+      {
+       "id": "e0231",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "やんわり断る・代案を出す（通話・Day 35とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0251",
+       "review": false
+      },
+      {
+       "id": "e0252",
+       "review": false
+      },
+      {
+       "id": "e0206",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 47,
+   "date": "2026-10-18",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "相手を楽にする一言（気軽に質問していいと伝える・通話）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0253",
+       "review": false
+      },
+      {
+       "id": "e0254",
+       "review": false
+      },
+      {
+       "id": "e0216",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "催促・フォロー（会議後にフォローする・Day 21とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0255",
+       "review": false
+      },
+      {
+       "id": "e0256",
+       "review": false
+      },
+      {
+       "id": "e0238",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "進捗共有（完了を知らせる・Day 20・28・35とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0257",
+       "review": false
+      },
+      {
+       "id": "e0258",
+       "review": false
+      },
+      {
+       "id": "e0172",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 48,
+   "date": "2026-10-19",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "日程調整（リスケを提案する・通話）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0259",
+       "review": false
+      },
+      {
+       "id": "e0218",
+       "review": true
+      },
+      {
+       "id": "e0260",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "確認・認識合わせ（前提を確かめて決める・短い型）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0179",
+       "review": true
+      },
+      {
+       "id": "e0261",
+       "review": false
+      },
+      {
+       "id": "e0262",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "スモールトーク（週末）から本題へ（会議冒頭）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0263",
+       "review": false
+      },
+      {
+       "id": "e0241",
+       "review": true
+      },
+      {
+       "id": "e0264",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 49,
+   "date": "2026-10-20",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "依頼（初めての相手に丁寧に依頼する・通話）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0181",
+       "review": true
+      },
+      {
+       "id": "e0265",
+       "review": false
+      },
+      {
+       "id": "e0266",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "進捗共有（遅れを伝える・外部要因）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0267",
+       "review": false
+      },
+      {
+       "id": "e0252",
+       "review": true
+      },
+      {
+       "id": "e0268",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "感謝（対応に礼を言う・Day 24とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0269",
+       "review": false
+      },
+      {
+       "id": "e0270",
+       "review": false
+      },
+      {
+       "id": "e0228",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 50,
+   "date": "2026-10-21",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "相手を楽にする一言（何かあれば連絡してほしい・通話）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0253",
+       "review": true
+      },
+      {
+       "id": "e0271",
+       "review": false
+      },
+      {
+       "id": "e0272",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "会議の締め（要点のまとめメール）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0273",
+       "review": false
+      },
+      {
+       "id": "e0274",
+       "review": false
+      },
+      {
+       "id": "e0233",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "スモールトーク（出張明けの相手へ）から本題へ",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0275",
+       "review": false
+      },
+      {
+       "id": "e0276",
+       "review": false
+      },
+      {
+       "id": "e0190",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 51,
+   "date": "2026-10-22",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "依頼（レビューを頼む・Day 26とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0277",
+       "review": false
+      },
+      {
+       "id": "e0278",
+       "review": false
+      },
+      {
+       "id": "e0194",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "確認・聞き返し（チャット上の不明点を聞き返す）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0279",
+       "review": false
+      },
+      {
+       "id": "e0280",
+       "review": false
+      },
+      {
+       "id": "e0261",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "会議の入り（参加者を待つ間のアイスブレイク・通話）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0281",
+       "review": false
+      },
+      {
+       "id": "e0282",
+       "review": false
+      },
+      {
+       "id": "e0239",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 52,
+   "date": "2026-10-23",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "感謝・お詫び（返信の遅れを口頭で詫びる・通話）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0283",
+       "review": false
+      },
+      {
+       "id": "e0284",
+       "review": false
+      },
+      {
+       "id": "e0268",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "スモールトーク（休暇の予定を伝える・代理と依頼）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0285",
+       "review": false
+      },
+      {
+       "id": "e0286",
+       "review": false
+      },
+      {
+       "id": "e0246",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "やんわり断る（招待・打診を断る・Day 19・40とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0287",
+       "review": false
+      },
+      {
+       "id": "e0204",
+       "review": true
+      },
+      {
+       "id": "e0288",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 53,
+   "date": "2026-10-24",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "会議の締め（次のアクションの確認・通話・Day 25とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0289",
+       "review": false
+      },
+      {
+       "id": "e0205",
+       "review": true
+      },
+      {
+       "id": "e0290",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "依頼（資料や情報の提供を頼む・Day 23・30とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0276",
+       "review": true
+      },
+      {
+       "id": "e0291",
+       "review": false
+      },
+      {
+       "id": "e0292",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "相手を楽にする一言（急ぎでないと伝える・Day 19とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0293",
+       "review": false
+      },
+      {
+       "id": "e0294",
+       "review": false
+      },
+      {
+       "id": "e0271",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 54,
+   "date": "2026-10-25",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "進捗共有（状況を短く報告する・Day 20とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0295",
+       "review": false
+      },
+      {
+       "id": "e0296",
+       "review": false
+      },
+      {
+       "id": "e0258",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "関係づくり（キックオフ通話で自己紹介する・Day 23とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0297",
+       "review": false
+      },
+      {
+       "id": "e0298",
+       "review": false
+      },
+      {
+       "id": "e0212",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "催促・フォロー（返信をやんわり催促する・Day 27とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0299",
+       "review": false
+      },
+      {
+       "id": "e0278",
+       "review": true
+      },
+      {
+       "id": "e0300",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 55,
+   "date": "2026-10-26",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "日程調整（社外に候補日を出す・Day 18・45とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0301",
+       "review": false
+      },
+      {
+       "id": "e0302",
+       "review": false
+      },
+      {
+       "id": "e0286",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "確認・聞き返し（相手の意図・要件を確認する・通話・Day 17とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0303",
+       "review": false
+      },
+      {
+       "id": "e0304",
+       "review": false
+      },
+      {
+       "id": "e0262",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "感謝（対応に礼を言う・Day 38・44とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0305",
+       "review": false
+      },
+      {
+       "id": "e0306",
+       "review": false
+      },
+      {
+       "id": "e0272",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 56,
+   "date": "2026-10-27",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "進捗共有（遅れを伝える・Day 25・43とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0307",
+       "review": false
+      },
+      {
+       "id": "e0267",
+       "review": true
+      },
+      {
+       "id": "e0308",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "会議の締め（要点のまとめ・通話・Day 18・29とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0309",
+       "review": false
+      },
+      {
+       "id": "e0310",
+       "review": false
+      },
+      {
+       "id": "e0274",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "関係づくり（新メンバーを歓迎する・Day 21とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0311",
+       "review": false
+      },
+      {
+       "id": "e0312",
+       "review": false
+      },
+      {
+       "id": "e0290",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 57,
+   "date": "2026-10-28",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "日程調整（リスケをお願いする・Day 36とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0313",
+       "review": false
+      },
+      {
+       "id": "e0234",
+       "review": true
+      },
+      {
+       "id": "e0314",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "スモールトーク（時差・出張明け）から本題へ",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0315",
+       "review": false
+      },
+      {
+       "id": "e0275",
+       "review": true
+      },
+      {
+       "id": "e0316",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "催促・フォロー（期限前にリマインドする・Day 23とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0317",
+       "review": false
+      },
+      {
+       "id": "e0295",
+       "review": true
+      },
+      {
+       "id": "e0318",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 58,
+   "date": "2026-10-29",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "依頼（レビューを頼む・通話・Day 21・34とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0319",
+       "review": false
+      },
+      {
+       "id": "e0220",
+       "review": true
+      },
+      {
+       "id": "e0320",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "会議の入り（会議前にチャットでアジェンダを確認する）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0305",
+       "review": true
+      },
+      {
+       "id": "e0321",
+       "review": false
+      },
+      {
+       "id": "e0322",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "感謝・お詫び（返信の遅れを詫びる・Day 22・42とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0323",
+       "review": false
+      },
+      {
+       "id": "e0273",
+       "review": true
+      },
+      {
+       "id": "e0324",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 59,
+   "date": "2026-10-30",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "確認・認識合わせ（ベンダーにスコープの理解を確かめる・Day 30とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0221",
+       "review": true
+      },
+      {
+       "id": "e0325",
+       "review": false
+      },
+      {
+       "id": "e0326",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "進捗共有（完了を知らせる・通話・Day 28とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0327",
+       "review": false
+      },
+      {
+       "id": "e0310",
+       "review": true
+      },
+      {
+       "id": "e0328",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "スモールトーク（金曜の終わりに週末の話題・Day 30とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0329",
+       "review": false
+      },
+      {
+       "id": "e0285",
+       "review": true
+      },
+      {
+       "id": "e0330",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 60,
+   "date": "2026-10-31",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "日程調整（時差を踏まえて定例枠を決める・通話）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0243",
+       "review": true
+      },
+      {
+       "id": "e0331",
+       "review": false
+      },
+      {
+       "id": "e0332",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "やんわり断る（社内の打診を断り、先につなぐ・Day 27・31とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0316",
+       "review": true
+      },
+      {
+       "id": "e0333",
+       "review": false
+      },
+      {
+       "id": "e0334",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "関係づくり（新メンバーをチームに紹介する・Day 32とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0335",
+       "review": false
+      },
+      {
+       "id": "e0336",
+       "review": false
+      },
+      {
+       "id": "e0248",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 61,
+   "date": "2026-11-01",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "依頼（初めての相手に短く依頼する・Day 29とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0337",
+       "review": false
+      },
+      {
+       "id": "e0293",
+       "review": true
+      },
+      {
+       "id": "e0338",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "感謝（ベンダーに対応の礼を言う・通話・Day 29とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0339",
+       "review": false
+      },
+      {
+       "id": "e0340",
+       "review": false
+      },
+      {
+       "id": "e0324",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "進捗共有（定例の状況報告メール・Day 39とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0255",
+       "review": true
+      },
+      {
+       "id": "e0341",
+       "review": false
+      },
+      {
+       "id": "e0342",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 62,
+   "date": "2026-11-02",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "会議の入り（会議前に画面共有する資料をメールで送る）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0343",
+       "review": false
+      },
+      {
+       "id": "e0344",
+       "review": false
+      },
+      {
+       "id": "e0326",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "催促・フォロー（期限前に電話でリマインドする・Day 44とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0345",
+       "review": false
+      },
+      {
+       "id": "e0346",
+       "review": false
+      },
+      {
+       "id": "e0302",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "確認・聞き返し（チャットの略語・途切れたメッセージを聞き返す・Day 51とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0347",
+       "review": false
+      },
+      {
+       "id": "e0348",
+       "review": false
+      },
+      {
+       "id": "e0291",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 63,
+   "date": "2026-11-03",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "やんわり断る・代案を出す（グループ会社の支援依頼・通話・Day 35・46とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0349",
+       "review": false
+      },
+      {
+       "id": "e0350",
+       "review": false
+      },
+      {
+       "id": "e0334",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "日程調整（ベンダーに候補を出す・Day 33とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0351",
+       "review": false
+      },
+      {
+       "id": "e0352",
+       "review": false
+      },
+      {
+       "id": "e0244",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "進捗共有（データ移行の完了を知らせる・Day 20とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0353",
+       "review": false
+      },
+      {
+       "id": "e0354",
+       "review": false
+      },
+      {
+       "id": "e0311",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 64,
+   "date": "2026-11-04",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "催促・フォロー（ベンダーに返信をやんわり催促する）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0245",
+       "review": true
+      },
+      {
+       "id": "e0355",
+       "review": false
+      },
+      {
+       "id": "e0356",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "スモールトーク（天気・季節）から本題へ",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0242",
+       "review": true
+      },
+      {
+       "id": "e0357",
+       "review": false
+      },
+      {
+       "id": "e0358",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "依頼（初稿のレビューを頼む・Day 26・51とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0359",
+       "review": false
+      },
+      {
+       "id": "e0360",
+       "review": false
+      },
+      {
+       "id": "e0338",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 65,
+   "date": "2026-11-05",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "進捗共有（グループ会社に遅れを伝える・通話）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0315",
+       "review": true
+      },
+      {
+       "id": "e0361",
+       "review": false
+      },
+      {
+       "id": "e0362",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "感謝・お詫び（返信の遅れを詫びる・Day 34とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0363",
+       "review": false
+      },
+      {
+       "id": "e0323",
+       "review": true
+      },
+      {
+       "id": "e0364",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "相手を楽にする一言（気軽に質問していいと伝える・Day 28とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0282",
+       "review": true
+      },
+      {
+       "id": "e0365",
+       "review": false
+      },
+      {
+       "id": "e0366",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 66,
+   "date": "2026-11-06",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "会議の締め（次のアクションをフォローメールで確認する・Day 33とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0367",
+       "review": false
+      },
+      {
+       "id": "e0368",
+       "review": false
+      },
+      {
+       "id": "e0317",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "確認・聞き返し（依頼の意図を確認する・Day 32とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0325",
+       "review": true
+      },
+      {
+       "id": "e0369",
+       "review": false
+      },
+      {
+       "id": "e0370",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "スモールトーク（年末の休暇）から本題へ",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0371",
+       "review": false
+      },
+      {
+       "id": "e0372",
+       "review": false
+      },
+      {
+       "id": "e0284",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 67,
+   "date": "2026-11-07",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "依頼（グループ会社に資料や情報の提供を頼む・通話）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0373",
+       "review": false
+      },
+      {
+       "id": "e0374",
+       "review": false
+      },
+      {
+       "id": "e0355",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "催促・フォロー（会議後にチャネルでフォローする）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0375",
+       "review": false
+      },
+      {
+       "id": "e0376",
+       "review": false
+      },
+      {
+       "id": "e0313",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "関係づくり（ベンダーの新担当者に自己紹介する・Day 35・40とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0377",
+       "review": false
+      },
+      {
+       "id": "e0378",
+       "review": false
+      },
+      {
+       "id": "e0297",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 68,
+   "date": "2026-11-08",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "会議の入り（アジェンダ確認・通話・Day 24とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0340",
+       "review": true
+      },
+      {
+       "id": "e0379",
+       "review": false
+      },
+      {
+       "id": "e0380",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "感謝しつつやんわり断る（ベンダーの追加提案を見送る）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0381",
+       "review": false
+      },
+      {
+       "id": "e0333",
+       "review": true
+      },
+      {
+       "id": "e0382",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "進捗共有（状況を短く報告する・Day 54とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0383",
+       "review": false
+      },
+      {
+       "id": "e0384",
+       "review": false
+      },
+      {
+       "id": "e0362",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 69,
+   "date": "2026-11-09",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "催促・フォロー（ベンダーに見積もりの返信をやんわり催促する・Day 27・54とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0385",
+       "review": false
+      },
+      {
+       "id": "e0386",
+       "review": false
+      },
+      {
+       "id": "e0296",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "スモールトーク（週末）から次回の日程打診へ（通話・Day 48とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0387",
+       "review": false
+      },
+      {
+       "id": "e0388",
+       "review": false
+      },
+      {
+       "id": "e0331",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "依頼（同僚にレビューを頼む・Day 41とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0389",
+       "review": false
+      },
+      {
+       "id": "e0390",
+       "review": false
+      },
+      {
+       "id": "e0370",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 70,
+   "date": "2026-11-10",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "日程調整（グループ会社との定例をリスケする・Day 22とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0391",
+       "review": false
+      },
+      {
+       "id": "e0352",
+       "review": true
+      },
+      {
+       "id": "e0392",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "確認・聞き返し（ベンダーの早口・略語・人名を聞き返す・通話・Day 26・37とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0393",
+       "review": false
+      },
+      {
+       "id": "e0347",
+       "review": true
+      },
+      {
+       "id": "e0394",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "感謝（グループ会社の知見共有に礼を言う・Day 49とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0395",
+       "review": false
+      },
+      {
+       "id": "e0396",
+       "review": false
+      },
+      {
+       "id": "e0342",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 71,
+   "date": "2026-11-11",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "関係づくり（新メンバーを通話で歓迎し、最初の一歩を示す・Day 43とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0397",
+       "review": false
+      },
+      {
+       "id": "e0312",
+       "review": true
+      },
+      {
+       "id": "e0398",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "依頼（グループ会社の初対面の担当者に丁寧に依頼する・Day 17・38とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0399",
+       "review": false
+      },
+      {
+       "id": "e0400",
+       "review": false
+      },
+      {
+       "id": "e0356",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "進捗共有（UATの遅れを早めに伝える・Day 37・49とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0384",
+       "review": true
+      },
+      {
+       "id": "e0401",
+       "review": false
+      },
+      {
+       "id": "e0402",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 72,
+   "date": "2026-11-12",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "会議の締め（ベンダーとの定例後にチャットで要点をまとめる・Day 39とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0403",
+       "review": false
+      },
+      {
+       "id": "e0404",
+       "review": false
+      },
+      {
+       "id": "e0390",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "スモールトーク（出張明けの相手へのメール冒頭）から本題へ",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0405",
+       "review": false
+      },
+      {
+       "id": "e0406",
+       "review": false
+      },
+      {
+       "id": "e0366",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "確認・認識合わせ（用語の食い違いを通話で正す・Day 40とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0345",
+       "review": true
+      },
+      {
+       "id": "e0407",
+       "review": false
+      },
+      {
+       "id": "e0408",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 73,
+   "date": "2026-11-13",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "関係づくり（ベンダーとのキックオフ通話で自己紹介する・Day 23・54とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0409",
+       "review": false
+      },
+      {
+       "id": "e0298",
+       "review": true
+      },
+      {
+       "id": "e0410",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "依頼（グループ会社のセキュリティ担当にガイドライン案のレビューを頼む・Day 26・51・64とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0411",
+       "review": false
+      },
+      {
+       "id": "e0412",
+       "review": false
+      },
+      {
+       "id": "e0395",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "相手を楽にする一言（急ぎでないと伝える・Day 53とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0413",
+       "review": false
+      },
+      {
+       "id": "e0414",
+       "review": false
+      },
+      {
+       "id": "e0369",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 74,
+   "date": "2026-11-14",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "催促・フォロー（グループ会社に提出期限前のリマインドを送る・Day 34とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0415",
+       "review": false
+      },
+      {
+       "id": "e0399",
+       "review": true
+      },
+      {
+       "id": "e0416",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "会議の締め（ベンダーとの定例後にチャットで次のアクションを確認する・Day 43とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0417",
+       "review": false
+      },
+      {
+       "id": "e0376",
+       "review": true
+      },
+      {
+       "id": "e0418",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "スモールトーク（天気・季節）から本題へ（通話・Day 45・64とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0419",
+       "review": false
+      },
+      {
+       "id": "e0420",
+       "review": false
+      },
+      {
+       "id": "e0329",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 75,
+   "date": "2026-11-15",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "依頼（グループ会社に資料や情報の提供を頼む・Day 42とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0337",
+       "review": true
+      },
+      {
+       "id": "e0421",
+       "review": false
+      },
+      {
+       "id": "e0422",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "感謝しつつやんわり断る（グループ会社からの登壇依頼・通話）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0423",
+       "review": false
+      },
+      {
+       "id": "e0424",
+       "review": false
+      },
+      {
+       "id": "e0328",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "日程調整（社外に候補日を出す・Day 18・45・55とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0406",
+       "review": true
+      },
+      {
+       "id": "e0425",
+       "review": false
+      },
+      {
+       "id": "e0426",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 76,
+   "date": "2026-11-16",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "進捗共有（グループ会社にアカウント発行の完了を知らせる・Day 47とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0427",
+       "review": false
+      },
+      {
+       "id": "e0327",
+       "review": true
+      },
+      {
+       "id": "e0428",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "催促・フォロー（ベンダーとの定例後にフォローメールを送る・Day 21・47とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0429",
+       "review": false
+      },
+      {
+       "id": "e0430",
+       "review": false
+      },
+      {
+       "id": "e0412",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "スモールトーク（年末の予定）から本題へ（通話・Day 66とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0431",
+       "review": false
+      },
+      {
+       "id": "e0432",
+       "review": false
+      },
+      {
+       "id": "e0383",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 77,
+   "date": "2026-11-17",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "感謝・お詫び（グループ会社への返信の遅れを通話の冒頭で詫びる・Day 52とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0433",
+       "review": false
+      },
+      {
+       "id": "e0434",
+       "review": false
+      },
+      {
+       "id": "e0380",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "相手を楽にする一言（初めてアクセスレビューを担当する相手に・Day 25とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0435",
+       "review": false
+      },
+      {
+       "id": "e0436",
+       "review": false
+      },
+      {
+       "id": "e0396",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "確認・聞き返し（ベンダー提案の意図を確認する・Day 41とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0437",
+       "review": false
+      },
+      {
+       "id": "e0438",
+       "review": false
+      },
+      {
+       "id": "e0385",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 78,
+   "date": "2026-11-18",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "日程調整（時差を踏まえてグループ会社と通話枠を決める・Day 28とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0425",
+       "review": true
+      },
+      {
+       "id": "e0439",
+       "review": false
+      },
+      {
+       "id": "e0440",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "依頼（同僚に提案書のレビューを口頭で頼む・Day 58とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0389",
+       "review": true
+      },
+      {
+       "id": "e0441",
+       "review": false
+      },
+      {
+       "id": "e0442",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "進捗共有（グループ会社に稼働日の遅れを伝える・Day 56とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0443",
+       "review": false
+      },
+      {
+       "id": "e0444",
+       "review": false
+      },
+      {
+       "id": "e0386",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 79,
+   "date": "2026-11-19",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "会議の入り（ベンダーに会議前のアジェンダを送る・Day 31とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0379",
+       "review": true
+      },
+      {
+       "id": "e0445",
+       "review": false
+      },
+      {
+       "id": "e0446",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "催促・フォロー（グループ会社にテストデータの件を電話でやんわり催促する・Day 42とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0447",
+       "review": false
+      },
+      {
+       "id": "e0448",
+       "review": false
+      },
+      {
+       "id": "e0402",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "感謝（VPN障害を解決してくれた相手に礼を言う・Day 55とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0449",
+       "review": false
+      },
+      {
+       "id": "e0427",
+       "review": true
+      },
+      {
+       "id": "e0450",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 80,
+   "date": "2026-11-20",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "関係づくり（グループ会社の担当者にTeamsで最初の挨拶をする・Day 46とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0451",
+       "review": false
+      },
+      {
+       "id": "e0452",
+       "review": false
+      },
+      {
+       "id": "e0435",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "やんわり断る・代案を出す（グループ会社の現地支援依頼を断る・Day 52・68とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0453",
+       "review": false
+      },
+      {
+       "id": "e0401",
+       "review": true
+      },
+      {
+       "id": "e0454",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "確認・聞き返し（ベンダーのミュート・数字の聞き違いを通話で聞き返す・Day 70とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0455",
+       "review": false
+      },
+      {
+       "id": "e0456",
+       "review": false
+      },
+      {
+       "id": "e0361",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 81,
+   "date": "2026-11-21",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "進捗共有（グループ会社にSSO移行の完了を通話で知らせる・Day 59とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0457",
+       "review": false
+      },
+      {
+       "id": "e0458",
+       "review": false
+      },
+      {
+       "id": "e0365",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "依頼（グループ会社の経理担当にIT費用データの提供を頼む・Day 53とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0459",
+       "review": false
+      },
+      {
+       "id": "e0460",
+       "review": false
+      },
+      {
+       "id": "e0413",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "スモールトーク（年末の休暇予定）から作業の優先度へ",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0461",
+       "review": false
+      },
+      {
+       "id": "e0462",
+       "review": false
+      },
+      {
+       "id": "e0397",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 82,
+   "date": "2026-11-22",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "会議の締め（ベンダーとのキックオフ後に要点をまとめるメール・Day 50とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0463",
+       "review": false
+      },
+      {
+       "id": "e0464",
+       "review": false
+      },
+      {
+       "id": "e0398",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "相手を楽にする一言（新ツールの管理者になる相手に通話で・Day 50とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0409",
+       "review": true
+      },
+      {
+       "id": "e0465",
+       "review": false
+      },
+      {
+       "id": "e0466",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "日程調整（ベンダーのデモをリスケする・Day 70とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0364",
+       "review": true
+      },
+      {
+       "id": "e0467",
+       "review": false
+      },
+      {
+       "id": "e0468",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 83,
+   "date": "2026-11-23",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "依頼（グループ会社の初対面の担当者に通話で資料提供を頼む）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0469",
+       "review": false
+      },
+      {
+       "id": "e0421",
+       "review": true
+      },
+      {
+       "id": "e0470",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "催促・フォロー（前倒しになった締切をリマインドする・Day 57とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0471",
+       "review": false
+      },
+      {
+       "id": "e0429",
+       "review": true
+      },
+      {
+       "id": "e0472",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "感謝・お詫び（ベンダーの催促に遅れて回答する・Day 58とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0473",
+       "review": false
+      },
+      {
+       "id": "e0474",
+       "review": false
+      },
+      {
+       "id": "e0411",
+       "review": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 84,
+   "date": "2026-11-24",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "確認・認識合わせ（ベンダーの移行対象の定義を確かめる・Day 48とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0475",
+       "review": false
+      },
+      {
+       "id": "e0476",
+       "review": false
+      },
+      {
+       "id": "e0422",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "会議の締め（ベンダーとの定例の終わりに次のアクションを確認する・通話・Day 53とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0477",
+       "review": false
+      },
+      {
+       "id": "e0430",
+       "review": true
+      },
+      {
+       "id": "e0478",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "相手を楽にする一言（急ぎでない相談をグループ会社に送る）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0400",
+       "review": true
+      },
+      {
+       "id": "e0479",
+       "review": false
+      },
+      {
+       "id": "e0480",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 85,
+   "date": "2026-11-25",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "関係づくり（着任前の新メンバーに歓迎メールを送る・Day 32・60とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0481",
+       "review": false
+      },
+      {
+       "id": "e0482",
+       "review": false
+      },
+      {
+       "id": "e0428",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "進捗共有（グループ会社にシステム展開の状況を通話で報告する・Day 32とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0483",
+       "review": false
+      },
+      {
+       "id": "e0434",
+       "review": true
+      },
+      {
+       "id": "e0484",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "やんわり断る（社内勉強会の登壇依頼を断り、適任者につなぐ・Day 60とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0423",
+       "review": true
+      },
+      {
+       "id": "e0485",
+       "review": false
+      },
+      {
+       "id": "e0486",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 86,
+   "date": "2026-11-26",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "催促・フォロー（ベンダーに見積もりの返信をやんわり催促する・Day 64とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0487",
+       "review": false
+      },
+      {
+       "id": "e0488",
+       "review": false
+      },
+      {
+       "id": "e0448",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "スモールトーク（週明け・天気）からメールの本題へ",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0489",
+       "review": false
+      },
+      {
+       "id": "e0432",
+       "review": true
+      },
+      {
+       "id": "e0490",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "確認・聞き返し（グループ会社の依頼の意図を通話で確認する・Day 55とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0491",
+       "review": false
+      },
+      {
+       "id": "e0438",
+       "review": true
+      },
+      {
+       "id": "e0492",
+       "review": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 87,
+   "date": "2026-11-27",
+   "legacy": true,
+   "scenes": [
+    {
+     "title": "依頼（グループ会社の同僚に切替チェックリストのレビューを頼む・Day 69とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0493",
+       "review": false
+      },
+      {
+       "id": "e0441",
+       "review": true
+      },
+      {
+       "id": "e0494",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "進捗共有（グループ会社に稼働日の延期を通話で伝える・Day 65とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0495",
+       "review": false
+      },
+      {
+       "id": "e0443",
+       "review": true
+      },
+      {
+       "id": "e0496",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "感謝（ベンダーにライセンス問題の解決の礼を言う・Day 70とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0449",
+       "review": true
+      },
+      {
+       "id": "e0497",
+       "review": false
+      },
+      {
+       "id": "e0498",
+       "review": false
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "handoff": {
+  "day": 87,
+  "text": "3巡目の35日目。次回は「日程調整（社外に候補日を出す）」を通話でDay 39・60とは別表現で、「相手を楽にする一言（気軽に質問していいと伝える）」をTeamsでDay 19とは別表現で、「会議の入り（画面共有）」をOutlook以外でDay 36とは別表現で扱うとよい。優先して再出題する1x項目：Could you elaborate (a little) on ___?（Day 77）、What time would ___ be for you?（Day 78）、I've set aside ___ for ___.／Please come prepared to ___.／Where are we with ___?（Day 79）、Thought I'd say hi since ___.／I've heard great things about ___.／Unfortunately, ___ falls outside ___.／That said, we'd be happy to ___.／Could you start again from ___?／did you say ___?（Day 80）。give ___ a once-over は冠詞 a を落としやすい。We've had to push ___ back to ___. は目的語が代名詞のとき push it back の語順になる。Thanks to ___, we were able to ___. は thanks to の後に名詞を置き、節を続けない。Does ___ make sense to you?、This is (mainly) down to ___.、Thank you for sorting out ___. は出題2回目のため、次は2週間以上間隔を空ける。"
+ }
+}

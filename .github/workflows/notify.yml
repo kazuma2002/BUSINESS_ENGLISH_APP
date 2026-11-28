@@ -1,0 +1,62 @@
+name: Notify
+
+# 教材（data/days/）が追加されたら通知する。
+# push で動かなかった場合に備え、19:50 JST にも確認し、未通知なら送る。
+on:
+  push:
+    branches: [main]
+    paths: ['data/days/**']
+  schedule:
+    - cron: '50 10 * * *'
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: 'test＝テスト通知 / latest＝最新の教材を通知'
+        required: false
+        default: 'test'
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: notify
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: データを検査する
+        run: node scripts/validate.mjs
+      - name: 送るかどうか決める
+        id: decide
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          send=true
+          if [ "$EVENT" = "schedule" ]; then
+            today=$(TZ=Asia/Tokyo date +%F)
+            latest=$(node -p "require('./data/index.json').days.at(-1).date")
+            since=$(date -u -d '-12 hours' +%FT%TZ)
+            done_runs=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow notify.yml --event push --status success --created ">=$since" --json databaseId --jq length)
+            if [ "$latest" != "$today" ]; then echo "今日の教材がまだない（最新 $latest）"; send=false; fi
+            if [ "$done_runs" != "0" ]; then echo "push 時に通知済み"; send=false; fi
+          fi
+          echo "send=$send" >> "$GITHUB_OUTPUT"
+      - name: 通知を送る
+        if: steps.decide.outputs.send == 'true'
+        env:
+          PUSH_CONFIG: ${{ secrets.PUSH_CONFIG }}
+        run: |
+          npm install --no-save --no-audit --no-fund web-push@3
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.kind }}" != "latest" ]; then
+            node scripts/notify.mjs test
+          else
+            node scripts/notify.mjs
+          fi

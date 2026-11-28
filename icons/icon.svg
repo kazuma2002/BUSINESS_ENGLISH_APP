@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0f5c6e"/>
+  <rect x="87" y="118" width="338" height="236" rx="70" fill="#fff"/>
+  <path d="M161 350h68l-82 70z" fill="#fff"/>
+  <text x="256" y="276" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="122" text-anchor="middle" fill="#0f5c6e">Biz</text>
+</svg>

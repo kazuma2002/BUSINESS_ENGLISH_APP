@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Daily Business English</title>
+  <meta name="description" content="毎晩届くビジネス英語の定型表現を、クイズ・会話・間隔反復で定着させる学習アプリ">
+  <meta name="theme-color" content="#0f5c6e">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <h1 id="title">Daily Business English</h1>
+    <span id="net" class="net" hidden>オフライン</span>
+  </header>
+
+  <div id="update" class="update" hidden>
+    新しいバージョンがある <button id="updateBtn" type="button">更新する</button>
+  </div>
+
+  <main id="view" aria-live="polite">
+    <p class="loading">読み込み中…</p>
+  </main>
+
+  <nav class="tabs" aria-label="画面の切り替え">
+    <a href="#today" data-tab="today"><span class="ti">☀</span>今日</a>
+    <a href="#review" data-tab="review"><span class="ti">↻</span>復習<b id="dueBadge" class="badge-n" hidden></b></a>
+    <a href="#library" data-tab="library"><span class="ti">☰</span>表現集</a>
+    <a href="#stats" data-tab="stats"><span class="ti">▤</span>記録</a>
+  </nav>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

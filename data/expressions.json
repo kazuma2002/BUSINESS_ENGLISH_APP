@@ -1,0 +1,7188 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "e0001",
+   "frame": "Could you give us a quick update on ___?",
+   "ja": "___の状況を簡単に教えてほしいと頼む",
+   "scene": "クライアント・ベンダー管理",
+   "channel": "",
+   "firstDay": 1,
+   "days": [
+    1
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0002",
+   "frame": "We're a bit concerned about the timeline for ___.",
+   "ja": "___のスケジュールが少し心配だと伝える",
+   "scene": "クライアント・ベンダー管理",
+   "channel": "",
+   "firstDay": 1,
+   "days": [
+    1
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0003",
+   "frame": "We'd appreciate it if you could prioritize ___ on your end.",
+   "ja": "そちらで___を優先してもらえると助かると頼む",
+   "scene": "クライアント・ベンダー管理",
+   "channel": "",
+   "firstDay": 1,
+   "days": [
+    1
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0004",
+   "frame": "Just to confirm, ___ is still on track for [date], correct?",
+   "ja": "___が予定どおり[日付]で進んでいるか念押しする",
+   "scene": "クライアント・ベンダー管理",
+   "channel": "",
+   "firstDay": 1,
+   "days": [
+    1
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0005",
+   "frame": "If we don't see progress on ___ by [date], we'll need to escalate internally.",
+   "ja": "期限までに進まなければ社内で上に上げると伝える",
+   "scene": "クライアント・ベンダー管理",
+   "channel": "",
+   "firstDay": 1,
+   "days": [
+    1
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0006",
+   "frame": "We'll need sign-off from ___ before we can move forward.",
+   "ja": "進める前に___の承認が必要だと伝える",
+   "scene": "親会社・ガバナンス",
+   "channel": "",
+   "firstDay": 2,
+   "days": [
+    2
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0007",
+   "frame": "This needs to go through ___ before we can finalize it.",
+   "ja": "確定前に___を通す必要があると伝える",
+   "scene": "親会社・ガバナンス",
+   "channel": "",
+   "firstDay": 2,
+   "days": [
+    2
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0008",
+   "frame": "We're required to report ___ to the parent company on a [monthly/quarterly] basis.",
+   "ja": "___を親会社に定期報告する義務があると説明する",
+   "scene": "親会社・ガバナンス",
+   "channel": "",
+   "firstDay": 2,
+   "days": [
+    2
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0009",
+   "frame": "Let's loop in ___ early so we're aligned with group policy.",
+   "ja": "グループ方針とずれないよう___を早めに巻き込もうと言う",
+   "scene": "親会社・ガバナンス",
+   "channel": "",
+   "firstDay": 2,
+   "days": [
+    2
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0010",
+   "frame": "To stay compliant with group standards, we'll need to align ___ with [headquarters'] requirements.",
+   "ja": "グループ基準に沿うよう___を本社要件に合わせる必要があると言う",
+   "scene": "親会社・ガバナンス",
+   "channel": "",
+   "firstDay": 2,
+   "days": [
+    2
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0011",
+   "frame": "Let me walk you through ___.",
+   "ja": "___を順を追って説明すると切り出す",
+   "scene": "プレゼン・説明",
+   "channel": "",
+   "firstDay": 3,
+   "days": [
+    3
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0012",
+   "frame": "What this data tells us is that ___.",
+   "ja": "このデータからわかるのは___だと示す",
+   "scene": "プレゼン・説明",
+   "channel": "",
+   "firstDay": 3,
+   "days": [
+    3
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0013",
+   "frame": "To put this into perspective, ___.",
+   "ja": "わかりやすく比較すると___だと補足する",
+   "scene": "プレゼン・説明",
+   "channel": "",
+   "firstDay": 3,
+   "days": [
+    3
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0014",
+   "frame": "The key takeaway here is ___.",
+   "ja": "ここでの要点は___だとまとめる",
+   "scene": "プレゼン・説明",
+   "channel": "",
+   "firstDay": 3,
+   "days": [
+    3
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0015",
+   "frame": "I'd like to draw your attention to ___.",
+   "ja": "___に注目してほしいと促す",
+   "scene": "プレゼン・説明",
+   "channel": "",
+   "firstDay": 3,
+   "days": [
+    3
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0016",
+   "frame": "I'm writing to follow up on ___.",
+   "ja": "___の件でフォローの連絡をすると書き出す",
+   "scene": "メール定型",
+   "channel": "",
+   "firstDay": 4,
+   "days": [
+    4,
+    18
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0017",
+   "frame": "Please find attached ___ for your reference.",
+   "ja": "参考として___を添付したと伝える",
+   "scene": "メール定型",
+   "channel": "",
+   "firstDay": 4,
+   "days": [
+    4
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0018",
+   "frame": "I wanted to flag ___ before we proceed.",
+   "ja": "進める前に___を指摘しておきたいと伝える",
+   "scene": "メール定型",
+   "channel": "",
+   "firstDay": 4,
+   "days": [
+    4
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0019",
+   "frame": "Let me know if ___ works for you.",
+   "ja": "___で都合がよいか知らせてほしいと頼む",
+   "scene": "メール定型",
+   "channel": "",
+   "firstDay": 4,
+   "days": [
+    4
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0020",
+   "frame": "Apologies for the delay in ___.",
+   "ja": "___が遅れたことを詫びる",
+   "scene": "メール定型",
+   "channel": "",
+   "firstDay": 4,
+   "days": [
+    4,
+    22
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0021",
+   "frame": "Let's park ___ and circle back to it later.",
+   "ja": "___はいったん保留して後で戻ろうと言う",
+   "scene": "会議進行",
+   "channel": "",
+   "firstDay": 6,
+   "days": [
+    6
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0022",
+   "frame": "Before we move on, does anyone have concerns about ___?",
+   "ja": "次に進む前に___に懸念がないか確認する",
+   "scene": "会議進行",
+   "channel": "",
+   "firstDay": 6,
+   "days": [
+    6
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0023",
+   "frame": "Let's make sure we're aligned on ___ before we wrap up.",
+   "ja": "終わる前に___の認識を揃えようと言う",
+   "scene": "会議進行",
+   "channel": "",
+   "firstDay": 6,
+   "days": [
+    6,
+    18
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0024",
+   "frame": "We're running a bit short on time, so let's fast-forward to ___.",
+   "ja": "時間が押しているので___に飛ばそうと言う",
+   "scene": "会議進行",
+   "channel": "",
+   "firstDay": 6,
+   "days": [
+    6
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0025",
+   "frame": "Let's go around the room — does anyone have input on ___?",
+   "ja": "順番に___について意見を聞く",
+   "scene": "会議進行",
+   "channel": "",
+   "firstDay": 6,
+   "days": [
+    6
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0026",
+   "frame": "We'd be open to ___, but only if ___.",
+   "ja": "条件付きなら___に応じられると伝える",
+   "scene": "交渉・押し返し",
+   "channel": "",
+   "firstDay": 7,
+   "days": [
+    7
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0027",
+   "frame": "I don't think ___ is realistic given ___.",
+   "ja": "___を考えると___は現実的でないと言う",
+   "scene": "交渉・押し返し",
+   "channel": "",
+   "firstDay": 7,
+   "days": [
+    7,
+    20
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0028",
+   "frame": "Can we push back on ___ and see if there's some flexibility?",
+   "ja": "___に押し返して余地がないか探ろうと言う",
+   "scene": "交渉・押し返し",
+   "channel": "",
+   "firstDay": 7,
+   "days": [
+    7
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0029",
+   "frame": "Before we commit to ___, we'd need to understand ___.",
+   "ja": "___を約束する前に___を理解する必要があると言う",
+   "scene": "交渉・押し返し",
+   "channel": "",
+   "firstDay": 7,
+   "days": [
+    7
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0030",
+   "frame": "That's not something we can budge on, but we could look at ___.",
+   "ja": "そこは譲れないが___なら検討できると伝える",
+   "scene": "交渉・押し返し",
+   "channel": "",
+   "firstDay": 7,
+   "days": [
+    7
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0031",
+   "frame": "We're going to need ___ from your side before we can move forward.",
+   "ja": "進めるにはそちらから___が必要だと伝える",
+   "scene": "クライアント・ベンダー管理",
+   "channel": "",
+   "firstDay": 8,
+   "days": [
+    8
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0032",
+   "frame": "Could you clarify what's causing the delay on ___?",
+   "ja": "___の遅れの原因を説明してほしいと頼む",
+   "scene": "クライアント・ベンダー管理",
+   "channel": "",
+   "firstDay": 8,
+   "days": [
+    8
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0033",
+   "frame": "We'd like to keep ___ as the point of contact going forward.",
+   "ja": "今後も___を窓口にしたいと伝える",
+   "scene": "クライアント・ベンダー管理",
+   "channel": "",
+   "firstDay": 8,
+   "days": [
+    8
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0034",
+   "frame": "This is starting to impact ___ on our end.",
+   "ja": "こちらの___に影響が出始めていると伝える",
+   "scene": "クライアント・ベンダー管理",
+   "channel": "",
+   "firstDay": 8,
+   "days": [
+    8
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0035",
+   "frame": "Let's set up a regular check-in on ___ going forward.",
+   "ja": "今後___について定期的に確認の場を設けようと提案する",
+   "scene": "クライアント・ベンダー管理",
+   "channel": "",
+   "firstDay": 8,
+   "days": [
+    8,
+    19
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0036",
+   "frame": "This falls under ___'s purview, so we can't make the call unilaterally.",
+   "ja": "___の管轄なので独断では決められないと言う",
+   "scene": "親会社・ガバナンス",
+   "channel": "",
+   "firstDay": 9,
+   "days": [
+    9
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0037",
+   "frame": "We're on the hook for ___ if this goes sideways.",
+   "ja": "うまくいかなければ___の責任はこちらにあると言う",
+   "scene": "親会社・ガバナンス",
+   "channel": "",
+   "firstDay": 9,
+   "days": [
+    9
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0038",
+   "frame": "We need to get buy-in from ___ before we roll this out group-wide.",
+   "ja": "グループ展開前に___の賛同を得る必要があると言う",
+   "scene": "親会社・ガバナンス",
+   "channel": "",
+   "firstDay": 9,
+   "days": [
+    9
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0039",
+   "frame": "Ultimately, the decision rests with ___.",
+   "ja": "最終的な判断は___にあると言う",
+   "scene": "親会社・ガバナンス",
+   "channel": "",
+   "firstDay": 9,
+   "days": [
+    9
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0040",
+   "frame": "We need to flag this up to ___ before we proceed.",
+   "ja": "進める前に___に上げておく必要があると言う",
+   "scene": "親会社・ガバナンス",
+   "channel": "",
+   "firstDay": 9,
+   "days": [
+    9
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0041",
+   "frame": "Let's zoom in on ___ for a moment.",
+   "ja": "少し___に絞って見ようと言う",
+   "scene": "プレゼン・説明",
+   "channel": "",
+   "firstDay": 10,
+   "days": [
+    10
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0042",
+   "frame": "What this means for us is ___.",
+   "ja": "これが自分たちにとって意味するのは___だと言う",
+   "scene": "プレゼン・説明",
+   "channel": "",
+   "firstDay": 10,
+   "days": [
+    10,
+    22
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0043",
+   "frame": "One thing worth flagging here is ___.",
+   "ja": "ここで一つ指摘しておきたいのは___だと言う",
+   "scene": "プレゼン・説明",
+   "channel": "",
+   "firstDay": 10,
+   "days": [
+    10
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0044",
+   "frame": "Compared to ___, ___ stands out.",
+   "ja": "___と比べて___が際立っていると示す",
+   "scene": "プレゼン・説明",
+   "channel": "",
+   "firstDay": 10,
+   "days": [
+    10
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0045",
+   "frame": "So, where does that leave us? ___.",
+   "ja": "で、結局どうなるか——___だとまとめる",
+   "scene": "プレゼン・説明",
+   "channel": "",
+   "firstDay": 10,
+   "days": [
+    10
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0046",
+   "frame": "Just a quick note to confirm ___.",
+   "ja": "___の確認のため一言連絡する",
+   "scene": "メール定型",
+   "channel": "",
+   "firstDay": 11,
+   "days": [
+    11,
+    24
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0047",
+   "frame": "Thank you for your patience while we ___.",
+   "ja": "___する間待ってくれたことに礼を言う",
+   "scene": "メール定型",
+   "channel": "",
+   "firstDay": 11,
+   "days": [
+    11,
+    19
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0048",
+   "frame": "Please don't hesitate to reach out if ___.",
+   "ja": "___ならいつでも遠慮なく連絡してほしいと伝える",
+   "scene": "メール定型",
+   "channel": "",
+   "firstDay": 11,
+   "days": [
+    11,
+    17,
+    37
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0049",
+   "frame": "I'll circle back once I have an update on ___.",
+   "ja": "___の続報が入ったらまた連絡すると伝える",
+   "scene": "メール定型",
+   "channel": "",
+   "firstDay": 11,
+   "days": [
+    11,
+    18
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0050",
+   "frame": "For ease of reference, I've summarized ___ below.",
+   "ja": "参照しやすいよう___を下にまとめたと伝える",
+   "scene": "メール定型",
+   "channel": "",
+   "firstDay": 11,
+   "days": [
+    11,
+    23
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0051",
+   "frame": "Let's kick off with ___.",
+   "ja": "___から始めようと切り出す",
+   "scene": "会議進行",
+   "channel": "",
+   "firstDay": 13,
+   "days": [
+    13,
+    19
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0052",
+   "frame": "Let's take ___ offline.",
+   "ja": "___は会議の外で別途話そうと言う",
+   "scene": "会議進行",
+   "channel": "",
+   "firstDay": 13,
+   "days": [
+    13
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0053",
+   "frame": "So just to make sure we're all on the same page, ___.",
+   "ja": "全員の認識が同じか確認するため___と言い直す",
+   "scene": "会議進行",
+   "channel": "",
+   "firstDay": 13,
+   "days": [
+    13,
+    17,
+    26
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0054",
+   "frame": "Can I get someone to own ___?",
+   "ja": "誰か___を担当してくれないかと募る",
+   "scene": "会議進行",
+   "channel": "",
+   "firstDay": 13,
+   "days": [
+    13,
+    25
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0055",
+   "frame": "We've got about ___ left, so let's ___.",
+   "ja": "残り___くらいなので___しようと言う",
+   "scene": "会議進行",
+   "channel": "",
+   "firstDay": 13,
+   "days": [
+    13,
+    20
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0056",
+   "frame": "We'd need ___ in return if we're going to ___.",
+   "ja": "___するなら見返りに___が必要だと言う",
+   "scene": "交渉・押し返し",
+   "channel": "",
+   "firstDay": 14,
+   "days": [
+    14
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0057",
+   "frame": "Is there any room to move on ___?",
+   "ja": "___に調整の余地はあるか尋ねる",
+   "scene": "交渉・押し返し",
+   "channel": "",
+   "firstDay": 14,
+   "days": [
+    14,
+    21
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0058",
+   "frame": "Where we really can't move is ___.",
+   "ja": "どうしても譲れないのは___だと言う",
+   "scene": "交渉・押し返し",
+   "channel": "",
+   "firstDay": 14,
+   "days": [
+    14
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0059",
+   "frame": "What would it take for you to ___?",
+   "ja": "___してもらうには何が必要かを尋ねる",
+   "scene": "交渉・押し返し",
+   "channel": "",
+   "firstDay": 14,
+   "days": [
+    14
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0060",
+   "frame": "We can live with ___, as long as ___.",
+   "ja": "___なら___で構わないと受け入れる",
+   "scene": "交渉・押し返し",
+   "channel": "",
+   "firstDay": 14,
+   "days": [
+    14
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0061",
+   "frame": "Let's get ___ in writing so we're all on the same page.",
+   "ja": "認識を揃えるため___を書面にしようと言う",
+   "scene": "クライアント・ベンダー管理",
+   "channel": "",
+   "firstDay": 15,
+   "days": [
+    15
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0062",
+   "frame": "At this point, ___ is becoming a blocker for us.",
+   "ja": "今や___が進行の妨げになっていると伝える",
+   "scene": "クライアント・ベンダー管理",
+   "channel": "",
+   "firstDay": 15,
+   "days": [
+    15
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0063",
+   "frame": "We're not in a position to move forward until ___ is sorted out.",
+   "ja": "___が解決するまで進められないと伝える",
+   "scene": "クライアント・ベンダー管理",
+   "channel": "",
+   "firstDay": 15,
+   "days": [
+    15
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0064",
+   "frame": "Could we get a firm commitment on ___?",
+   "ja": "___について確約をもらえないか頼む",
+   "scene": "クライアント・ベンダー管理",
+   "channel": "",
+   "firstDay": 15,
+   "days": [
+    15
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0065",
+   "frame": "We're seeing some inconsistency in ___ — could you take a look?",
+   "ja": "___に不整合があるので見てほしいと頼む",
+   "scene": "クライアント・ベンダー管理",
+   "channel": "",
+   "firstDay": 15,
+   "days": [
+    15
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0066",
+   "frame": "This is above my authority — I'd need to check with ___.",
+   "ja": "自分の権限外なので___に確認が必要だと言う",
+   "scene": "親会社・ガバナンス",
+   "channel": "",
+   "firstDay": 16,
+   "days": [
+    16
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0067",
+   "frame": "We need to keep a paper trail on ___ in case this comes up in an audit.",
+   "ja": "監査に備えて___の記録を残す必要があると言う",
+   "scene": "親会社・ガバナンス",
+   "channel": "",
+   "firstDay": 16,
+   "days": [
+    16
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0068",
+   "frame": "We'd be setting a precedent if we ___, so let's get this vetted first.",
+   "ja": "___すると前例になるので先に精査しようと言う",
+   "scene": "親会社・ガバナンス",
+   "channel": "",
+   "firstDay": 16,
+   "days": [
+    16
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0069",
+   "frame": "We're expected to cascade ___ down to the group companies.",
+   "ja": "___をグループ会社に展開することが求められていると言う",
+   "scene": "親会社・ガバナンス",
+   "channel": "",
+   "firstDay": 16,
+   "days": [
+    16
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0070",
+   "frame": "We should pressure-test this with ___ before it goes external.",
+   "ja": "外に出す前に___と検証しておくべきだと言う",
+   "scene": "親会社・ガバナンス",
+   "channel": "",
+   "firstDay": 16,
+   "days": [
+    16
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0071",
+   "frame": "Just a quick intro — I'm ___, and I'll be ___.",
+   "ja": "簡単に名乗り、自分の役割を伝える",
+   "scene": "プロジェクトメンバーへの最初の挨拶",
+   "channel": "Teams",
+   "firstDay": 17,
+   "days": [
+    17
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0072",
+   "frame": "Looking forward to working with you on ___.",
+   "ja": "___で一緒に仕事するのを楽しみにしていると伝える",
+   "scene": "プロジェクトメンバーへの最初の挨拶",
+   "channel": "Teams",
+   "firstDay": 17,
+   "days": [
+    17,
+    23,
+    40
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0073",
+   "frame": "I'll be your main point of contact for ___.",
+   "ja": "___については自分が主な窓口になると伝える",
+   "scene": "プロジェクトメンバーへの最初の挨拶",
+   "channel": "Teams",
+   "firstDay": 17,
+   "days": [
+    17,
+    21
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0074",
+   "frame": "I'm reaching out because ___.",
+   "ja": "___の件で連絡したと用件を切り出す",
+   "scene": "初めての相手への丁寧な依頼",
+   "channel": "Outlook",
+   "firstDay": 17,
+   "days": [
+    17,
+    29
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0075",
+   "frame": "Would you be able to ___ by ___?",
+   "ja": "___までに___してもらえるか丁寧に頼む",
+   "scene": "初めての相手への丁寧な依頼",
+   "channel": "Outlook",
+   "firstDay": 17,
+   "days": [
+    17,
+    20
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0076",
+   "frame": "Sorry, you cut out for a second — could you say that again?",
+   "ja": "音声が一瞬途切れたのでもう一度言ってほしいと頼む",
+   "scene": "聞き返し・意図確認・認識合わせ",
+   "channel": "会議",
+   "firstDay": 17,
+   "days": [
+    17
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0077",
+   "frame": "Just so I'm clear, are you saying ___?",
+   "ja": "念のため、___ということかと確認する",
+   "scene": "聞き返し・意図確認・認識合わせ",
+   "channel": "会議",
+   "firstDay": 17,
+   "days": [
+    17,
+    32
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0078",
+   "frame": "Would any of the following times work for you?",
+   "ja": "以下の候補日時で都合のよいものがあるか尋ねる",
+   "scene": "日程調整（社外に候補日を出す・時差を踏まえる）",
+   "channel": "Outlook",
+   "firstDay": 18,
+   "days": [
+    18
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0079",
+   "frame": "All the times above are in ___, so happy to work around your time zone.",
+   "ja": "上記は___時間なので、そちらの時差に合わせると伝える",
+   "scene": "日程調整（社外に候補日を出す・時差を踏まえる）",
+   "channel": "Outlook",
+   "firstDay": 18,
+   "days": [
+    18
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0080",
+   "frame": "Just following up on ___ — any update on your end?",
+   "ja": "___の件、その後どうなったかやんわり尋ねる",
+   "scene": "催促・フォロー（返信をやんわり催促する）",
+   "channel": "Teams",
+   "firstDay": 18,
+   "days": [
+    18,
+    30
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0081",
+   "frame": "No rush — I just wanted to make sure ___ is on your radar.",
+   "ja": "急がないが___を気に留めておいてほしいと伝える",
+   "scene": "催促・フォロー（返信をやんわり催促する）",
+   "channel": "Teams",
+   "firstDay": 18,
+   "days": [
+    18,
+    25
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0082",
+   "frame": "So, to recap — ___.",
+   "ja": "まとめると___だと締める",
+   "scene": "会議の締め（要点のまとめ・次のアクション確認）",
+   "channel": "会議",
+   "firstDay": 18,
+   "days": [
+    18
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0083",
+   "frame": "Just to confirm the next steps: ___ will ___ by ___.",
+   "ja": "次のアクションとして誰がいつまでに何をするか確認する",
+   "scene": "会議の締め（要点のまとめ・次のアクション確認）",
+   "channel": "会議",
+   "firstDay": 18,
+   "days": [
+    18
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0084",
+   "frame": "I'm afraid we won't be able to ___ this time around.",
+   "ja": "申し訳ないが今回は___できないと断る",
+   "scene": "依頼をやんわり断り、代案を出す",
+   "channel": "Outlook",
+   "firstDay": 19,
+   "days": [
+    19,
+    27,
+    40
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0085",
+   "frame": "What we could do instead is ___.",
+   "ja": "代わりに___ならできると代案を出す",
+   "scene": "依頼をやんわり断り、代案を出す",
+   "channel": "Outlook",
+   "firstDay": 19,
+   "days": [
+    19,
+    22,
+    35
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0086",
+   "frame": "There's no rush on ___ — whenever you get a chance is fine.",
+   "ja": "___は急がないので手が空いたときでよいと伝える",
+   "scene": "相手を楽にする一言（急ぎでない／気軽に聞いて）",
+   "channel": "Teams",
+   "firstDay": 19,
+   "days": [
+    19,
+    28
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0087",
+   "frame": "Feel free to ___ if ___.",
+   "ja": "___なら気軽に___してほしいと伝える",
+   "scene": "相手を楽にする一言（急ぎでない／気軽に聞いて）",
+   "channel": "Teams",
+   "firstDay": 19,
+   "days": [
+    19,
+    26
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0088",
+   "frame": "Thanks for making the time so ___ on your end.",
+   "ja": "そちらは___な時間なのに時間を取ってくれたことに礼を言う",
+   "scene": "スモールトーク（出張・時差）から議題へ",
+   "channel": "会議",
+   "firstDay": 19,
+   "days": [
+    19
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0089",
+   "frame": "How was your trip to ___?",
+   "ja": "___への出張はどうだったか尋ねる",
+   "scene": "スモールトーク（出張・時差）から議題へ",
+   "channel": "会議",
+   "firstDay": 19,
+   "days": [
+    19,
+    33
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0090",
+   "frame": "Quick update on ___: ___.",
+   "ja": "___について簡単に状況を共有する",
+   "scene": "進捗共有（状況を短く報告する・遅れを伝える）",
+   "channel": "Teams",
+   "firstDay": 20,
+   "days": [
+    20,
+    27
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0091",
+   "frame": "___ is running a bit behind schedule.",
+   "ja": "___が少し予定より遅れていると伝える",
+   "scene": "進捗共有（状況を短く報告する・遅れを伝える）",
+   "channel": "Teams",
+   "firstDay": 20,
+   "days": [
+    20
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0092",
+   "frame": "Let me quickly run through ___.",
+   "ja": "___をざっと説明すると言う",
+   "scene": "会議の入り（アジェンダ確認・画面共有）",
+   "channel": "会議",
+   "firstDay": 20,
+   "days": [
+    20,
+    24,
+    36
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0093",
+   "frame": "I'll share ___ — can everyone see it OK?",
+   "ja": "___を画面共有し、見えているか確認する",
+   "scene": "会議の入り（アジェンダ確認・画面共有）",
+   "channel": "会議",
+   "firstDay": 20,
+   "days": [
+    20
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0094",
+   "frame": "I'm happy to let you know that ___ is now complete.",
+   "ja": "___が完了したことを報告する",
+   "scene": "進捗共有（完了を知らせる）",
+   "channel": "Outlook",
+   "firstDay": 20,
+   "days": [
+    20
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0095",
+   "frame": "The only outstanding item is ___, which we expect to ___ by ___.",
+   "ja": "残っているのは___だけで、いつまでに片づく見込みかを伝える",
+   "scene": "進捗共有（完了を知らせる）",
+   "channel": "Outlook",
+   "firstDay": 20,
+   "days": [
+    20,
+    23
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0096",
+   "frame": "Welcome to the team, ___ — great to have you on board!",
+   "ja": "新メンバーをチームに歓迎する",
+   "scene": "関係づくり（新メンバーを歓迎する）",
+   "channel": "Teams",
+   "firstDay": 21,
+   "days": [
+    21
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0097",
+   "frame": "Let me know if there's anything you need to get up to speed on ___.",
+   "ja": "___に慣れるために必要なものがあれば言ってほしいと伝える",
+   "scene": "関係づくり（新メンバーを歓迎する）",
+   "channel": "Teams",
+   "firstDay": 21,
+   "days": [
+    21,
+    32
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0098",
+   "frame": "Would you mind taking a quick look at ___?",
+   "ja": "___をざっと見てもらえないか頼む",
+   "scene": "依頼（レビューを頼む）",
+   "channel": "会議",
+   "firstDay": 21,
+   "days": [
+    21,
+    34
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0099",
+   "frame": "I'd especially appreciate your input on ___.",
+   "ja": "特に___について意見をもらえると助かると伝える",
+   "scene": "依頼（レビューを頼む）",
+   "channel": "会議",
+   "firstDay": 21,
+   "days": [
+    21
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0100",
+   "frame": "Thanks again for ___ today.",
+   "ja": "今日の___について改めて礼を言う",
+   "scene": "催促・フォロー（会議後のフォローメール）",
+   "channel": "Outlook",
+   "firstDay": 21,
+   "days": [
+    21,
+    24
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0101",
+   "frame": "As discussed, we'll ___.",
+   "ja": "話したとおり、こちらは___すると確認する",
+   "scene": "催促・フォロー（会議後のフォローメール）",
+   "channel": "Outlook",
+   "firstDay": 21,
+   "days": [
+    21,
+    29
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0102",
+   "frame": "Please let me know if I've missed anything.",
+   "ja": "漏れがあれば知らせてほしいと頼む",
+   "scene": "催促・フォロー（会議後のフォローメール）",
+   "channel": "Outlook",
+   "firstDay": 21,
+   "days": [
+    21
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0103",
+   "frame": "It took a bit longer than expected to ___.",
+   "ja": "___に思ったより時間がかかったと説明する",
+   "scene": "感謝・お詫び（返信の遅れを詫びる・対応に礼を言う）",
+   "channel": "Outlook",
+   "firstDay": 22,
+   "days": [
+    22,
+    25
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0104",
+   "frame": "I really appreciate you ___ing.",
+   "ja": "___してくれたことに心から感謝する",
+   "scene": "感謝・お詫び（返信の遅れを詫びる・対応に礼を言う）",
+   "channel": "Outlook",
+   "firstDay": 22,
+   "days": [
+    22,
+    26
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0105",
+   "frame": "Would it be possible to push ___ back to ___?",
+   "ja": "___を___に後ろ倒しできないか頼む",
+   "scene": "日程調整（リスケをお願いする）",
+   "channel": "Teams",
+   "firstDay": 22,
+   "days": [
+    22,
+    28
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0106",
+   "frame": "Sorry for the short notice, but ___.",
+   "ja": "直前の連絡で申し訳ないが___と伝える",
+   "scene": "日程調整（リスケをお願いする）",
+   "channel": "Teams",
+   "firstDay": 22,
+   "days": [
+    22,
+    36
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0107",
+   "frame": "How was your ___?",
+   "ja": "___（週末・休暇）はどうだったか尋ねる",
+   "scene": "スモールトーク（週末・休暇）から議題へ",
+   "channel": "会議",
+   "firstDay": 22,
+   "days": [
+    22
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0108",
+   "frame": "I'll be out (of the office) from ___ to ___.",
+   "ja": "___から___まで不在にすると伝える",
+   "scene": "スモールトーク（週末・休暇）から議題へ",
+   "channel": "会議",
+   "firstDay": 22,
+   "days": [
+    22
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0109",
+   "frame": "I'm with ___, and I mainly work on ___.",
+   "ja": "___所属で主に___を担当していると名乗る",
+   "scene": "関係づくり（キックオフ通話で自己紹介する）",
+   "channel": "会議",
+   "firstDay": 23,
+   "days": [
+    23,
+    35
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0110",
+   "frame": "(On this project,) I'll be handling ___.",
+   "ja": "このプロジェクトでは___を担当すると伝える",
+   "scene": "関係づくり（キックオフ通話で自己紹介する）",
+   "channel": "会議",
+   "firstDay": 23,
+   "days": [
+    23
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0111",
+   "frame": "Could you send over ___ (when you get a chance)?",
+   "ja": "手が空いたときに___を送ってほしいと頼む",
+   "scene": "依頼（資料や情報の提供を頼む）",
+   "channel": "Outlook",
+   "firstDay": 23,
+   "days": [
+    23,
+    30
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0112",
+   "frame": "It would help a lot if we could get ___ by ___.",
+   "ja": "___までに___をもらえると大変助かると伝える",
+   "scene": "依頼（資料や情報の提供を頼む）",
+   "channel": "Outlook",
+   "firstDay": 23,
+   "days": [
+    23,
+    38
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0113",
+   "frame": "Just a friendly reminder that ___ (is due ___).",
+   "ja": "___の期限が近いことを軽くリマインドする",
+   "scene": "催促・フォロー（期限前にリマインドする）",
+   "channel": "Teams",
+   "firstDay": 23,
+   "days": [
+    23
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0114",
+   "frame": "Let me know if you need more time on ___.",
+   "ja": "___にもっと時間が必要なら言ってほしいと伝える",
+   "scene": "催促・フォロー（期限前にリマインドする）",
+   "channel": "Teams",
+   "firstDay": 23,
+   "days": [
+    23
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0115",
+   "frame": "My understanding is that ___ — is that right?",
+   "ja": "自分の理解は___だが合っているか確認する",
+   "scene": "確認・認識合わせ（仕様変更の理解を確かめる）",
+   "channel": "Teams",
+   "firstDay": 24,
+   "days": [
+    24
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0116",
+   "frame": "When you say ___, do you mean ___?",
+   "ja": "___というのは___という意味かを確認する",
+   "scene": "確認・認識合わせ（仕様変更の理解を確かめる）",
+   "channel": "Teams",
+   "firstDay": 24,
+   "days": [
+    24
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0117",
+   "frame": "I've got a few things I'd like to cover today: ___.",
+   "ja": "今日扱いたい議題をいくつか示す",
+   "scene": "会議の入り（アイスブレイクからアジェンダへ）",
+   "channel": "会議",
+   "firstDay": 24,
+   "days": [
+    24
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0118",
+   "frame": "Anything you'd like to add to the agenda?",
+   "ja": "アジェンダに追加したいことはないか尋ねる",
+   "scene": "会議の入り（アイスブレイクからアジェンダへ）",
+   "channel": "会議",
+   "firstDay": 24,
+   "days": [
+    24,
+    31
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0119",
+   "frame": "Thanks for turning ___ around so quickly.",
+   "ja": "___を素早く対応してくれたことに礼を言う",
+   "scene": "感謝（対応に礼を言う・短く返す）",
+   "channel": "Outlook",
+   "firstDay": 24,
+   "days": [
+    24,
+    29
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0120",
+   "frame": "That's exactly what I needed.",
+   "ja": "まさに必要としていたものだと伝える",
+   "scene": "感謝（対応に礼を言う・短く返す）",
+   "channel": "Outlook",
+   "firstDay": 24,
+   "days": [
+    24,
+    38
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0121",
+   "frame": "If ___, just ping me.",
+   "ja": "___ならチャットで声をかけてと伝える",
+   "scene": "相手を楽にする一言（何かあれば連絡してほしい）",
+   "channel": "Teams",
+   "firstDay": 25,
+   "days": [
+    25
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0122",
+   "frame": "Just give me a shout if ___.",
+   "ja": "___なら気軽に声をかけてと伝える",
+   "scene": "相手を楽にする一言（何かあれば連絡してほしい）",
+   "channel": "Teams",
+   "firstDay": 25,
+   "days": [
+    25
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0123",
+   "frame": "Can I leave ___ with you?",
+   "ja": "___を任せてよいか確認する",
+   "scene": "会議の締め（次のアクションの確認）",
+   "channel": "会議",
+   "firstDay": 25,
+   "days": [
+    25,
+    31
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0124",
+   "frame": "Let's aim to have ___ (done) by ___.",
+   "ja": "___までに___を終える目標にしようと言う",
+   "scene": "会議の締め（次のアクションの確認）",
+   "channel": "会議",
+   "firstDay": 25,
+   "days": [
+    25,
+    28
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0125",
+   "frame": "I wanted to give you a heads-up that ___.",
+   "ja": "___について前もって知らせておきたいと伝える",
+   "scene": "進捗共有（遅れを丁寧に伝える）",
+   "channel": "Outlook",
+   "firstDay": 25,
+   "days": [
+    25,
+    32
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0126",
+   "frame": "We're now looking at ___ rather than ___.",
+   "ja": "___ではなく___になる見込みだと伝える",
+   "scene": "進捗共有（遅れを丁寧に伝える）",
+   "channel": "Outlook",
+   "firstDay": 25,
+   "days": [
+    25
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0127",
+   "frame": "Sorry, I missed the last part — could you go over ___ again?",
+   "ja": "最後が聞き取れなかったので___をもう一度言ってほしいと頼む",
+   "scene": "確認・聞き返し（回線が悪く聞き取れない）",
+   "channel": "会議",
+   "firstDay": 26,
+   "days": [
+    26,
+    37
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0128",
+   "frame": "You're breaking up a bit on my end.",
+   "ja": "そちらの音声が途切れていると伝える",
+   "scene": "確認・聞き返し（回線が悪く聞き取れない）",
+   "channel": "会議",
+   "firstDay": 26,
+   "days": [
+    26,
+    27
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0129",
+   "frame": "Specifically, I'd like your view on whether ___.",
+   "ja": "具体的には___かどうか意見がほしいと観点を示す",
+   "scene": "依頼（レビューを頼む・観点と期限を示す）",
+   "channel": "Outlook",
+   "firstDay": 26,
+   "days": [
+    26
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0130",
+   "frame": "If you could ___ by ___, that would be a great help.",
+   "ja": "___までに___してもらえると大変助かると頼む",
+   "scene": "依頼（レビューを頼む・観点と期限を示す）",
+   "channel": "Outlook",
+   "firstDay": 26,
+   "days": [
+    26
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0131",
+   "frame": "It's been ___ here all week — how's it looking on your end?",
+   "ja": "こちらは今週ずっと___だが、そちらはどうかと尋ねる",
+   "scene": "スモールトーク（天気・時差）から本題へ",
+   "channel": "Teams",
+   "firstDay": 26,
+   "days": [
+    26
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0132",
+   "frame": "I keep forgetting you're ___ hours behind/ahead of us.",
+   "ja": "そちらとの時差が___時間あることをつい忘れると言う",
+   "scene": "スモールトーク（天気・時差）から本題へ",
+   "channel": "Teams",
+   "firstDay": 26,
+   "days": [
+    26,
+    33
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0133",
+   "frame": "I just wanted to check in on ___.",
+   "ja": "___の件がどうなっているか確認したいと伝える",
+   "scene": "催促・フォロー（返信をやんわり催促する・丁寧な型）",
+   "channel": "Outlook",
+   "firstDay": 27,
+   "days": [
+    27
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0134",
+   "frame": "Could you let me know when we might expect ___?",
+   "ja": "___はいつごろになりそうか教えてほしいと頼む",
+   "scene": "催促・フォロー（返信をやんわり催促する・丁寧な型）",
+   "channel": "Outlook",
+   "firstDay": 27,
+   "days": [
+    27,
+    30
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0135",
+   "frame": "It's been a while since ___.",
+   "ja": "___以来久しぶりだと言う",
+   "scene": "関係づくり（既存メンバーと近況共有・雑談から入る）",
+   "channel": "会議",
+   "firstDay": 27,
+   "days": [
+    27
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0136",
+   "frame": "How are things going on your side (with ___)?",
+   "ja": "そちらの___の状況はどうか尋ねる",
+   "scene": "関係づくり（既存メンバーと近況共有・雑談から入る）",
+   "channel": "会議",
+   "firstDay": 27,
+   "days": [
+    27,
+    41
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0137",
+   "frame": "That might be tricky on our side — ___.",
+   "ja": "こちらとしてはそれは少し難しいとやんわり伝える",
+   "scene": "やんわり断る・保留する（短く返す）",
+   "channel": "Teams",
+   "firstDay": 27,
+   "days": [
+    27
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0138",
+   "frame": "Can I come back to you on ___?",
+   "ja": "___については改めて回答させてほしいと保留する",
+   "scene": "やんわり断る・保留する（短く返す）",
+   "channel": "Teams",
+   "firstDay": 27,
+   "days": [
+    27
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0139",
+   "frame": "Would ___ your time work (for you)?",
+   "ja": "そちらの時間で___は都合がよいか尋ねる",
+   "scene": "日程調整（時差を踏まえて調整する）",
+   "channel": "Teams",
+   "firstDay": 28,
+   "days": [
+    28,
+    42
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0140",
+   "frame": "Anything after ___ works for me.",
+   "ja": "___以降ならいつでも大丈夫だと伝える",
+   "scene": "日程調整（時差を踏まえて調整する）",
+   "channel": "Teams",
+   "firstDay": 28,
+   "days": [
+    28,
+    39
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0141",
+   "frame": "Good news — ___ is now ___.",
+   "ja": "朗報として___が___になったと伝える",
+   "scene": "進捗共有（完了を知らせる）",
+   "channel": "会議",
+   "firstDay": 28,
+   "days": [
+    28,
+    35
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0142",
+   "frame": "We've closed out ___, so ___.",
+   "ja": "___は片づいたので次は___だと伝える",
+   "scene": "進捗共有（完了を知らせる）",
+   "channel": "会議",
+   "firstDay": 28,
+   "days": [
+    28
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0143",
+   "frame": "Happy to ___ if that's easier.",
+   "ja": "そのほうが楽なら___すると申し出る",
+   "scene": "相手を楽にする一言（気軽に質問していいと伝える）",
+   "channel": "Outlook",
+   "firstDay": 28,
+   "days": [
+    28,
+    31
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0144",
+   "frame": "Any questions ___, just send them my way.",
+   "ja": "___について質問があれば気軽に送ってほしいと伝える",
+   "scene": "相手を楽にする一言（気軽に質問していいと伝える）",
+   "channel": "Outlook",
+   "firstDay": 28,
+   "days": [
+    28,
+    34
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0145",
+   "frame": "Where we've landed is ___.",
+   "ja": "結論として落ち着いたのは___だとまとめる",
+   "scene": "会議の締め（要点のまとめ・着地点の確認）",
+   "channel": "会議",
+   "firstDay": 29,
+   "days": [
+    29
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0146",
+   "frame": "I'll write ___ up and send it around.",
+   "ja": "___をまとめて皆に送ると伝える",
+   "scene": "会議の締め（要点のまとめ・着地点の確認）",
+   "channel": "会議",
+   "firstDay": 29,
+   "days": [
+    29,
+    36
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0147",
+   "frame": "Sorry to message you out of the blue — ___.",
+   "ja": "突然の連絡を詫びてから用件に入る",
+   "scene": "依頼（初めての相手に短く依頼する）",
+   "channel": "Teams",
+   "firstDay": 29,
+   "days": [
+    29
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0148",
+   "frame": "___ suggested I reach out to you about ___.",
+   "ja": "___から___の件であなたに連絡するよう勧められたと伝える",
+   "scene": "依頼（初めての相手に短く依頼する）",
+   "channel": "Teams",
+   "firstDay": 29,
+   "days": [
+    29
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0149",
+   "frame": "I just wanted to say thanks for ___.",
+   "ja": "本題の前に___について一言礼を言う",
+   "scene": "感謝（対応に礼を言う・本題の前に）",
+   "channel": "会議",
+   "firstDay": 29,
+   "days": [
+    29,
+    43
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0150",
+   "frame": "___ made a big difference on our end.",
+   "ja": "___がこちらにとって大きな助けになったと伝える",
+   "scene": "感謝（対応に礼を言う・本題の前に）",
+   "channel": "会議",
+   "firstDay": 29,
+   "days": [
+    29
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0151",
+   "frame": "Just to make sure I've understood correctly, ___.",
+   "ja": "正しく理解できているか確認するため___と言い直す",
+   "scene": "確認・認識合わせ（仕様変更の理解を確かめる・丁寧な型）",
+   "channel": "Outlook",
+   "firstDay": 30,
+   "days": [
+    30
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0152",
+   "frame": "Could you confirm whether ___?",
+   "ja": "___かどうか確認してほしいと頼む",
+   "scene": "確認・認識合わせ（仕様変更の理解を確かめる・丁寧な型）",
+   "channel": "Outlook",
+   "firstDay": 30,
+   "days": [
+    30
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0153",
+   "frame": "Did you get up to much over the weekend?",
+   "ja": "週末は何かしたか尋ねる",
+   "scene": "スモールトーク（週末）から本題へ",
+   "channel": "Teams",
+   "firstDay": 30,
+   "days": [
+    30
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0154",
+   "frame": "Nothing much — just ___.",
+   "ja": "特に何も、___くらいだと答える",
+   "scene": "スモールトーク（週末）から本題へ",
+   "channel": "Teams",
+   "firstDay": 30,
+   "days": [
+    30
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0155",
+   "frame": "I just wanted to touch base on ___.",
+   "ja": "___について少し確認したくて連絡したと切り出す",
+   "scene": "催促・フォロー（会議後のフォロー通話）",
+   "channel": "会議",
+   "firstDay": 30,
+   "days": [
+    30,
+    33
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0156",
+   "frame": "Did you manage to ___?",
+   "ja": "___できたかどうか尋ねる",
+   "scene": "催促・フォロー（会議後のフォロー通話）",
+   "channel": "会議",
+   "firstDay": 30,
+   "days": [
+    30,
+    44
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0157",
+   "frame": "Do you happen to have ___?",
+   "ja": "もしかして___を持っていないか尋ねる",
+   "scene": "依頼（資料や情報の提供を口頭で頼む）",
+   "channel": "会議",
+   "firstDay": 31,
+   "days": [
+    31
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0158",
+   "frame": "Who would be the best person to ask about ___?",
+   "ja": "___については誰に聞くのがよいか尋ねる",
+   "scene": "依頼（資料や情報の提供を口頭で頼む）",
+   "channel": "会議",
+   "firstDay": 31,
+   "days": [
+    31
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0159",
+   "frame": "Ahead of ___, here's a quick agenda.",
+   "ja": "___に先立って簡単なアジェンダを送る",
+   "scene": "会議の入り（アジェンダを事前にメールで送る）",
+   "channel": "Outlook",
+   "firstDay": 31,
+   "days": [
+    31,
+    45
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0160",
+   "frame": "The main thing I'd like to get out of ___ is ___.",
+   "ja": "___で一番得たい成果は___だと示す",
+   "scene": "会議の入り（アジェンダを事前にメールで送る）",
+   "channel": "Outlook",
+   "firstDay": 31,
+   "days": [
+    31,
+    38
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0161",
+   "frame": "We're a bit stretched at the moment, so ___.",
+   "ja": "今は手一杯なので___だと伝える",
+   "scene": "やんわり断る・代案を出す",
+   "channel": "Teams",
+   "firstDay": 31,
+   "days": [
+    31,
+    34
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0162",
+   "frame": "Would it help if I/we ___?",
+   "ja": "こちらが___すれば助けになるか申し出る",
+   "scene": "やんわり断る・代案を出す",
+   "channel": "Teams",
+   "firstDay": 31,
+   "days": [
+    31
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0163",
+   "frame": "Please join me in welcoming ___ to ___.",
+   "ja": "___を___に迎えることを皆に紹介する",
+   "scene": "関係づくり（新メンバーをチームに紹介する・歓迎メール）",
+   "channel": "Outlook",
+   "firstDay": 32,
+   "days": [
+    32
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0164",
+   "frame": "___ will be joining us as ___.",
+   "ja": "___が___として加わると紹介する",
+   "scene": "関係づくり（新メンバーをチームに紹介する・歓迎メール）",
+   "channel": "Outlook",
+   "firstDay": 32,
+   "days": [
+    32
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0165",
+   "frame": "___ is (broadly) on track for ___.",
+   "ja": "___はおおむね___に向けて予定どおりだと報告する",
+   "scene": "進捗共有（状況を短く口頭で報告する）",
+   "channel": "会議",
+   "firstDay": 32,
+   "days": [
+    32,
+    39
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0166",
+   "frame": "Nothing's blocking us at the moment — ___.",
+   "ja": "今のところ妨げになっていることはないと伝える",
+   "scene": "進捗共有（状況を短く口頭で報告する）",
+   "channel": "会議",
+   "firstDay": 32,
+   "days": [
+    32
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0167",
+   "frame": "Can you give me a bit more context on ___?",
+   "ja": "___についてもう少し背景を教えてほしいと頼む",
+   "scene": "確認・聞き返し（相手の意図を確認する・短い型）",
+   "channel": "Teams",
+   "firstDay": 32,
+   "days": [
+    32,
+    46
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0168",
+   "frame": "What's the thinking behind ___?",
+   "ja": "___の意図や考え方を尋ねる",
+   "scene": "確認・聞き返し（相手の意図を確認する・短い型）",
+   "channel": "Teams",
+   "firstDay": 32,
+   "days": [
+    32
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0169",
+   "frame": "How does ___ look for you?",
+   "ja": "___はどうかと相手の都合を尋ねる",
+   "scene": "日程調整（社外に候補日を出す・短い型）",
+   "channel": "Teams",
+   "firstDay": 33,
+   "days": [
+    33
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0170",
+   "frame": "I'll send an invite for ___ unless ___.",
+   "ja": "___でなければ___で招待を送ると伝える",
+   "scene": "日程調整（社外に候補日を出す・短い型）",
+   "channel": "Teams",
+   "firstDay": 33,
+   "days": [
+    33
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0171",
+   "frame": "On our side, we'll ___ by ___.",
+   "ja": "こちら側は___までに___すると伝える",
+   "scene": "会議の締め（次のアクションの確認・フォローメール）",
+   "channel": "Outlook",
+   "firstDay": 33,
+   "days": [
+    33
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0172",
+   "frame": "Once ___ is confirmed, we'll ___.",
+   "ja": "___が確定したら___すると順序を示す",
+   "scene": "会議の締め（次のアクションの確認・フォローメール）",
+   "channel": "Outlook",
+   "firstDay": 33,
+   "days": [
+    33,
+    47
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0173",
+   "frame": "Where are you dialling in from today?",
+   "ja": "今日はどこから参加しているか尋ねる",
+   "scene": "スモールトーク（出張）から本題へ",
+   "channel": "会議",
+   "firstDay": 33,
+   "days": [
+    33
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0174",
+   "frame": "Anyway, we should probably get started — ___.",
+   "ja": "さて、そろそろ始めようと本題に移る",
+   "scene": "スモールトーク（出張）から本題へ",
+   "channel": "会議",
+   "firstDay": 33,
+   "days": [
+    33
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0175",
+   "frame": "A quick reminder that we'll need ___ by ___.",
+   "ja": "___までに___が必要であることをリマインドする",
+   "scene": "催促・フォロー（期限前にリマインドする・丁寧な型）",
+   "channel": "Outlook",
+   "firstDay": 34,
+   "days": [
+    34
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0176",
+   "frame": "If there's any risk of ___ slipping, could you let me know as early as you can?",
+   "ja": "___が遅れそうならできるだけ早く知らせてほしいと頼む",
+   "scene": "催促・フォロー（期限前にリマインドする・丁寧な型）",
+   "channel": "Outlook",
+   "firstDay": 34,
+   "days": [
+    34
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0177",
+   "frame": "Can I run ___ past you?",
+   "ja": "___について意見を聞かせてほしいと切り出す",
+   "scene": "依頼（レビューを頼む・口頭の短い型）",
+   "channel": "会議",
+   "firstDay": 34,
+   "days": [
+    34,
+    40
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0178",
+   "frame": "I'd like to get your eyes on ___ before ___.",
+   "ja": "___の前に___を見てもらいたいと頼む",
+   "scene": "依頼（レビューを頼む・口頭の短い型）",
+   "channel": "会議",
+   "firstDay": 34,
+   "days": [
+    34,
+    41
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0179",
+   "frame": "Sorry for the slow reply — ___.",
+   "ja": "返信が遅くなったことを短く詫びる",
+   "scene": "感謝・お詫び（返信の遅れを詫びる・短い型）",
+   "channel": "Teams",
+   "firstDay": 34,
+   "days": [
+    34,
+    48
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0180",
+   "frame": "I've been a bit buried in ___ this week.",
+   "ja": "今週は___に追われていたと理由を添える",
+   "scene": "感謝・お詫び（返信の遅れを詫びる・短い型）",
+   "channel": "Teams",
+   "firstDay": 34,
+   "days": [
+    34,
+    37
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0181",
+   "frame": "I don't believe we've met — I'm ___.",
+   "ja": "初めてだと思うが___だと名乗る",
+   "scene": "関係づくり（自己紹介する・初回メール）",
+   "channel": "Outlook",
+   "firstDay": 35,
+   "days": [
+    35,
+    49
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0182",
+   "frame": "I've taken over ___ from ___.",
+   "ja": "___から___を引き継いだと伝える",
+   "scene": "関係づくり（自己紹介する・初回メール）",
+   "channel": "Outlook",
+   "firstDay": 35,
+   "days": [
+    35,
+    42
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0183",
+   "frame": "___ would be a bit of a stretch for us.",
+   "ja": "___はこちらには少し厳しいとやんわり伝える",
+   "scene": "やんわり断る・代案を出す（口頭）",
+   "channel": "会議",
+   "firstDay": 35,
+   "days": [
+    35
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0184",
+   "frame": "Would ___ be enough to work with?",
+   "ja": "___で進められそうか相手に確認する",
+   "scene": "やんわり断る・代案を出す（口頭）",
+   "channel": "会議",
+   "firstDay": 35,
+   "days": [
+    35
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0185",
+   "frame": "___ went through without any issues.",
+   "ja": "___は問題なく完了したと伝える",
+   "scene": "進捗共有（完了を知らせる・短い型）",
+   "channel": "Teams",
+   "firstDay": 35,
+   "days": [
+    35
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0186",
+   "frame": "Let me know if you spot anything odd.",
+   "ja": "おかしな点に気づいたら知らせてほしいと頼む",
+   "scene": "進捗共有（完了を知らせる・短い型）",
+   "channel": "Teams",
+   "firstDay": 35,
+   "days": [
+    35,
+    39
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0187",
+   "frame": "Let me pull up ___.",
+   "ja": "___を画面に出すと言う",
+   "scene": "会議の入り（画面共有して説明に入る）",
+   "channel": "会議",
+   "firstDay": 36,
+   "days": [
+    36
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0188",
+   "frame": "Let me know if you'd like me to go back to ___.",
+   "ja": "___に戻ってほしければ言ってほしいと伝える",
+   "scene": "会議の入り（画面共有して説明に入る）",
+   "channel": "会議",
+   "firstDay": 36,
+   "days": [
+    36
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0189",
+   "frame": "I've dropped ___ in the channel.",
+   "ja": "___をチャネルに投稿しておいたと伝える",
+   "scene": "催促・フォロー（会議直後のフォロー・短い型）",
+   "channel": "Teams",
+   "firstDay": 36,
+   "days": [
+    36,
+    43
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0190",
+   "frame": "One thing I forgot to ask earlier — ___.",
+   "ja": "さっき聞き忘れたことがあると切り出す",
+   "scene": "催促・フォロー（会議直後のフォロー・短い型）",
+   "channel": "Teams",
+   "firstDay": 36,
+   "days": [
+    36,
+    50
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0191",
+   "frame": "I'm afraid I need to reschedule ___.",
+   "ja": "申し訳ないが___の日程を変更する必要があると伝える",
+   "scene": "日程調整（リスケをお願いする・丁寧な型）",
+   "channel": "Outlook",
+   "firstDay": 36,
+   "days": [
+    36
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0192",
+   "frame": "Something has come up on my end, and ___.",
+   "ja": "こちらで急用ができたので___と伝える",
+   "scene": "日程調整（リスケをお願いする・丁寧な型）",
+   "channel": "Outlook",
+   "firstDay": 36,
+   "days": [
+    36
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0193",
+   "frame": "If you'd like, I can ___.",
+   "ja": "よければ___すると申し出る",
+   "scene": "相手を楽にする一言（何かあれば連絡してほしい・丁寧な型）",
+   "channel": "Outlook",
+   "firstDay": 37,
+   "days": [
+    37,
+    44
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0194",
+   "frame": "No need to wait for ___ — just ___.",
+   "ja": "___を待たずに___してくれてよいと伝える",
+   "scene": "相手を楽にする一言（何かあれば連絡してほしい・丁寧な型）",
+   "channel": "Outlook",
+   "firstDay": 37,
+   "days": [
+    37,
+    51
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0195",
+   "frame": "I didn't quite catch ___.",
+   "ja": "___がよく聞き取れなかったと伝える",
+   "scene": "確認・聞き返し（聞き取れなかったときに聞き返す）",
+   "channel": "会議",
+   "firstDay": 37,
+   "days": [
+    37
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0196",
+   "frame": "Was that ___ or ___?",
+   "ja": "___だったか___だったかを確認する",
+   "scene": "確認・聞き返し（聞き取れなかったときに聞き返す）",
+   "channel": "会議",
+   "firstDay": 37,
+   "days": [
+    37
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0197",
+   "frame": "We've hit a bit of a snag with ___.",
+   "ja": "___で少し問題にぶつかったと伝える",
+   "scene": "進捗共有（遅れを伝える・短い型）",
+   "channel": "Teams",
+   "firstDay": 37,
+   "days": [
+    37
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0198",
+   "frame": "I'll need another ___ to ___.",
+   "ja": "___するのにあと___必要だと伝える",
+   "scene": "進捗共有（遅れを伝える・短い型）",
+   "channel": "Teams",
+   "firstDay": 37,
+   "days": [
+    37
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0199",
+   "frame": "Are we still good for ___?",
+   "ja": "___の予定は変わりないか確認する",
+   "scene": "会議の入り（会議直前の確認からアジェンダへ）",
+   "channel": "Teams",
+   "firstDay": 38,
+   "days": [
+    38
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0200",
+   "frame": "I'll keep it short — ___.",
+   "ja": "手短に済ませると前置きする",
+   "scene": "会議の入り（会議直前の確認からアジェンダへ）",
+   "channel": "Teams",
+   "firstDay": 38,
+   "days": [
+    38,
+    45
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0201",
+   "frame": "I understand you're the right person to speak to about ___.",
+   "ja": "___についてはあなたが担当だと聞いたと切り出す",
+   "scene": "依頼（初めての相手に丁寧に依頼する・別表現）",
+   "channel": "Outlook",
+   "firstDay": 38,
+   "days": [
+    38
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0202",
+   "frame": "I'd be grateful if you could ___.",
+   "ja": "___してもらえるとありがたいと丁寧に頼む",
+   "scene": "依頼（初めての相手に丁寧に依頼する・別表現）",
+   "channel": "Outlook",
+   "firstDay": 38,
+   "days": [
+    38,
+    41
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0203",
+   "frame": "You've saved me a lot of time on ___.",
+   "ja": "___の手間が大幅に省けたと礼を言う",
+   "scene": "感謝（対応に礼を言う・短い型）",
+   "channel": "Teams",
+   "firstDay": 38,
+   "days": [
+    38
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0204",
+   "frame": "Thanks for digging into ___.",
+   "ja": "___を調べてくれたことに礼を言う",
+   "scene": "感謝（対応に礼を言う・短い型）",
+   "channel": "Teams",
+   "firstDay": 38,
+   "days": [
+    38,
+    52
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0205",
+   "frame": "What does your ___ look like?",
+   "ja": "___の予定はどうなっているか尋ねる",
+   "scene": "日程調整（社外に候補日を出す・口頭）",
+   "channel": "会議",
+   "firstDay": 39,
+   "days": [
+    39,
+    53
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0206",
+   "frame": "Shall we say ___, then?",
+   "ja": "では___にしようかと決める",
+   "scene": "日程調整（社外に候補日を出す・口頭）",
+   "channel": "会議",
+   "firstDay": 39,
+   "days": [
+    39,
+    46
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0207",
+   "frame": "Here's where we stand on ___.",
+   "ja": "___の現状を報告する",
+   "scene": "進捗共有（定例の状況報告メール）",
+   "channel": "Outlook",
+   "firstDay": 39,
+   "days": [
+    39,
+    42
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0208",
+   "frame": "No change on ___ since my last update.",
+   "ja": "___は前回報告から変わりないと伝える",
+   "scene": "進捗共有（定例の状況報告メール）",
+   "channel": "Outlook",
+   "firstDay": 39,
+   "days": [
+    39
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0209",
+   "frame": "Just to close the loop on ___: ___.",
+   "ja": "___の件を締めくくるため結果を共有する",
+   "scene": "会議の締め（要点のまとめ・チャットで共有）",
+   "channel": "Teams",
+   "firstDay": 39,
+   "days": [
+    39
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0210",
+   "frame": "A couple of things came out of ___: ___.",
+   "ja": "___で出たいくつかの点を共有する",
+   "scene": "会議の締め（要点のまとめ・チャットで共有）",
+   "channel": "Teams",
+   "firstDay": 39,
+   "days": [
+    39
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0211",
+   "frame": "I wanted to introduce myself before we ___.",
+   "ja": "___の前に自己紹介しておきたいと伝える",
+   "scene": "関係づくり（プロジェクトメンバーへの最初の挨拶・初回メール）",
+   "channel": "Outlook",
+   "firstDay": 40,
+   "days": [
+    40
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0212",
+   "frame": "I'll be involved in ___ from our side.",
+   "ja": "こちら側から___に関わると伝える",
+   "scene": "関係づくり（プロジェクトメンバーへの最初の挨拶・初回メール）",
+   "channel": "Outlook",
+   "firstDay": 40,
+   "days": [
+    40,
+    54
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0213",
+   "frame": "We'd rather hold off on ___ until ___.",
+   "ja": "___までは___を見合わせたいと伝える",
+   "scene": "やんわり断る・保留する（丁寧な型）",
+   "channel": "Outlook",
+   "firstDay": 40,
+   "days": [
+    40,
+    43
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0214",
+   "frame": "Could I give you a firm answer by ___?",
+   "ja": "___までに正式に回答させてほしいと頼む",
+   "scene": "やんわり断る・保留する（丁寧な型）",
+   "channel": "Outlook",
+   "firstDay": 40,
+   "days": [
+    40
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0215",
+   "frame": "Let's make sure we mean the same thing by ___.",
+   "ja": "___という言葉の意味を揃えておこうと言う",
+   "scene": "確認・認識合わせ（スコープの認識を合わせる）",
+   "channel": "会議",
+   "firstDay": 40,
+   "days": [
+    40
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0216",
+   "frame": "Does that line up with how you see it?",
+   "ja": "それはあなたの認識と合っているか確認する",
+   "scene": "確認・認識合わせ（スコープの認識を合わせる）",
+   "channel": "会議",
+   "firstDay": 40,
+   "days": [
+    40,
+    47
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0217",
+   "frame": "Take your time with ___ — I don't need it until ___.",
+   "ja": "___は急がなくてよく、___までに必要だと伝える",
+   "scene": "相手を楽にする一言（急ぎでないと伝える・通話）",
+   "channel": "会議",
+   "firstDay": 41,
+   "days": [
+    41,
+    44
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0218",
+   "frame": "Don't let ___ get in the way of ___.",
+   "ja": "___のせいで___が滞らないようにと伝える",
+   "scene": "相手を楽にする一言（急ぎでないと伝える・通話）",
+   "channel": "会議",
+   "firstDay": 41,
+   "days": [
+    41,
+    48
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0219",
+   "frame": "Could you sanity-check ___ for me?",
+   "ja": "___に明らかな誤りがないか軽く見てほしいと頼む",
+   "scene": "依頼（レビューを頼む・短い型）",
+   "channel": "Teams",
+   "firstDay": 41,
+   "days": [
+    41
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0220",
+   "frame": "No need for a full review — just ___.",
+   "ja": "全部見なくてよく___だけでよいと範囲を絞る",
+   "scene": "依頼（レビューを頼む・短い型）",
+   "channel": "Teams",
+   "firstDay": 41,
+   "days": [
+    41,
+    58
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0221",
+   "frame": "There's one point I'd like to clarify before we proceed: ___.",
+   "ja": "進める前に一点確認したいことがあると切り出す",
+   "scene": "確認・聞き返し（意図を確認する・丁寧な型）",
+   "channel": "Outlook",
+   "firstDay": 41,
+   "days": [
+    41,
+    59
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0222",
+   "frame": "If I've misunderstood, please do let me know.",
+   "ja": "誤解していたら知らせてほしいと添える",
+   "scene": "確認・聞き返し（意図を確認する・丁寧な型）",
+   "channel": "Outlook",
+   "firstDay": 41,
+   "days": [
+    41
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0223",
+   "frame": "I was just wondering if you'd had a chance to ___.",
+   "ja": "___する時間があったかどうかやんわり尋ねる",
+   "scene": "催促・フォロー（返信をやんわり催促する・通話）",
+   "channel": "会議",
+   "firstDay": 42,
+   "days": [
+    42
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0224",
+   "frame": "Is there anything you need from ___ to ___?",
+   "ja": "___するために___から必要なものはあるか尋ねる",
+   "scene": "催促・フォロー（返信をやんわり催促する・通話）",
+   "channel": "会議",
+   "firstDay": 42,
+   "days": [
+    42,
+    45
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0225",
+   "frame": "Could you point me to ___?",
+   "ja": "___がどこにあるか教えてほしいと頼む",
+   "scene": "依頼（資料や情報の提供を頼む・短い型）",
+   "channel": "Teams",
+   "firstDay": 42,
+   "days": [
+    42
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0226",
+   "frame": "Even a rough ___ would be fine.",
+   "ja": "大まかな___でも構わないと伝える",
+   "scene": "依頼（資料や情報の提供を頼む・短い型）",
+   "channel": "Teams",
+   "firstDay": 42,
+   "days": [
+    42
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0227",
+   "frame": "Sorry it's taken me a while to ___.",
+   "ja": "___するのに時間がかかったことを詫びる",
+   "scene": "感謝・お詫び（返信の遅れを詫びる・Day 22とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 42,
+   "days": [
+    42
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0228",
+   "frame": "To answer your question about ___, ___.",
+   "ja": "___についての質問に答えると切り出す",
+   "scene": "感謝・お詫び（返信の遅れを詫びる・Day 22とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 42,
+   "days": [
+    42,
+    49
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0229",
+   "frame": "Great to finally put a face to the name.",
+   "ja": "やっと顔を合わせられてうれしいと言う",
+   "scene": "関係づくり（新メンバーを通話で歓迎する）",
+   "channel": "会議",
+   "firstDay": 43,
+   "days": [
+    43
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0230",
+   "frame": "How are you settling in (so far)?",
+   "ja": "新しい環境に慣れてきたか尋ねる",
+   "scene": "関係づくり（新メンバーを通話で歓迎する）",
+   "channel": "会議",
+   "firstDay": 43,
+   "days": [
+    43
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0231",
+   "frame": "I'll take care of ___ (on my end).",
+   "ja": "___はこちらで対応すると伝える",
+   "scene": "会議の締め（次のアクションの確認・短い型）",
+   "channel": "Teams",
+   "firstDay": 43,
+   "days": [
+    43,
+    46
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0232",
+   "frame": "Same time next ___?",
+   "ja": "次回も同じ時間でよいか確認する",
+   "scene": "会議の締め（次のアクションの確認・短い型）",
+   "channel": "Teams",
+   "firstDay": 43,
+   "days": [
+    43
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0233",
+   "frame": "The revised timeline for ___ is ___.",
+   "ja": "___の修正後のスケジュールは___だと伝える",
+   "scene": "進捗共有（遅れを伝える・Day 25とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 43,
+   "days": [
+    43,
+    50
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0234",
+   "frame": "Sorry for any impact this may have on ___.",
+   "ja": "___への影響があれば申し訳ないと詫びる",
+   "scene": "進捗共有（遅れを伝える・Day 25とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 43,
+   "days": [
+    43,
+    57
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0235",
+   "frame": "Welcome back — hope you had a great ___.",
+   "ja": "休暇明けの相手に、よい___だったかと声をかける",
+   "scene": "スモールトーク（休暇明けの相手へのメール冒頭・依頼）",
+   "channel": "Outlook",
+   "firstDay": 44,
+   "days": [
+    44
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0236",
+   "frame": "I'm sure you've got a lot to catch up on, so ___.",
+   "ja": "戻ったばかりで忙しいだろうからと気づかう",
+   "scene": "スモールトーク（休暇明けの相手へのメール冒頭・依頼）",
+   "channel": "Outlook",
+   "firstDay": 44,
+   "days": [
+    44
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0237",
+   "frame": "Before I forget — ___.",
+   "ja": "忘れないうちに___と付け加える",
+   "scene": "催促・フォロー（通話の終わりにリマインドする）",
+   "channel": "会議",
+   "firstDay": 44,
+   "days": [
+    44
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0238",
+   "frame": "Just so it doesn't fall through the cracks, ___.",
+   "ja": "抜け漏れにならないよう___と念押しする",
+   "scene": "催促・フォロー（通話の終わりにリマインドする）",
+   "channel": "会議",
+   "firstDay": 44,
+   "days": [
+    44,
+    47
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0239",
+   "frame": "Thanks for going the extra mile on ___.",
+   "ja": "___で期待以上にやってくれたことに礼を言う",
+   "scene": "感謝（対応に礼を言う・Day 38とは別表現）",
+   "channel": "Teams",
+   "firstDay": 44,
+   "days": [
+    44,
+    51
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0240",
+   "frame": "I owe you one (for ___).",
+   "ja": "___の借りができたと礼を言う",
+   "scene": "感謝（対応に礼を言う・Day 38とは別表現）",
+   "channel": "Teams",
+   "firstDay": 44,
+   "days": [
+    44
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0241",
+   "frame": "It's starting to feel like ___ here.",
+   "ja": "こちらは___らしくなってきたと言う",
+   "scene": "スモールトーク（天気・季節）から本題へ",
+   "channel": "会議",
+   "firstDay": 45,
+   "days": [
+    45,
+    48
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0242",
+   "frame": "You must be heading into ___ over there.",
+   "ja": "そちらはもうすぐ___だろうと言う",
+   "scene": "スモールトーク（天気・季節）から本題へ",
+   "channel": "会議",
+   "firstDay": 45,
+   "days": [
+    45,
+    64
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0243",
+   "frame": "Given ___, ___ seems to work best (for both of us).",
+   "ja": "___を考えると___が双方に一番よさそうだと提案する",
+   "scene": "日程調整（時差を踏まえて候補を出す・Day 18とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 45,
+   "days": [
+    45,
+    60
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0244",
+   "frame": "If none of these work, could you suggest ___?",
+   "ja": "どれも合わなければ___を提案してほしいと頼む",
+   "scene": "日程調整（時差を踏まえて候補を出す・Day 18とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 45,
+   "days": [
+    45,
+    63
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0245",
+   "frame": "Bumping ___ up in case it got buried.",
+   "ja": "埋もれていたらと思い___を再度上げる",
+   "scene": "催促・フォロー（返信をやんわり催促する・Day 18とは別表現）",
+   "channel": "Teams",
+   "firstDay": 45,
+   "days": [
+    45,
+    64
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0246",
+   "frame": "Any chance you could ___ by ___?",
+   "ja": "___までに___してもらえる可能性はあるか尋ねる",
+   "scene": "催促・フォロー（返信をやんわり催促する・Day 18とは別表現）",
+   "channel": "Teams",
+   "firstDay": 45,
+   "days": [
+    45,
+    52
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0247",
+   "frame": "Hi all, ___ here from ___.",
+   "ja": "グループチャットで所属とともに名乗る",
+   "scene": "関係づくり（グループチャットで短く自己紹介する）",
+   "channel": "Teams",
+   "firstDay": 46,
+   "days": [
+    46
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0248",
+   "frame": "I've just joined ___ to help with ___.",
+   "ja": "___を手伝うために___に加わったと伝える",
+   "scene": "関係づくり（グループチャットで短く自己紹介する）",
+   "channel": "Teams",
+   "firstDay": 46,
+   "days": [
+    46,
+    60
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0249",
+   "frame": "Here's ___ in case you want to follow along.",
+   "ja": "見ながら参加できるよう___を共有する",
+   "scene": "会議の入り（会議前にチャットで資料を共有する）",
+   "channel": "Teams",
+   "firstDay": 46,
+   "days": [
+    46
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0250",
+   "frame": "We'll mainly be focusing on ___.",
+   "ja": "主に___に焦点を当てると伝える",
+   "scene": "会議の入り（会議前にチャットで資料を共有する）",
+   "channel": "Teams",
+   "firstDay": 46,
+   "days": [
+    46
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0251",
+   "frame": "I'd love to help, but ___.",
+   "ja": "ぜひ手伝いたいが___と断る",
+   "scene": "やんわり断る・代案を出す（通話・Day 35とは別表現）",
+   "channel": "会議",
+   "firstDay": 46,
+   "days": [
+    46
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0252",
+   "frame": "I'm not sure we can commit to ___ right now.",
+   "ja": "今は___を約束できるかわからないと伝える",
+   "scene": "やんわり断る・代案を出す（通話・Day 35とは別表現）",
+   "channel": "会議",
+   "firstDay": 46,
+   "days": [
+    46,
+    49
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0253",
+   "frame": "I'd much rather you ask than ___.",
+   "ja": "___するより聞いてくれたほうがずっといいと伝える",
+   "scene": "相手を楽にする一言（気軽に質問していいと伝える・通話）",
+   "channel": "会議",
+   "firstDay": 47,
+   "days": [
+    47,
+    50
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0254",
+   "frame": "You can always ___ if ___.",
+   "ja": "___ならいつでも___してよいと伝える",
+   "scene": "相手を楽にする一言（気軽に質問していいと伝える・通話）",
+   "channel": "会議",
+   "firstDay": 47,
+   "days": [
+    47
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0255",
+   "frame": "Following on from ___, ___.",
+   "ja": "___に続いて___と書き出す",
+   "scene": "催促・フォロー（会議後にフォローする・Day 21とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 47,
+   "days": [
+    47,
+    61
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0256",
+   "frame": "As promised, I've attached ___.",
+   "ja": "約束どおり___を添付したと伝える",
+   "scene": "催促・フォロー（会議後にフォローする・Day 21とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 47,
+   "days": [
+    47
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0257",
+   "frame": "___ is now live.",
+   "ja": "___が本番稼働したと伝える",
+   "scene": "進捗共有（完了を知らせる・Day 20・28・35とは別表現）",
+   "channel": "Teams",
+   "firstDay": 47,
+   "days": [
+    47
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0258",
+   "frame": "You should now be able to ___.",
+   "ja": "これで___できるようになったはずだと伝える",
+   "scene": "進捗共有（完了を知らせる・Day 20・28・35とは別表現）",
+   "channel": "Teams",
+   "firstDay": 47,
+   "days": [
+    47,
+    54
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0259",
+   "frame": "Why don't we skip ___ this week and pick it up ___?",
+   "ja": "今週は___を飛ばして___に再開しようと提案する",
+   "scene": "日程調整（リスケを提案する・通話）",
+   "channel": "会議",
+   "firstDay": 48,
+   "days": [
+    48
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0260",
+   "frame": "I'm flexible on ___ — whatever works best for you.",
+   "ja": "___はこちらは柔軟なので都合に合わせると伝える",
+   "scene": "日程調整（リスケを提案する・通話）",
+   "channel": "会議",
+   "firstDay": 48,
+   "days": [
+    48
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0261",
+   "frame": "Is it safe to assume (that) ___?",
+   "ja": "___と考えてよいか前提を確認する",
+   "scene": "確認・認識合わせ（前提を確かめて決める・短い型）",
+   "channel": "Teams",
+   "firstDay": 48,
+   "days": [
+    48,
+    51
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0262",
+   "frame": "Sounds good — let's go with ___.",
+   "ja": "いいね、___でいこうと決める",
+   "scene": "確認・認識合わせ（前提を確かめて決める・短い型）",
+   "channel": "Teams",
+   "firstDay": 48,
+   "days": [
+    48,
+    55
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0263",
+   "frame": "How's your ___ going so far?",
+   "ja": "___の調子はどうか尋ねる",
+   "scene": "スモールトーク（週末）から本題へ（会議冒頭）",
+   "channel": "会議",
+   "firstDay": 48,
+   "days": [
+    48
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0264",
+   "frame": "I finally got around to ___.",
+   "ja": "ようやく___に手をつけたと話す",
+   "scene": "スモールトーク（週末）から本題へ（会議冒頭）",
+   "channel": "会議",
+   "firstDay": 48,
+   "days": [
+    48
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0265",
+   "frame": "I was hoping you could help me with ___.",
+   "ja": "___について手伝ってもらえないかと頼む",
+   "scene": "依頼（初めての相手に丁寧に依頼する・通話）",
+   "channel": "会議",
+   "firstDay": 49,
+   "days": [
+    49
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0266",
+   "frame": "Would you be open to ___?",
+   "ja": "___してもらうことは可能か打診する",
+   "scene": "依頼（初めての相手に丁寧に依頼する・通話）",
+   "channel": "会議",
+   "firstDay": 49,
+   "days": [
+    49
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0267",
+   "frame": "We're still waiting on ___ from ___.",
+   "ja": "___からの___をまだ待っていると伝える",
+   "scene": "進捗共有（遅れを伝える・外部要因）",
+   "channel": "Teams",
+   "firstDay": 49,
+   "days": [
+    49,
+    56
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0268",
+   "frame": "The good news is (that) ___.",
+   "ja": "よい知らせとしては___だと添える",
+   "scene": "進捗共有（遅れを伝える・外部要因）",
+   "channel": "Teams",
+   "firstDay": 49,
+   "days": [
+    49,
+    52
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0269",
+   "frame": "Thank you for all your help with ___.",
+   "ja": "___で色々助けてもらったことに礼を言う",
+   "scene": "感謝（対応に礼を言う・Day 24とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 49,
+   "days": [
+    49
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0270",
+   "frame": "Please pass on my thanks to ___.",
+   "ja": "___にもお礼を伝えてほしいと頼む",
+   "scene": "感謝（対応に礼を言う・Day 24とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 49,
+   "days": [
+    49
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0271",
+   "frame": "If you run into ___, just flag it (early).",
+   "ja": "___にぶつかったら早めに知らせてほしいと伝える",
+   "scene": "相手を楽にする一言（何かあれば連絡してほしい・通話）",
+   "channel": "会議",
+   "firstDay": 50,
+   "days": [
+    50,
+    53
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0272",
+   "frame": "I'm only a ___ away.",
+   "ja": "___ひとつですぐ連絡がつくと伝える",
+   "scene": "相手を楽にする一言（何かあれば連絡してほしい・通話）",
+   "channel": "会議",
+   "firstDay": 50,
+   "days": [
+    50,
+    55
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0273",
+   "frame": "Here's a quick summary of ___.",
+   "ja": "___の簡単なまとめを送る",
+   "scene": "会議の締め（要点のまとめメール）",
+   "channel": "Outlook",
+   "firstDay": 50,
+   "days": [
+    50,
+    58
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0274",
+   "frame": "We agreed (that) ___. / We agreed to ___.",
+   "ja": "___で合意したと記録する",
+   "scene": "会議の締め（要点のまとめメール）",
+   "channel": "Outlook",
+   "firstDay": 50,
+   "days": [
+    50,
+    56
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0275",
+   "frame": "Are you back from ___ yet?",
+   "ja": "もう___から戻ったか尋ねる",
+   "scene": "スモールトーク（出張明けの相手へ）から本題へ",
+   "channel": "Teams",
+   "firstDay": 50,
+   "days": [
+    50,
+    57
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0276",
+   "frame": "(I) Hope ___ isn't too bad.",
+   "ja": "___がひどくないといいがと気づかう",
+   "scene": "スモールトーク（出張明けの相手へ）から本題へ",
+   "channel": "Teams",
+   "firstDay": 50,
+   "days": [
+    50,
+    53
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0277",
+   "frame": "I'd appreciate any feedback you might have on ___.",
+   "ja": "___について何か意見があればもらえるとありがたいと頼む",
+   "scene": "依頼（レビューを頼む・Day 26とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 51,
+   "days": [
+    51
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0278",
+   "frame": "Ideally, we'd like to ___ by ___.",
+   "ja": "できれば___までに___したいと希望を示す",
+   "scene": "依頼（レビューを頼む・Day 26とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 51,
+   "days": [
+    51,
+    54
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0279",
+   "frame": "Sorry, which ___ do you mean?",
+   "ja": "どの___のことか確認する",
+   "scene": "確認・聞き返し（チャット上の不明点を聞き返す）",
+   "channel": "Teams",
+   "firstDay": 51,
+   "days": [
+    51
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0280",
+   "frame": "Sorry, I'm not sure I follow — ___?",
+   "ja": "話がよくわからないので___ということかと聞き返す",
+   "scene": "確認・聞き返し（チャット上の不明点を聞き返す）",
+   "channel": "Teams",
+   "firstDay": 51,
+   "days": [
+    51
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0281",
+   "frame": "Let's give it another minute or two for ___ to join.",
+   "ja": "___が入るまであと1〜2分待とうと言う",
+   "scene": "会議の入り（参加者を待つ間のアイスブレイク・通話）",
+   "channel": "会議",
+   "firstDay": 51,
+   "days": [
+    51
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0282",
+   "frame": "Things must be pretty hectic with ___.",
+   "ja": "___でかなり忙しいだろうと気づかう",
+   "scene": "会議の入り（参加者を待つ間のアイスブレイク・通話）",
+   "channel": "会議",
+   "firstDay": 51,
+   "days": [
+    51,
+    65
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0283",
+   "frame": "I know I still owe you ___ (on ___).",
+   "ja": "まだ___を返せていないと自分から認める",
+   "scene": "感謝・お詫び（返信の遅れを口頭で詫びる・通話）",
+   "channel": "会議",
+   "firstDay": 52,
+   "days": [
+    52
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0284",
+   "frame": "I should have ___ sooner.",
+   "ja": "もっと早く___すべきだったと詫びる",
+   "scene": "感謝・お詫び（返信の遅れを口頭で詫びる・通話）",
+   "channel": "会議",
+   "firstDay": 52,
+   "days": [
+    52,
+    66
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0285",
+   "frame": "I'm taking ___ off.",
+   "ja": "___に休みを取ると伝える",
+   "scene": "スモールトーク（休暇の予定を伝える・代理と依頼）",
+   "channel": "Teams",
+   "firstDay": 52,
+   "days": [
+    52,
+    59
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0286",
+   "frame": "___ will be covering for me while I'm ___.",
+   "ja": "自分が___の間は___が代わりに対応すると伝える",
+   "scene": "スモールトーク（休暇の予定を伝える・代理と依頼）",
+   "channel": "Teams",
+   "firstDay": 52,
+   "days": [
+    52,
+    55
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0287",
+   "frame": "Thank you for thinking of us (for ___).",
+   "ja": "___に声をかけてくれたことに礼を言う",
+   "scene": "やんわり断る（招待・打診を断る・Day 19・40とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 52,
+   "days": [
+    52
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0288",
+   "frame": "Our priority right now is ___, so ___.",
+   "ja": "今は___を優先しているので___だと理由を述べる",
+   "scene": "やんわり断る（招待・打診を断る・Day 19・40とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 52,
+   "days": [
+    52
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0289",
+   "frame": "I'll follow up with ___ on ___.",
+   "ja": "___について___に確認しておくと伝える",
+   "scene": "会議の締め（次のアクションの確認・通話・Day 25とは別表現）",
+   "channel": "会議",
+   "firstDay": 53,
+   "days": [
+    53
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0290",
+   "frame": "I'll let you get back to ___.",
+   "ja": "そろそろ___に戻ってもらおうと会話を締める",
+   "scene": "会議の締め（次のアクションの確認・通話・Day 25とは別表現）",
+   "channel": "会議",
+   "firstDay": 53,
+   "days": [
+    53,
+    56
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0291",
+   "frame": "Could you share the latest version of ___?",
+   "ja": "___の最新版を共有してほしいと頼む",
+   "scene": "依頼（資料や情報の提供を頼む・Day 23・30とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 53,
+   "days": [
+    53,
+    62
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0292",
+   "frame": "We'll be using this to ___.",
+   "ja": "これは___に使う予定だと目的を伝える",
+   "scene": "依頼（資料や情報の提供を頼む・Day 23・30とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 53,
+   "days": [
+    53
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0293",
+   "frame": "Not urgent, but ___.",
+   "ja": "急ぎではないがと前置きして用件を出す",
+   "scene": "相手を楽にする一言（急ぎでないと伝える・Day 19とは別表現）",
+   "channel": "Teams",
+   "firstDay": 53,
+   "days": [
+    53,
+    61
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0294",
+   "frame": "This can wait until ___.",
+   "ja": "これは___まで待てると伝える",
+   "scene": "相手を楽にする一言（急ぎでないと伝える・Day 19とは別表現）",
+   "channel": "Teams",
+   "firstDay": 53,
+   "days": [
+    53
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0295",
+   "frame": "We're about ___ of the way through ___.",
+   "ja": "___は全体の___くらいまで進んだと報告する",
+   "scene": "進捗共有（状況を短く報告する・Day 20とは別表現）",
+   "channel": "Teams",
+   "firstDay": 54,
+   "days": [
+    54,
+    57
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0296",
+   "frame": "___ should be wrapped up by ___.",
+   "ja": "___は___までに片づく見込みだと伝える",
+   "scene": "進捗共有（状況を短く報告する・Day 20とは別表現）",
+   "channel": "Teams",
+   "firstDay": 54,
+   "days": [
+    54,
+    69
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0297",
+   "frame": "I'm based in ___(, so ___).",
+   "ja": "___を拠点にしていると伝える",
+   "scene": "関係づくり（キックオフ通話で自己紹介する・Day 23とは別表現）",
+   "channel": "会議",
+   "firstDay": 54,
+   "days": [
+    54,
+    67
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0298",
+   "frame": "My background is (mainly) in ___.",
+   "ja": "主に___の経歴があると伝える",
+   "scene": "関係づくり（キックオフ通話で自己紹介する・Day 23とは別表現）",
+   "channel": "会議",
+   "firstDay": 54,
+   "days": [
+    54,
+    73
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0299",
+   "frame": "I know you've got a lot on (your plate), but ___.",
+   "ja": "忙しいのは承知だがと前置きして頼む",
+   "scene": "催促・フォロー（返信をやんわり催促する・Day 27とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 54,
+   "days": [
+    54
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0300",
+   "frame": "If you're not the right person to ___, could you point me to whoever is?",
+   "ja": "担当でなければ担当者を教えてほしいと頼む",
+   "scene": "催促・フォロー（返信をやんわり催促する・Day 27とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 54,
+   "days": [
+    54
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0301",
+   "frame": "I'd like to set up a ___ to ___.",
+   "ja": "___のために___を設定したいと伝える",
+   "scene": "日程調整（社外に候補日を出す・Day 18・45とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 55,
+   "days": [
+    55
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0302",
+   "frame": "Would you have ___ sometime ___?",
+   "ja": "___ごろに___ほど時間を取れるか尋ねる",
+   "scene": "日程調整（社外に候補日を出す・Day 18・45とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 55,
+   "days": [
+    55,
+    62
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0303",
+   "frame": "So what you're looking for is ___?",
+   "ja": "つまり求めているのは___かと確認する",
+   "scene": "確認・聞き返し（相手の意図・要件を確認する・通話・Day 17とは別表現）",
+   "channel": "会議",
+   "firstDay": 55,
+   "days": [
+    55
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0304",
+   "frame": "Is ___ a must-have or a nice-to-have?",
+   "ja": "___は必須かあれば嬉しい程度かを確認する",
+   "scene": "確認・聞き返し（相手の意図・要件を確認する・通話・Day 17とは別表現）",
+   "channel": "会議",
+   "firstDay": 55,
+   "days": [
+    55
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0305",
+   "frame": "Thanks for the heads-up on ___.",
+   "ja": "___について事前に知らせてくれたことに礼を言う",
+   "scene": "感謝（対応に礼を言う・Day 38・44とは別表現）",
+   "channel": "Teams",
+   "firstDay": 55,
+   "days": [
+    55,
+    58
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0306",
+   "frame": "Couldn't have ___ without you.",
+   "ja": "あなたなしでは___できなかったと感謝する",
+   "scene": "感謝（対応に礼を言う・Day 38・44とは別表現）",
+   "channel": "Teams",
+   "firstDay": 55,
+   "days": [
+    55
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0307",
+   "frame": "Unfortunately, ___ has been delayed due to ___.",
+   "ja": "残念ながら___のため___が遅れていると伝える",
+   "scene": "進捗共有（遅れを伝える・Day 25・43とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 56,
+   "days": [
+    56
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0308",
+   "frame": "We're doing everything we can to ___.",
+   "ja": "___できるよう全力を尽くしていると伝える",
+   "scene": "進捗共有（遅れを伝える・Day 25・43とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 56,
+   "days": [
+    56
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0309",
+   "frame": "I think that covers everything on ___.",
+   "ja": "___については以上だと思うと区切る",
+   "scene": "会議の締め（要点のまとめ・通話・Day 18・29とは別表現）",
+   "channel": "会議",
+   "firstDay": 56,
+   "days": [
+    56
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0310",
+   "frame": "So, in a nutshell, ___.",
+   "ja": "要するに___だとまとめる",
+   "scene": "会議の締め（要点のまとめ・通話・Day 18・29とは別表現）",
+   "channel": "会議",
+   "firstDay": 56,
+   "days": [
+    56,
+    59
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0311",
+   "frame": "I've added you to ___ (so you can ___).",
+   "ja": "___できるよう___に追加したと伝える",
+   "scene": "関係づくり（新メンバーを歓迎する・Day 21とは別表現）",
+   "channel": "Teams",
+   "firstDay": 56,
+   "days": [
+    56,
+    63
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0312",
+   "frame": "The best place to start is probably ___.",
+   "ja": "まずは___から始めるのがよさそうだと案内する",
+   "scene": "関係づくり（新メンバーを歓迎する・Day 21とは別表現）",
+   "channel": "Teams",
+   "firstDay": 56,
+   "days": [
+    56,
+    71
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0313",
+   "frame": "I've just realized I'm double-booked for ___.",
+   "ja": "___の予定がダブルブッキングしていたと気づいたと伝える",
+   "scene": "日程調整（リスケをお願いする・Day 36とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 57,
+   "days": [
+    57,
+    67
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0314",
+   "frame": "No worries at all — ___ works (fine) for ___.",
+   "ja": "全く問題ない、___で___は大丈夫だと返す",
+   "scene": "日程調整（リスケをお願いする・Day 36とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 57,
+   "days": [
+    57
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0315",
+   "frame": "It must be ___ there now(, right?)",
+   "ja": "そちらは今___ごろだろうと言う",
+   "scene": "スモールトーク（時差・出張明け）から本題へ",
+   "channel": "会議",
+   "firstDay": 57,
+   "days": [
+    57,
+    65
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0316",
+   "frame": "Sounds like ___.",
+   "ja": "___のようだねと相づちを打つ",
+   "scene": "スモールトーク（時差・出張明け）から本題へ",
+   "channel": "会議",
+   "firstDay": 57,
+   "days": [
+    57,
+    60
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0317",
+   "frame": "Are you still OK to ___ (by ___)?",
+   "ja": "予定どおり___してもらえるか確認する",
+   "scene": "催促・フォロー（期限前にリマインドする・Day 23とは別表現）",
+   "channel": "Teams",
+   "firstDay": 57,
+   "days": [
+    57,
+    66
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0318",
+   "frame": "We'll need ___ by ___ at the latest.",
+   "ja": "遅くとも___までに___が必要だと伝える",
+   "scene": "催促・フォロー（期限前にリマインドする・Day 23とは別表現）",
+   "channel": "Teams",
+   "firstDay": 57,
+   "days": [
+    57
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0319",
+   "frame": "Do you have ___ to go over ___?",
+   "ja": "___を確認する時間が___あるか尋ねる",
+   "scene": "依頼（レビューを頼む・通話・Day 21・34とは別表現）",
+   "channel": "会議",
+   "firstDay": 58,
+   "days": [
+    58
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0320",
+   "frame": "I'm mainly looking for ___.",
+   "ja": "主に___を見てほしいと観点を示す",
+   "scene": "依頼（レビューを頼む・通話・Day 21・34とは別表現）",
+   "channel": "会議",
+   "firstDay": 58,
+   "days": [
+    58
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0321",
+   "frame": "I've moved ___ up since ___.",
+   "ja": "___なので___を前に移したと伝える",
+   "scene": "会議の入り（会議前にチャットでアジェンダを確認する）",
+   "channel": "Teams",
+   "firstDay": 58,
+   "days": [
+    58
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0322",
+   "frame": "I was thinking we could start with ___, then ___.",
+   "ja": "___から始めて次に___でどうかと提案する",
+   "scene": "会議の入り（会議前にチャットでアジェンダを確認する）",
+   "channel": "Teams",
+   "firstDay": 58,
+   "days": [
+    58
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0323",
+   "frame": "I wanted to give you a proper answer on ___ rather than ___.",
+   "ja": "___ではなくきちんと答えたかったと遅れの理由を述べる",
+   "scene": "感謝・お詫び（返信の遅れを詫びる・Day 22・42とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 58,
+   "days": [
+    58,
+    65
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0324",
+   "frame": "Going forward, I'll make sure (to) ___.",
+   "ja": "今後は必ず___するようにすると伝える",
+   "scene": "感謝・お詫び（返信の遅れを詫びる・Day 22・42とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 58,
+   "days": [
+    58,
+    61
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0325",
+   "frame": "Am I right in thinking (that) ___?",
+   "ja": "___という理解で合っているか確認する",
+   "scene": "確認・認識合わせ（ベンダーにスコープの理解を確かめる・Day 30とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 59,
+   "days": [
+    59,
+    66
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0326",
+   "frame": "For the avoidance of doubt, ___.",
+   "ja": "誤解のないよう念のため___と明記する",
+   "scene": "確認・認識合わせ（ベンダーにスコープの理解を確かめる・Day 30とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 59,
+   "days": [
+    59,
+    62
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0327",
+   "frame": "We're all set with ___. / We're all set for ___.",
+   "ja": "___の準備・対応はすべて整ったと伝える",
+   "scene": "進捗共有（完了を知らせる・通話・Day 28とは別表現）",
+   "channel": "会議",
+   "firstDay": 59,
+   "days": [
+    59,
+    76
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0328",
+   "frame": "Are you happy for us to ___?",
+   "ja": "こちらで___を進めてよいか了承を求める",
+   "scene": "進捗共有（完了を知らせる・通話・Day 28とは別表現）",
+   "channel": "会議",
+   "firstDay": 59,
+   "days": [
+    59,
+    75
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0329",
+   "frame": "Any plans for ___?",
+   "ja": "___の予定はあるか尋ねる",
+   "scene": "スモールトーク（金曜の終わりに週末の話題・Day 30とは別表現）",
+   "channel": "Teams",
+   "firstDay": 59,
+   "days": [
+    59,
+    74
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0330",
+   "frame": "Enjoy the rest of your ___.",
+   "ja": "残りの___を楽しんでと締める",
+   "scene": "スモールトーク（金曜の終わりに週末の話題・Day 30とは別表現）",
+   "channel": "Teams",
+   "firstDay": 59,
+   "days": [
+    59
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0331",
+   "frame": "Would ___ be too early/late (for you)?",
+   "ja": "___では早すぎる・遅すぎるか気づかって尋ねる",
+   "scene": "日程調整（時差を踏まえて定例枠を決める・通話）",
+   "channel": "会議",
+   "firstDay": 60,
+   "days": [
+    60,
+    69
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0332",
+   "frame": "That'd be ___ my time, which ___.",
+   "ja": "それはこちらの時間で___になると伝える",
+   "scene": "日程調整（時差を踏まえて定例枠を決める・通話）",
+   "channel": "会議",
+   "firstDay": 60,
+   "days": [
+    60
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0333",
+   "frame": "I'll have to pass on ___ (this time / for now).",
+   "ja": "今回は___を見送らせてほしいと伝える",
+   "scene": "やんわり断る（社内の打診を断り、先につなぐ・Day 27・31とは別表現）",
+   "channel": "Teams",
+   "firstDay": 60,
+   "days": [
+    60,
+    68
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0334",
+   "frame": "Could we revisit ___ once ___?",
+   "ja": "___してから___を改めて検討できないか提案する",
+   "scene": "やんわり断る（社内の打診を断り、先につなぐ・Day 27・31とは別表現）",
+   "channel": "Teams",
+   "firstDay": 60,
+   "days": [
+    60,
+    63
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0335",
+   "frame": "___ comes to us from ___, where ___.",
+   "ja": "___は___から来て、そこで___していたと紹介する",
+   "scene": "関係づくり（新メンバーをチームに紹介する・Day 32とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 60,
+   "days": [
+    60
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0336",
+   "frame": "___ brings a lot of experience in ___.",
+   "ja": "___は___の豊富な経験があると紹介する",
+   "scene": "関係づくり（新メンバーをチームに紹介する・Day 32とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 60,
+   "days": [
+    60
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0337",
+   "frame": "Quick question about ___ — ___?",
+   "ja": "___について手短に質問する",
+   "scene": "依頼（初めての相手に短く依頼する・Day 29とは別表現）",
+   "channel": "Teams",
+   "firstDay": 61,
+   "days": [
+    61,
+    75
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0338",
+   "frame": "Would it be OK if I ___?",
+   "ja": "___してもよいか許可を求める",
+   "scene": "依頼（初めての相手に短く依頼する・Day 29とは別表現）",
+   "channel": "Teams",
+   "firstDay": 61,
+   "days": [
+    61,
+    64
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0339",
+   "frame": "___ was a real lifesaver.",
+   "ja": "___は本当に助かったと強く礼を言う",
+   "scene": "感謝（ベンダーに対応の礼を言う・通話・Day 29とは別表現）",
+   "channel": "会議",
+   "firstDay": 61,
+   "days": [
+    61
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0340",
+   "frame": "I know ___ wasn't easy.",
+   "ja": "___は簡単ではなかったと労う",
+   "scene": "感謝（ベンダーに対応の礼を言う・通話・Day 29とは別表現）",
+   "channel": "会議",
+   "firstDay": 61,
+   "days": [
+    61,
+    68
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0341",
+   "frame": "The main risk at this stage is ___.",
+   "ja": "現時点での主なリスクは___だと伝える",
+   "scene": "進捗共有（定例の状況報告メール・Day 39とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 61,
+   "days": [
+    61
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0342",
+   "frame": "I'll keep you posted on ___.",
+   "ja": "___について随時知らせると伝える",
+   "scene": "進捗共有（定例の状況報告メール・Day 39とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 61,
+   "days": [
+    61,
+    70
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0343",
+   "frame": "I've attached ___ so you have it/them to hand.",
+   "ja": "手元に置けるよう___を添付したと伝える",
+   "scene": "会議の入り（会議前に画面共有する資料をメールで送る）",
+   "channel": "Outlook",
+   "firstDay": 62,
+   "days": [
+    62
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0344",
+   "frame": "___ is/are the most relevant for ___.",
+   "ja": "___に最も関係するのは___だと示す",
+   "scene": "会議の入り（会議前に画面共有する資料をメールで送る）",
+   "channel": "Outlook",
+   "firstDay": 62,
+   "days": [
+    62
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0345",
+   "frame": "Just a quick call to ___.",
+   "ja": "___のために少し電話したと切り出す",
+   "scene": "催促・フォロー（期限前に電話でリマインドする・Day 44とは別表現）",
+   "channel": "会議",
+   "firstDay": 62,
+   "days": [
+    62,
+    72
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0346",
+   "frame": "___ is coming up fast, so ___.",
+   "ja": "___が迫っているので___と伝える",
+   "scene": "催促・フォロー（期限前に電話でリマインドする・Day 44とは別表現）",
+   "channel": "会議",
+   "firstDay": 62,
+   "days": [
+    62
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0347",
+   "frame": "Sorry, what does ___ stand for?",
+   "ja": "___は何の略か尋ねる",
+   "scene": "確認・聞き返し（チャットの略語・途切れたメッセージを聞き返す・Day 51とは別表現）",
+   "channel": "Teams",
+   "firstDay": 62,
+   "days": [
+    62,
+    70
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0348",
+   "frame": "I think part of your message got cut off — ___?",
+   "ja": "メッセージの一部が切れているようだと伝える",
+   "scene": "確認・聞き返し（チャットの略語・途切れたメッセージを聞き返す・Day 51とは別表現）",
+   "channel": "Teams",
+   "firstDay": 62,
+   "days": [
+    62
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0349",
+   "frame": "Realistically, we won't have the bandwidth for ___ until ___.",
+   "ja": "現実的に___までは___の余力がないと伝える",
+   "scene": "やんわり断る・代案を出す（グループ会社の支援依頼・通話・Day 35・46とは別表現）",
+   "channel": "会議",
+   "firstDay": 63,
+   "days": [
+    63
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0350",
+   "frame": "The best we could do is ___.",
+   "ja": "できるのはせいぜい___だと代案を出す",
+   "scene": "やんわり断る・代案を出す（グループ会社の支援依頼・通話・Day 35・46とは別表現）",
+   "channel": "会議",
+   "firstDay": 63,
+   "days": [
+    63
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0351",
+   "frame": "Are you around ___ for ___?",
+   "ja": "___ごろ___の時間はあるか尋ねる",
+   "scene": "日程調整（ベンダーに候補を出す・Day 33とは別表現）",
+   "channel": "Teams",
+   "firstDay": 63,
+   "days": [
+    63
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0352",
+   "frame": "I could do ___ or ___.",
+   "ja": "こちらは___か___なら可能だと候補を出す",
+   "scene": "日程調整（ベンダーに候補を出す・Day 33とは別表現）",
+   "channel": "Teams",
+   "firstDay": 63,
+   "days": [
+    63,
+    70
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0353",
+   "frame": "___ has been successfully ___ed (to ___).",
+   "ja": "___が無事___されたと報告する",
+   "scene": "進捗共有（データ移行の完了を知らせる・Day 20とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 63,
+   "days": [
+    63
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0354",
+   "frame": "A few things to note: ___.",
+   "ja": "いくつか注意点があると箇条書きで示す",
+   "scene": "進捗共有（データ移行の完了を知らせる・Day 20とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 63,
+   "days": [
+    63
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0355",
+   "frame": "Do you have an ETA on ___?",
+   "ja": "___の完了見込みはいつか尋ねる",
+   "scene": "催促・フォロー（ベンダーに返信をやんわり催促する）",
+   "channel": "Teams",
+   "firstDay": 64,
+   "days": [
+    64,
+    67
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0356",
+   "frame": "We need to lock in ___ by ___, so ___.",
+   "ja": "___までに___を確定する必要があるのでと理由を添える",
+   "scene": "催促・フォロー（ベンダーに返信をやんわり催促する）",
+   "channel": "Teams",
+   "firstDay": 64,
+   "days": [
+    64,
+    71
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0357",
+   "frame": "I hear you've had ___.",
+   "ja": "そちらは___だったと聞いたと話を振る",
+   "scene": "スモールトーク（天気・季節）から本題へ",
+   "channel": "会議",
+   "firstDay": 64,
+   "days": [
+    64
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0358",
+   "frame": "It's that time of year (again) when ___.",
+   "ja": "また___の時期になったと言う",
+   "scene": "スモールトーク（天気・季節）から本題へ",
+   "channel": "会議",
+   "firstDay": 64,
+   "days": [
+    64
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0359",
+   "frame": "I've put together a first draft of ___.",
+   "ja": "___の初稿を作ったと伝える",
+   "scene": "依頼（初稿のレビューを頼む・Day 26・51とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 64,
+   "days": [
+    64
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0360",
+   "frame": "Before I circulate/share ___ more widely, ___.",
+   "ja": "___を広く共有する前に___と頼む",
+   "scene": "依頼（初稿のレビューを頼む・Day 26・51とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 64,
+   "days": [
+    64
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0361",
+   "frame": "___ is likely to slip by (about) ___.",
+   "ja": "___が___ほど遅れそうだと伝える",
+   "scene": "進捗共有（グループ会社に遅れを伝える・通話）",
+   "channel": "会議",
+   "firstDay": 65,
+   "days": [
+    65,
+    80
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0362",
+   "frame": "We don't expect this to affect ___.",
+   "ja": "これが___に影響することはないと見ていると伝える",
+   "scene": "進捗共有（グループ会社に遅れを伝える・通話）",
+   "channel": "会議",
+   "firstDay": 65,
+   "days": [
+    65,
+    68
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0363",
+   "frame": "Just getting to ___ now — ___.",
+   "ja": "今ようやく___に取りかかったと詫びる",
+   "scene": "感謝・お詫び（返信の遅れを詫びる・Day 34とは別表現）",
+   "channel": "Teams",
+   "firstDay": 65,
+   "days": [
+    65
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0364",
+   "frame": "Is ___ still needed, or have you already ___?",
+   "ja": "___はまだ必要か、もう___済みかを確認する",
+   "scene": "感謝・お詫び（返信の遅れを詫びる・Day 34とは別表現）",
+   "channel": "Teams",
+   "firstDay": 65,
+   "days": [
+    65,
+    82
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0365",
+   "frame": "No question is too small (when it comes to ___).",
+   "ja": "___についてはどんな小さな質問でも歓迎だと伝える",
+   "scene": "相手を楽にする一言（気軽に質問していいと伝える・Day 28とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 65,
+   "days": [
+    65,
+    81
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0366",
+   "frame": "I've copied in ___, who can ___.",
+   "ja": "___できる___をCCに入れたと伝える",
+   "scene": "相手を楽にする一言（気軽に質問していいと伝える・Day 28とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 65,
+   "days": [
+    65,
+    72
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0367",
+   "frame": "Below are the action items from ___.",
+   "ja": "___のアクション項目を下に示す",
+   "scene": "会議の締め（次のアクションをフォローメールで確認する・Day 33とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 66,
+   "days": [
+    66
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0368",
+   "frame": "___ to ___ by ___.",
+   "ja": "議事録で、誰がいつまでに何をするかを書く",
+   "scene": "会議の締め（次のアクションをフォローメールで確認する・Day 33とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 66,
+   "days": [
+    66
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0369",
+   "frame": "Do you want me to ___, or would you rather ___?",
+   "ja": "___すべきか、それとも___のほうがよいか尋ねる",
+   "scene": "確認・聞き返し（依頼の意図を確認する・Day 32とは別表現）",
+   "channel": "Teams",
+   "firstDay": 66,
+   "days": [
+    66,
+    73
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0370",
+   "frame": "When do you need ___ by?",
+   "ja": "___はいつまでに必要か尋ねる",
+   "scene": "確認・聞き返し（依頼の意図を確認する・Day 32とは別表現）",
+   "channel": "Teams",
+   "firstDay": 66,
+   "days": [
+    66,
+    69
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0371",
+   "frame": "Have you got any time off coming up (over ___)?",
+   "ja": "___に休みの予定はあるか尋ねる",
+   "scene": "スモールトーク（年末の休暇）から本題へ",
+   "channel": "会議",
+   "firstDay": 66,
+   "days": [
+    66
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0372",
+   "frame": "You've (definitely) earned ___.",
+   "ja": "___を取って当然だとねぎらう",
+   "scene": "スモールトーク（年末の休暇）から本題へ",
+   "channel": "会議",
+   "firstDay": 66,
+   "days": [
+    66
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0373",
+   "frame": "Could I get hold of ___?",
+   "ja": "___を手に入れられないか頼む",
+   "scene": "依頼（グループ会社に資料や情報の提供を頼む・通話）",
+   "channel": "会議",
+   "firstDay": 67,
+   "days": [
+    67
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0374",
+   "frame": "Is ___ something you'd be able to share?",
+   "ja": "___は共有してもらえるものか尋ねる",
+   "scene": "依頼（グループ会社に資料や情報の提供を頼む・通話）",
+   "channel": "会議",
+   "firstDay": 67,
+   "days": [
+    67
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0375",
+   "frame": "For anyone who couldn't make it, ___.",
+   "ja": "参加できなかった人向けに___と共有する",
+   "scene": "催促・フォロー（会議後にチャネルでフォローする）",
+   "channel": "Teams",
+   "firstDay": 67,
+   "days": [
+    67
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0376",
+   "frame": "Shall I set up ___ to ___?",
+   "ja": "___のために___を設定しようかと申し出る",
+   "scene": "催促・フォロー（会議後にチャネルでフォローする）",
+   "channel": "Teams",
+   "firstDay": 67,
+   "days": [
+    67,
+    74
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0377",
+   "frame": "I'll be your counterpart on ___.",
+   "ja": "___では自分がカウンターパートになると伝える",
+   "scene": "関係づくり（ベンダーの新担当者に自己紹介する・Day 35・40とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 67,
+   "days": [
+    67
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0378",
+   "frame": "To give you a bit of background, ___.",
+   "ja": "少し背景を説明すると___だと前置きする",
+   "scene": "関係づくり（ベンダーの新担当者に自己紹介する・Day 35・40とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 67,
+   "days": [
+    67
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0379",
+   "frame": "The plan for today is to ___(, and then ___).",
+   "ja": "今日は___して、次に___する予定だと示す",
+   "scene": "会議の入り（アジェンダ確認・通話・Day 24とは別表現）",
+   "channel": "会議",
+   "firstDay": 68,
+   "days": [
+    68,
+    79
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0380",
+   "frame": "If we have time (at the end), we can ___.",
+   "ja": "最後に時間があれば___もできると伝える",
+   "scene": "会議の入り（アジェンダ確認・通話・Day 24とは別表現）",
+   "channel": "会議",
+   "firstDay": 68,
+   "days": [
+    68,
+    77
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0381",
+   "frame": "We've given ___ careful consideration, but ___.",
+   "ja": "___を慎重に検討したがと断りを切り出す",
+   "scene": "感謝しつつやんわり断る（ベンダーの追加提案を見送る）",
+   "channel": "Outlook",
+   "firstDay": 68,
+   "days": [
+    68
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0382",
+   "frame": "This is no reflection on ___ — it's purely ___.",
+   "ja": "___の評価の問題ではなく純粋に___の理由だと伝える",
+   "scene": "感謝しつつやんわり断る（ベンダーの追加提案を見送る）",
+   "channel": "Outlook",
+   "firstDay": 68,
+   "days": [
+    68
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0383",
+   "frame": "___ is going smoothly so far.",
+   "ja": "___は今のところ順調だと報告する",
+   "scene": "進捗共有（状況を短く報告する・Day 54とは別表現）",
+   "channel": "Teams",
+   "firstDay": 68,
+   "days": [
+    68,
+    76
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0384",
+   "frame": "We're down to ___.",
+   "ja": "残りは___だけになったと伝える",
+   "scene": "進捗共有（状況を短く報告する・Day 54とは別表現）",
+   "channel": "Teams",
+   "firstDay": 68,
+   "days": [
+    68,
+    71
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0385",
+   "frame": "It would be great to hear back from you by ___.",
+   "ja": "___までに返事をもらえるとありがたいと伝える",
+   "scene": "催促・フォロー（ベンダーに見積もりの返信をやんわり催促する・Day 27・54とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 69,
+   "days": [
+    69,
+    77
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0386",
+   "frame": "In case it's helpful, I've re-attached ___.",
+   "ja": "念のため___を再添付したと伝える",
+   "scene": "催促・フォロー（ベンダーに見積もりの返信をやんわり催促する・Day 27・54とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 69,
+   "days": [
+    69,
+    78
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0387",
+   "frame": "I spent most of the ___ ___ing.",
+   "ja": "___はほとんど___して過ごしたと話す",
+   "scene": "スモールトーク（週末）から次回の日程打診へ（通話・Day 48とは別表現）",
+   "channel": "会議",
+   "firstDay": 69,
+   "days": [
+    69
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0388",
+   "frame": "It was nice to ___ for a bit.",
+   "ja": "少し___できてよかったと話す",
+   "scene": "スモールトーク（週末）から次回の日程打診へ（通話・Day 48とは別表現）",
+   "channel": "会議",
+   "firstDay": 69,
+   "days": [
+    69
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0389",
+   "frame": "I could use a fresh pair of eyes on ___.",
+   "ja": "___を別の目で見てもらいたいと頼む",
+   "scene": "依頼（同僚にレビューを頼む・Day 41とは別表現）",
+   "channel": "Teams",
+   "firstDay": 69,
+   "days": [
+    69,
+    78
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0390",
+   "frame": "Just leave comments (directly) in ___.",
+   "ja": "___に直接コメントを残してほしいと伝える",
+   "scene": "依頼（同僚にレビューを頼む・Day 41とは別表現）",
+   "channel": "Teams",
+   "firstDay": 69,
+   "days": [
+    69,
+    72
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0391",
+   "frame": "Can we move ___ to ___?",
+   "ja": "___を___に移せないか尋ねる",
+   "scene": "日程調整（グループ会社との定例をリスケする・Day 22とは別表現）",
+   "channel": "Teams",
+   "firstDay": 70,
+   "days": [
+    70
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0392",
+   "frame": "Apologies for the back-and-forth on ___.",
+   "ja": "___で何度もやり取りさせたことを詫びる",
+   "scene": "日程調整（グループ会社との定例をリスケする・Day 22とは別表現）",
+   "channel": "Teams",
+   "firstDay": 70,
+   "days": [
+    70
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0393",
+   "frame": "Sorry, you lost me at ___.",
+   "ja": "___のところから話についていけなくなったと伝える",
+   "scene": "確認・聞き返し（ベンダーの早口・略語・人名を聞き返す・通話・Day 26・37とは別表現）",
+   "channel": "会議",
+   "firstDay": 70,
+   "days": [
+    70
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0394",
+   "frame": "Sorry, could you spell ___ for me?",
+   "ja": "___のつづりを教えてほしいと頼む",
+   "scene": "確認・聞き返し（ベンダーの早口・略語・人名を聞き返す・通話・Day 26・37とは別表現）",
+   "channel": "会議",
+   "firstDay": 70,
+   "days": [
+    70
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0395",
+   "frame": "Thank you for taking the time to ___.",
+   "ja": "___するために時間を割いてくれたことに礼を言う",
+   "scene": "感謝（グループ会社の知見共有に礼を言う・Day 49とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 70,
+   "days": [
+    70,
+    73
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0396",
+   "frame": "This will make ___ much easier.",
+   "ja": "これで___がずっと楽になると伝える",
+   "scene": "感謝（グループ会社の知見共有に礼を言う・Day 49とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 70,
+   "days": [
+    70,
+    77
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0397",
+   "frame": "Don't worry too much about ___ for now.",
+   "ja": "今は___をあまり気にしなくてよいと伝える",
+   "scene": "関係づくり（新メンバーを通話で歓迎し、最初の一歩を示す・Day 43とは別表現）",
+   "channel": "会議",
+   "firstDay": 71,
+   "days": [
+    71,
+    81
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0398",
+   "frame": "I'll introduce you to ___(, who ___).",
+   "ja": "___を紹介すると約束する",
+   "scene": "関係づくり（新メンバーを通話で歓迎し、最初の一歩を示す・Day 43とは別表現）",
+   "channel": "会議",
+   "firstDay": 71,
+   "days": [
+    71,
+    82
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0399",
+   "frame": "I appreciate (that) this may not be ___, but ___.",
+   "ja": "___ではないかもしれないと承知のうえで頼む",
+   "scene": "依頼（グループ会社の初対面の担当者に丁寧に依頼する・Day 17・38とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 71,
+   "days": [
+    71,
+    74
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0400",
+   "frame": "Any guidance on ___ would be much appreciated.",
+   "ja": "___について助言をもらえるとありがたいと頼む",
+   "scene": "依頼（グループ会社の初対面の担当者に丁寧に依頼する・Day 17・38とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 71,
+   "days": [
+    71,
+    84
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0401",
+   "frame": "I'd rather flag ___ now than ___.",
+   "ja": "___より今のうちに___を知らせておきたいと伝える",
+   "scene": "進捗共有（UATの遅れを早めに伝える・Day 37・49とは別表現）",
+   "channel": "Teams",
+   "firstDay": 71,
+   "days": [
+    71,
+    80
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0402",
+   "frame": "Worst case, ___.",
+   "ja": "最悪の場合でも___だと見通しを示す",
+   "scene": "進捗共有（UATの遅れを早めに伝える・Day 37・49とは別表現）",
+   "channel": "Teams",
+   "firstDay": 71,
+   "days": [
+    71,
+    79
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0403",
+   "frame": "Key decisions from ___: ___.",
+   "ja": "___での主な決定事項を共有する",
+   "scene": "会議の締め（ベンダーとの定例後にチャットで要点をまとめる・Day 39とは別表現）",
+   "channel": "Teams",
+   "firstDay": 72,
+   "days": [
+    72
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0404",
+   "frame": "The one thing still up in the air is ___.",
+   "ja": "未決のまま残っているのは___だけだと伝える",
+   "scene": "会議の締め（ベンダーとの定例後にチャットで要点をまとめる・Day 39とは別表現）",
+   "channel": "Teams",
+   "firstDay": 72,
+   "days": [
+    72
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0405",
+   "frame": "Hope you've settled back in after ___.",
+   "ja": "___から戻って落ち着いたかと気づかう",
+   "scene": "スモールトーク（出張明けの相手へのメール冒頭）から本題へ",
+   "channel": "Outlook",
+   "firstDay": 72,
+   "days": [
+    72
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0406",
+   "frame": "It was great to catch up (in person) ___.",
+   "ja": "___に直接話せてよかったと伝える",
+   "scene": "スモールトーク（出張明けの相手へのメール冒頭）から本題へ",
+   "channel": "Outlook",
+   "firstDay": 72,
+   "days": [
+    72,
+    75
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0407",
+   "frame": "I just want to make sure we're not talking at cross purposes on ___.",
+   "ja": "___について話が食い違っていないか確認したいと言う",
+   "scene": "確認・認識合わせ（用語の食い違いを通話で正す・Day 40とは別表現）",
+   "channel": "会議",
+   "firstDay": 72,
+   "days": [
+    72
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0408",
+   "frame": "Let me play that back (to you) — ___.",
+   "ja": "理解した内容を復唱して確認する",
+   "scene": "確認・認識合わせ（用語の食い違いを通話で正す・Day 40とは別表現）",
+   "channel": "会議",
+   "firstDay": 72,
+   "days": [
+    72
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0409",
+   "frame": "I've been with ___ for ___.",
+   "ja": "___に勤めて___になると伝える",
+   "scene": "関係づくり（ベンダーとのキックオフ通話で自己紹介する・Day 23・54とは別表現）",
+   "channel": "会議",
+   "firstDay": 73,
+   "days": [
+    73,
+    82
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0410",
+   "frame": "Outside of work, I ___.",
+   "ja": "仕事以外では___していると話す",
+   "scene": "関係づくり（ベンダーとのキックオフ通話で自己紹介する・Day 23・54とは別表現）",
+   "channel": "会議",
+   "firstDay": 73,
+   "days": [
+    73
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0411",
+   "frame": "The parts I'm least sure about are ___.",
+   "ja": "特に自信がないのは___の部分だと伝える",
+   "scene": "依頼（グループ会社のセキュリティ担当にガイドライン案のレビューを頼む・Day 26・51・64とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 73,
+   "days": [
+    73,
+    83
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0412",
+   "frame": "Any comments, big or small, are welcome.",
+   "ja": "大小問わずコメントを歓迎すると伝える",
+   "scene": "依頼（グループ会社のセキュリティ担当にガイドライン案のレビューを頼む・Day 26・51・64とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 73,
+   "days": [
+    73,
+    76
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0413",
+   "frame": "It's not time-sensitive, so ___.",
+   "ja": "急ぎではないので___でよいと伝える",
+   "scene": "相手を楽にする一言（急ぎでないと伝える・Day 53とは別表現）",
+   "channel": "Teams",
+   "firstDay": 73,
+   "days": [
+    73,
+    81
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0414",
+   "frame": "___ is totally fine.",
+   "ja": "___で全く問題ないと伝える",
+   "scene": "相手を楽にする一言（急ぎでないと伝える・Day 53とは別表現）",
+   "channel": "Teams",
+   "firstDay": 73,
+   "days": [
+    73
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0415",
+   "frame": "Just a gentle nudge on ___ (ahead of ___).",
+   "ja": "___の前に___について軽くリマインドする",
+   "scene": "催促・フォロー（グループ会社に提出期限前のリマインドを送る・Day 34とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 74,
+   "days": [
+    74
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0416",
+   "frame": "If you've already ___, please disregard this email.",
+   "ja": "すでに___済みならこのメールは無視してほしいと添える",
+   "scene": "催促・フォロー（グループ会社に提出期限前のリマインドを送る・Day 34とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 74,
+   "days": [
+    74
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0417",
+   "frame": "___ is on us, and ___ is on your side.",
+   "ja": "___はこちら、___はそちらの担当だと整理する",
+   "scene": "会議の締め（ベンダーとの定例後にチャットで次のアクションを確認する・Day 43とは別表現）",
+   "channel": "Teams",
+   "firstDay": 74,
+   "days": [
+    74
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0418",
+   "frame": "Does ___ work for everyone?",
+   "ja": "___で皆さん大丈夫か確認する",
+   "scene": "会議の締め（ベンダーとの定例後にチャットで次のアクションを確認する・Day 43とは別表現）",
+   "channel": "Teams",
+   "firstDay": 74,
+   "days": [
+    74
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0419",
+   "frame": "It's getting ___ these days.",
+   "ja": "最近___になってきたと言う",
+   "scene": "スモールトーク（天気・季節）から本題へ（通話・Day 45・64とは別表現）",
+   "channel": "会議",
+   "firstDay": 74,
+   "days": [
+    74
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0420",
+   "frame": "Hard to believe it's already ___.",
+   "ja": "もう___だなんて信じられないと言う",
+   "scene": "スモールトーク（天気・季節）から本題へ（通話・Day 45・64とは別表現）",
+   "channel": "会議",
+   "firstDay": 74,
+   "days": [
+    74
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0421",
+   "frame": "Do you know if there's ___ (somewhere)?",
+   "ja": "どこかに___があるか知っているか尋ねる",
+   "scene": "依頼（グループ会社に資料や情報の提供を頼む・Day 42とは別表現）",
+   "channel": "Teams",
+   "firstDay": 75,
+   "days": [
+    75,
+    83
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0422",
+   "frame": "Could I get access to ___?",
+   "ja": "___へのアクセス権をもらえないか頼む",
+   "scene": "依頼（グループ会社に資料や情報の提供を頼む・Day 42とは別表現）",
+   "channel": "Teams",
+   "firstDay": 75,
+   "days": [
+    75,
+    84
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0423",
+   "frame": "Thanks so much for the offer, but ___.",
+   "ja": "申し出に礼を言いつつ___と断る",
+   "scene": "感謝しつつやんわり断る（グループ会社からの登壇依頼・通話）",
+   "channel": "会議",
+   "firstDay": 75,
+   "days": [
+    75,
+    85
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0424",
+   "frame": "Unfortunately, the timing just doesn't work with ___.",
+   "ja": "残念ながら___と時期が合わないと伝える",
+   "scene": "感謝しつつやんわり断る（グループ会社からの登壇依頼・通話）",
+   "channel": "会議",
+   "firstDay": 75,
+   "days": [
+    75
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0425",
+   "frame": "It shouldn't take more than ___.",
+   "ja": "___以上はかからないはずだと所要時間を示す",
+   "scene": "日程調整（社外に候補日を出す・Day 18・45・55とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 75,
+   "days": [
+    75,
+    78
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0426",
+   "frame": "Please let me know which ___ suits you best.",
+   "ja": "どの___が一番都合がよいか教えてほしいと頼む",
+   "scene": "日程調整（社外に候補日を出す・Day 18・45・55とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 75,
+   "days": [
+    75
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0427",
+   "frame": "Just wanted to let you know (that) ___.",
+   "ja": "___ということをお知らせまでに伝える",
+   "scene": "進捗共有（グループ会社にアカウント発行の完了を知らせる・Day 47とは別表現）",
+   "channel": "Teams",
+   "firstDay": 76,
+   "days": [
+    76,
+    79
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0428",
+   "frame": "That should be everything (you need) for ___.",
+   "ja": "___に必要なものはこれで全部のはずだと伝える",
+   "scene": "進捗共有（グループ会社にアカウント発行の完了を知らせる・Day 47とは別表現）",
+   "channel": "Teams",
+   "firstDay": 76,
+   "days": [
+    76,
+    85
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0429",
+   "frame": "I've updated ___ to reflect ___.",
+   "ja": "___を反映して___を更新したと伝える",
+   "scene": "催促・フォロー（ベンダーとの定例後にフォローメールを送る・Day 21・47とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 76,
+   "days": [
+    76,
+    83
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0430",
+   "frame": "As a next step, ___.",
+   "ja": "次のステップとして___と示す",
+   "scene": "催促・フォロー（ベンダーとの定例後にフォローメールを送る・Day 21・47とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 76,
+   "days": [
+    76,
+    84
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0431",
+   "frame": "Are you heading ___ for ___?",
+   "ja": "___は___に行くのか尋ねる",
+   "scene": "スモールトーク（年末の予定）から本題へ（通話・Day 66とは別表現）",
+   "channel": "会議",
+   "firstDay": 76,
+   "days": [
+    76
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0432",
+   "frame": "What's ___ like over there?",
+   "ja": "そちらの___はどんな感じか尋ねる",
+   "scene": "スモールトーク（年末の予定）から本題へ（通話・Day 66とは別表現）",
+   "channel": "会議",
+   "firstDay": 76,
+   "days": [
+    76,
+    86
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0433",
+   "frame": "I'm sorry I haven't gotten back to you on ___ yet.",
+   "ja": "___についてまだ返事できていないことを詫びる",
+   "scene": "感謝・お詫び（グループ会社への返信の遅れを通話の冒頭で詫びる・Day 52とは別表現）",
+   "channel": "会議",
+   "firstDay": 77,
+   "days": [
+    77
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0434",
+   "frame": "I meant to ___, but ___.",
+   "ja": "___するつもりだったが___と事情を述べる",
+   "scene": "感謝・お詫び（グループ会社への返信の遅れを通話の冒頭で詫びる・Day 52とは別表現）",
+   "channel": "会議",
+   "firstDay": 77,
+   "days": [
+    77,
+    85
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0435",
+   "frame": "I'm around ___ if you need anything.",
+   "ja": "___ならいるので何かあれば声をかけてと伝える",
+   "scene": "相手を楽にする一言（初めてアクセスレビューを担当する相手に・Day 25とは別表現）",
+   "channel": "Teams",
+   "firstDay": 77,
+   "days": [
+    77,
+    80
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0436",
+   "frame": "If anything comes up with ___, (just) let me know.",
+   "ja": "___で何かあれば知らせてほしいと伝える",
+   "scene": "相手を楽にする一言（初めてアクセスレビューを担当する相手に・Day 25とは別表現）",
+   "channel": "Teams",
+   "firstDay": 77,
+   "days": [
+    77
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0437",
+   "frame": "Could you elaborate (a little) on ___?",
+   "ja": "___についてもう少し詳しく説明してほしいと頼む",
+   "scene": "確認・聞き返し（ベンダー提案の意図を確認する・Day 41とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 77,
+   "days": [
+    77
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0438",
+   "frame": "Is the intention to ___, or ___?",
+   "ja": "狙いは___なのか___なのかを確認する",
+   "scene": "確認・聞き返し（ベンダー提案の意図を確認する・Day 41とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 77,
+   "days": [
+    77,
+    86
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0439",
+   "frame": "What time would ___ be for you?",
+   "ja": "___はそちらの時間で何時になるか尋ねる",
+   "scene": "日程調整（時差を踏まえてグループ会社と通話枠を決める・Day 28とは別表現）",
+   "channel": "Teams",
+   "firstDay": 78,
+   "days": [
+    78
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0440",
+   "frame": "Our working hours (only) overlap between ___ and ___ (my/your time).",
+   "ja": "双方の勤務時間が重なるのは___から___だけだと伝える",
+   "scene": "日程調整（時差を踏まえてグループ会社と通話枠を決める・Day 28とは別表現）",
+   "channel": "Teams",
+   "firstDay": 78,
+   "days": [
+    78
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0441",
+   "frame": "Does ___ make sense to you?",
+   "ja": "___はわかりやすいか、筋が通っているか尋ねる",
+   "scene": "依頼（同僚に提案書のレビューを口頭で頼む・Day 58とは別表現）",
+   "channel": "会議",
+   "firstDay": 78,
+   "days": [
+    78,
+    87
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0442",
+   "frame": "Don't hold back if ___.",
+   "ja": "___なら遠慮なく言ってほしいと伝える",
+   "scene": "依頼（同僚に提案書のレビューを口頭で頼む・Day 58とは別表現）",
+   "channel": "会議",
+   "firstDay": 78,
+   "days": [
+    78
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0443",
+   "frame": "This is (mainly) down to ___.",
+   "ja": "これは主に___によるものだと原因を述べる",
+   "scene": "進捗共有（グループ会社に稼働日の遅れを伝える・Day 56とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 78,
+   "days": [
+    78,
+    87
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0444",
+   "frame": "In the meantime, ___.",
+   "ja": "その間は___と暫定対応を示す",
+   "scene": "進捗共有（グループ会社に稼働日の遅れを伝える・Day 56とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 78,
+   "days": [
+    78
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0445",
+   "frame": "I've set aside ___ for ___.",
+   "ja": "___に___の時間を確保したと伝える",
+   "scene": "会議の入り（ベンダーに会議前のアジェンダを送る・Day 31とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 79,
+   "days": [
+    79
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0446",
+   "frame": "Please come prepared to ___.",
+   "ja": "___できるよう準備して参加してほしいと頼む",
+   "scene": "会議の入り（ベンダーに会議前のアジェンダを送る・Day 31とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 79,
+   "days": [
+    79
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0447",
+   "frame": "Where are we with ___?",
+   "ja": "___はどこまで進んでいるか尋ねる",
+   "scene": "催促・フォロー（グループ会社にテストデータの件を電話でやんわり催促する・Day 42とは別表現）",
+   "channel": "会議",
+   "firstDay": 79,
+   "days": [
+    79
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0448",
+   "frame": "Is anything holding ___ up (on your side)?",
+   "ja": "そちらで___を止めている要因はあるか尋ねる",
+   "scene": "催促・フォロー（グループ会社にテストデータの件を電話でやんわり催促する・Day 42とは別表現）",
+   "channel": "会議",
+   "firstDay": 79,
+   "days": [
+    79,
+    86
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0449",
+   "frame": "Thanks for sorting out ___.",
+   "ja": "___を解決してくれたことに礼を言う",
+   "scene": "感謝（VPN障害を解決してくれた相手に礼を言う・Day 55とは別表現）",
+   "channel": "Teams",
+   "firstDay": 79,
+   "days": [
+    79,
+    87
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0450",
+   "frame": "I'll make sure ___ knows (___).",
+   "ja": "___にもきちんと伝えておくと言う",
+   "scene": "感謝（VPN障害を解決してくれた相手に礼を言う・Day 55とは別表現）",
+   "channel": "Teams",
+   "firstDay": 79,
+   "days": [
+    79
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0451",
+   "frame": "Thought I'd (reach out and) say hi since ___.",
+   "ja": "___なので挨拶しておこうと思ったと伝える",
+   "scene": "関係づくり（グループ会社の担当者にTeamsで最初の挨拶をする・Day 46とは別表現）",
+   "channel": "Teams",
+   "firstDay": 80,
+   "days": [
+    80
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0452",
+   "frame": "I've heard great things about ___ (from ___).",
+   "ja": "___の評判はかねがね聞いていると伝える",
+   "scene": "関係づくり（グループ会社の担当者にTeamsで最初の挨拶をする・Day 46とは別表現）",
+   "channel": "Teams",
+   "firstDay": 80,
+   "days": [
+    80
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0453",
+   "frame": "Unfortunately, ___ falls outside ___.",
+   "ja": "残念ながら___は___の範囲外だと伝える",
+   "scene": "やんわり断る・代案を出す（グループ会社の現地支援依頼を断る・Day 52・68とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 80,
+   "days": [
+    80
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0454",
+   "frame": "That said, we'd be happy to ___.",
+   "ja": "とはいえ___なら喜んで対応すると伝える",
+   "scene": "やんわり断る・代案を出す（グループ会社の現地支援依頼を断る・Day 52・68とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 80,
+   "days": [
+    80
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0455",
+   "frame": "Sorry, I think you were on mute — could you start again from ___?",
+   "ja": "ミュートになっていたようなので___からもう一度と頼む",
+   "scene": "確認・聞き返し（ベンダーのミュート・数字の聞き違いを通話で聞き返す・Day 70とは別表現）",
+   "channel": "会議",
+   "firstDay": 80,
+   "days": [
+    80
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0456",
+   "frame": "Sorry, I think I misheard — did you say ___?",
+   "ja": "聞き間違えたかもしれないが___と言ったか確認する",
+   "scene": "確認・聞き返し（ベンダーのミュート・数字の聞き違いを通話で聞き返す・Day 70とは別表現）",
+   "channel": "会議",
+   "firstDay": 80,
+   "days": [
+    80
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0457",
+   "frame": "We got ___ over the line (on ___).",
+   "ja": "___をなんとかやり遂げたと伝える",
+   "scene": "進捗共有（グループ会社にSSO移行の完了を通話で知らせる・Day 59とは別表現）",
+   "channel": "会議",
+   "firstDay": 81,
+   "days": [
+    81
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0458",
+   "frame": "There were a couple of minor issues with ___, but ___.",
+   "ja": "___で小さな問題が少しあったが___と伝える",
+   "scene": "進捗共有（グループ会社にSSO移行の完了を通話で知らせる・Day 59とは別表現）",
+   "channel": "会議",
+   "firstDay": 81,
+   "days": [
+    81
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0459",
+   "frame": "I'm currently putting together ___ (for ___).",
+   "ja": "今___のために___を作成していると前置きする",
+   "scene": "依頼（グループ会社の経理担当にIT費用データの提供を頼む・Day 53とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 81,
+   "days": [
+    81
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0460",
+   "frame": "Would it be possible to get ___ broken down by ___?",
+   "ja": "___を___別に分けてもらうことは可能か頼む",
+   "scene": "依頼（グループ会社の経理担当にIT費用データの提供を頼む・Day 53とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 81,
+   "days": [
+    81
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0461",
+   "frame": "When's your last day before ___?",
+   "ja": "___前の最終出勤日はいつか尋ねる",
+   "scene": "スモールトーク（年末の休暇予定）から作業の優先度へ",
+   "channel": "Teams",
+   "firstDay": 81,
+   "days": [
+    81
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0462",
+   "frame": "Things usually quiet down (here) around ___.",
+   "ja": "___ごろはたいてい落ち着くと話す",
+   "scene": "スモールトーク（年末の休暇予定）から作業の優先度へ",
+   "channel": "Teams",
+   "firstDay": 81,
+   "days": [
+    81
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0463",
+   "frame": "I've highlighted ___ that need(s) ___.",
+   "ja": "___が必要な___を強調表示したと伝える",
+   "scene": "会議の締め（ベンダーとのキックオフ後に要点をまとめるメール・Day 50とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 82,
+   "days": [
+    82
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0464",
+   "frame": "We'll pick up ___ at/in ___.",
+   "ja": "___は___で再び取り上げると伝える",
+   "scene": "会議の締め（ベンダーとのキックオフ後に要点をまとめるメール・Day 50とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 82,
+   "days": [
+    82
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0465",
+   "frame": "(If ___,) don't sit on ___ — ___.",
+   "ja": "___を抱え込まずにすぐ言ってほしいと伝える",
+   "scene": "相手を楽にする一言（新ツールの管理者になる相手に通話で・Day 50とは別表現）",
+   "channel": "会議",
+   "firstDay": 82,
+   "days": [
+    82
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0466",
+   "frame": "That's what ___ is/are here for.",
+   "ja": "そのために___がいるのだから遠慮しないでと返す",
+   "scene": "相手を楽にする一言（新ツールの管理者になる相手に通話で・Day 50とは別表現）",
+   "channel": "会議",
+   "firstDay": 82,
+   "days": [
+    82
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0467",
+   "frame": "Can we do ___ instead?",
+   "ja": "代わりに___にできないか尋ねる",
+   "scene": "日程調整（ベンダーのデモをリスケする・Day 70とは別表現）",
+   "channel": "Teams",
+   "firstDay": 82,
+   "days": [
+    82
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0468",
+   "frame": "We could keep it to ___ if ___.",
+   "ja": "___なら___に収められると伝える",
+   "scene": "日程調整（ベンダーのデモをリスケする・Day 70とは別表現）",
+   "channel": "Teams",
+   "firstDay": 82,
+   "days": [
+    82
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0469",
+   "frame": "Is now a good time to ___? / Would ___ be a good time to ___?",
+   "ja": "今___してもよいタイミングか尋ねる",
+   "scene": "依頼（グループ会社の初対面の担当者に通話で資料提供を頼む）",
+   "channel": "会議",
+   "firstDay": 83,
+   "days": [
+    83
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0470",
+   "frame": "What would be the easiest way for you to ___?",
+   "ja": "あなたにとって___する一番楽な方法は何か尋ねる",
+   "scene": "依頼（グループ会社の初対面の担当者に通話で資料提供を頼む）",
+   "channel": "会議",
+   "firstDay": 83,
+   "days": [
+    83
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0471",
+   "frame": "Just so you're aware, ___.",
+   "ja": "念のためお知らせすると___だと伝える",
+   "scene": "催促・フォロー（前倒しになった締切をリマインドする・Day 57とは別表現）",
+   "channel": "Teams",
+   "firstDay": 83,
+   "days": [
+    83
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0472",
+   "frame": "Could you give this a thumbs-up once ___?",
+   "ja": "___したらこのメッセージにいいねで知らせてほしいと頼む",
+   "scene": "催促・フォロー（前倒しになった締切をリマインドする・Day 57とは別表現）",
+   "channel": "Teams",
+   "firstDay": 83,
+   "days": [
+    83
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0473",
+   "frame": "Thanks for following up on ___ — and sorry for ___.",
+   "ja": "___の催促に礼を言い、___を詫びる",
+   "scene": "感謝・お詫び（ベンダーの催促に遅れて回答する・Day 58とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 83,
+   "days": [
+    83
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0474",
+   "frame": "I've answered your questions ___ (below).",
+   "ja": "質問には___（下記）で回答したと伝える",
+   "scene": "感謝・お詫び（ベンダーの催促に遅れて回答する・Day 58とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 83,
+   "days": [
+    83
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0475",
+   "frame": "Correct me if I'm wrong, but ___(?)",
+   "ja": "間違っていたら訂正してほしいがと前置きして確認する",
+   "scene": "確認・認識合わせ（ベンダーの移行対象の定義を確かめる・Day 48とは別表現）",
+   "channel": "Teams",
+   "firstDay": 84,
+   "days": [
+    84
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0476",
+   "frame": "Does ___ include ___?",
+   "ja": "___には___も含まれるか確認する",
+   "scene": "確認・認識合わせ（ベンダーの移行対象の定義を確かめる・Day 48とは別表現）",
+   "channel": "Teams",
+   "firstDay": 84,
+   "days": [
+    84
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0477",
+   "frame": "Before we wrap up, is there anything else on ___?",
+   "ja": "終わる前に___について他に何かあるか尋ねる",
+   "scene": "会議の締め（ベンダーとの定例の終わりに次のアクションを確認する・通話・Day 53とは別表現）",
+   "channel": "会議",
+   "firstDay": 84,
+   "days": [
+    84
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0478",
+   "frame": "___ — does that sound like a plan?",
+   "ja": "___という段取りでどうかと確認する",
+   "scene": "会議の締め（ベンダーとの定例の終わりに次のアクションを確認する・通話・Day 53とは別表現）",
+   "channel": "会議",
+   "firstDay": 84,
+   "days": [
+    84
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0479",
+   "frame": "This is more of a ___ than a ___.",
+   "ja": "これは___というより___だと位置づけを示す",
+   "scene": "相手を楽にする一言（急ぎでない相談をグループ会社に送る）",
+   "channel": "Outlook",
+   "firstDay": 84,
+   "days": [
+    84
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0480",
+   "frame": "Please don't feel you need to ___.",
+   "ja": "___しなければと思わなくてよいと伝える",
+   "scene": "相手を楽にする一言（急ぎでない相談をグループ会社に送る）",
+   "channel": "Outlook",
+   "firstDay": 84,
+   "days": [
+    84
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0481",
+   "frame": "To help you hit the ground running, ___.",
+   "ja": "着任後すぐ動けるよう___を用意したと伝える",
+   "scene": "関係づくり（着任前の新メンバーに歓迎メールを送る・Day 32・60とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 85,
+   "days": [
+    85
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0482",
+   "frame": "For your first ___, the focus will be on ___.",
+   "ja": "最初の___は___に重点を置くと伝える",
+   "scene": "関係づくり（着任前の新メンバーに歓迎メールを送る・Day 32・60とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 85,
+   "days": [
+    85
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0483",
+   "frame": "We're making good progress on ___.",
+   "ja": "___は順調に進んでいると報告する",
+   "scene": "進捗共有（グループ会社にシステム展開の状況を通話で報告する・Day 32とは別表現）",
+   "channel": "会議",
+   "firstDay": 85,
+   "days": [
+    85
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0484",
+   "frame": "The next milestone is ___.",
+   "ja": "次のマイルストーンは___だと伝える",
+   "scene": "進捗共有（グループ会社にシステム展開の状況を通話で報告する・Day 32とは別表現）",
+   "channel": "会議",
+   "firstDay": 85,
+   "days": [
+    85
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0485",
+   "frame": "I'm probably not the best person to ___ — ___ might be a better fit.",
+   "ja": "___には自分より___のほうが適任だと伝える",
+   "scene": "やんわり断る（社内勉強会の登壇依頼を断り、適任者につなぐ・Day 60とは別表現）",
+   "channel": "Teams",
+   "firstDay": 85,
+   "days": [
+    85
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0486",
+   "frame": "Count me in for ___.",
+   "ja": "___には参加すると伝える",
+   "scene": "やんわり断る（社内勉強会の登壇依頼を断り、適任者につなぐ・Day 60とは別表現）",
+   "channel": "Teams",
+   "firstDay": 85,
+   "days": [
+    85
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0487",
+   "frame": "Any news on ___?",
+   "ja": "___について何か進展はあるか尋ねる",
+   "scene": "催促・フォロー（ベンダーに見積もりの返信をやんわり催促する・Day 64とは別表現）",
+   "channel": "Teams",
+   "firstDay": 86,
+   "days": [
+    86
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0488",
+   "frame": "Sorry to chase, but ___.",
+   "ja": "催促して申し訳ないがと前置きする",
+   "scene": "催促・フォロー（ベンダーに見積もりの返信をやんわり催促する・Day 64とは別表現）",
+   "channel": "Teams",
+   "firstDay": 86,
+   "days": [
+    86
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0489",
+   "frame": "I hope ___ is off to a good start.",
+   "ja": "___が順調に始まっているといいがと書き出す",
+   "scene": "スモールトーク（週明け・天気）からメールの本題へ",
+   "channel": "Outlook",
+   "firstDay": 86,
+   "days": [
+    86
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0490",
+   "frame": "On the ___ front, ___.",
+   "ja": "___の面では___だと話題を切り替える",
+   "scene": "スモールトーク（週明け・天気）からメールの本題へ",
+   "channel": "Outlook",
+   "firstDay": 86,
+   "days": [
+    86
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0491",
+   "frame": "What are you hoping to ___ (with ___)?",
+   "ja": "___で何を___したいと考えているか尋ねる",
+   "scene": "確認・聞き返し（グループ会社の依頼の意図を通話で確認する・Day 55とは別表現）",
+   "channel": "会議",
+   "firstDay": 86,
+   "days": [
+    86
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0492",
+   "frame": "What would success look like for ___?",
+   "ja": "___は何をもって成功とするか尋ねる",
+   "scene": "確認・聞き返し（グループ会社の依頼の意図を通話で確認する・Day 55とは別表現）",
+   "channel": "会議",
+   "firstDay": 86,
+   "days": [
+    86
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0493",
+   "frame": "Would you be able to give ___ a once-over (before ___)?",
+   "ja": "___の前に___にざっと目を通してもらえるか頼む",
+   "scene": "依頼（グループ会社の同僚に切替チェックリストのレビューを頼む・Day 69とは別表現）",
+   "channel": "Teams",
+   "firstDay": 87,
+   "days": [
+    87
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0494",
+   "frame": "No worries if you can't get to ___ (until ___).",
+   "ja": "___に手が回らなくても気にしないでと伝える",
+   "scene": "依頼（グループ会社の同僚に切替チェックリストのレビューを頼む・Day 69とは別表現）",
+   "channel": "Teams",
+   "firstDay": 87,
+   "days": [
+    87
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0495",
+   "frame": "We've had to push ___ back to ___.",
+   "ja": "___を___に延期せざるを得なかったと報告する",
+   "scene": "進捗共有（グループ会社に稼働日の延期を通話で伝える・Day 65とは別表現）",
+   "channel": "会議",
+   "firstDay": 87,
+   "days": [
+    87
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0496",
+   "frame": "To get back on track, we're going to ___.",
+   "ja": "遅れを取り戻すため___すると伝える",
+   "scene": "進捗共有（グループ会社に稼働日の延期を通話で伝える・Day 65とは別表現）",
+   "channel": "会議",
+   "firstDay": 87,
+   "days": [
+    87
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0497",
+   "frame": "Thanks to ___, we were able to ___.",
+   "ja": "___のおかげで___できたと伝える",
+   "scene": "感謝（ベンダーにライセンス問題の解決の礼を言う・Day 70とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 87,
+   "days": [
+    87
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  },
+  {
+   "id": "e0498",
+   "frame": "___ was invaluable (in ___ing).",
+   "ja": "___は___するうえで非常に貴重だったと伝える",
+   "scene": "感謝（ベンダーにライセンス問題の解決の礼を言う・Day 70とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 87,
+   "days": [
+    87
+   ],
+   "tone": "",
+   "examples": [],
+   "subs": []
+  }
+ ]
+}
