@@ -74,9 +74,16 @@
    "days": [
     1
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "予定どおりかを念押しする型。correct? で答えやすいYes/No質問にしている。",
+   "examples": [
+    "Just to confirm, the demo is still on track for Friday, right?",
+    "Just to confirm, the data migration is still on track for 15 December, correct?"
+   ],
+   "subs": [
+    "the go-live",
+    "the UAT sign-off",
+    "the delivery"
+   ]
   },
   {
    "id": "e0005",
@@ -88,9 +95,16 @@
    "days": [
     1
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "最終手段を予告するかなり強い型。関係が悪くならないよう、事前に何度か催促した後に使う。",
+   "examples": [
+    "If we don't see progress on the fix by Monday, we'll have to escalate this.",
+    "If we do not see progress on the open defects by the end of next week, we will need to escalate internally."
+   ],
+   "subs": [
+    "the root cause analysis",
+    "the staffing issue",
+    "the contract terms"
+   ]
   },
   {
    "id": "e0006",
@@ -102,9 +116,16 @@
    "days": [
     2
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "承認待ちで止まる理由を中立に伝える型。社内外どちらにも使える。",
+   "examples": [
+    "We'll need sign-off from IT security before we can go ahead.",
+    "We will need sign-off from the steering committee before we can move forward with the second phase."
+   ],
+   "subs": [
+    "legal",
+    "the budget owner",
+    "headquarters"
+   ]
   },
   {
    "id": "e0007",
@@ -3260,11 +3281,19 @@
    "channel": "会議",
    "firstDay": 42,
    "days": [
-    42
+    42,
+    89
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "催促を「確認」に包む柔らかい型。チャットでは Did you get a chance to ___? に縮める。",
+   "examples": [
+    "Did you get a chance to check the test results?",
+    "I was just wondering if you'd had a chance to review the draft contract."
+   ],
+   "subs": [
+    "go through the slides",
+    "confirm the dates",
+    "talk to your manager"
+   ]
   },
   {
    "id": "e0224",
@@ -3303,11 +3332,19 @@
    "channel": "Teams",
    "firstDay": 42,
    "days": [
-    42
+    42,
+    89
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "完璧な回答を待たないと示し、相手の返信ハードルを下げる。チャット・メール共通。",
+   "examples": [
+    "Even a rough number would be fine for now.",
+    "Even a rough timeline would be fine at this stage, so please share what you have."
+   ],
+   "subs": [
+    "outline",
+    "headcount",
+    "cost range"
+   ]
   },
   {
    "id": "e0227",
@@ -4800,11 +4837,19 @@
    "firstDay": 59,
    "days": [
     59,
-    74
+    74,
+    89
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "雑談を広げる最も短い型。聞き返されたら What about you? で返すと会話が続く。",
+   "examples": [
+    "Any plans for the long weekend?",
+    "Any plans for the holidays? I hope you get some time off."
+   ],
+   "subs": [
+    "the holidays",
+    "tonight",
+    "your time off"
+   ]
   },
   {
    "id": "e0330",
@@ -7354,7 +7399,133 @@
     "the second slide / the first one",
     "the demo site / the login page"
    ]
+  },
+  {
+   "id": "e0505",
+   "frame": "Is there anything I can do on my end to help move ___ along?",
+   "ja": "進めるためにこちらで何かできることはあるかと申し出る",
+   "scene": "催促・フォロー（返信をやんわり催促し、部分回答でもよいと伝える・Day 74・86とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 89,
+   "days": [
+    89
+   ],
+   "tone": "催促の角を取り、協力姿勢を見せる一言。口頭では Anything I can do to help? で十分。",
+   "examples": [
+    "Is there anything I can do to help move things along?",
+    "Is there anything I can do on my end to help move the approval along?"
+   ],
+   "subs": [
+    "the onboarding",
+    "the PO",
+    "the access request"
+   ]
+  },
+  {
+   "id": "e0506",
+   "frame": "___ hit me harder than I expected (this time).",
+   "ja": "今回は時差ぼけが思ったよりこたえたと言う",
+   "scene": "スモールトーク（出張帰りの時差ぼけ）から本題へ（Day 76・81とは別表現）",
+   "channel": "Teams",
+   "firstDay": 89,
+   "days": [
+    89
+   ],
+   "tone": "疲れや体調を軽く打ち明けるスモールトークの型。口頭・チャット向けで、メールでは使わない。",
+   "examples": [
+    "That cold really hit me harder than I expected.",
+    "The schedule change hit our team harder than we expected, so we are still catching up."
+   ],
+   "subs": [
+    "The early start",
+    "The time difference",
+    "The heat"
+   ]
+  },
+  {
+   "id": "e0507",
+   "frame": "I'm still a bit on ___ time / in ___ mode.",
+   "ja": "まだ少し出張モードが抜けていないと言う",
+   "scene": "スモールトーク（出張帰りの時差ぼけ）から本題へ（Day 76・81とは別表現）",
+   "channel": "Teams",
+   "firstDay": 89,
+   "days": [
+    89
+   ],
+   "tone": "本調子でないことを軽く伝え、返信の遅さを先回りで詫びる。時間帯は on ___ time、状態は in ___ mode と前置詞を使い分ける。",
+   "examples": [
+    "Sorry, I'm still a bit in holiday mode.",
+    "Apologies if I'm slow to respond today; I am still a bit on Singapore time."
+   ],
+   "subs": [
+    "Tokyo time",
+    "vacation mode",
+    "conference mode"
+   ]
+  },
+  {
+   "id": "e0508",
+   "frame": "Thanks for catching ___.",
+   "ja": "誤りに気づいてくれたことに礼を言う",
+   "scene": "感謝・お詫び（誤りを指摘してくれた礼を言い、訂正版を送り直す・Day 83・87とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 89,
+   "days": [
+    89
+   ],
+   "tone": "指摘への礼を最初に置き、ミスを素直に認める型。チャットでは Good catch, thanks! が定番。",
+   "examples": [
+    "Good catch, thanks — I'll fix it now.",
+    "Thanks for catching the error in the invoice; I've asked finance to reissue it."
+   ],
+   "subs": [
+    "that typo",
+    "the wrong link",
+    "the missing row"
+   ]
+  },
+  {
+   "id": "e0509",
+   "frame": "Please find the corrected ___ attached.",
+   "ja": "訂正版の資料を添付したと伝える",
+   "scene": "感謝・お詫び（誤りを指摘してくれた礼を言い、訂正版を送り直す・Day 83・87とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 89,
+   "days": [
+    89
+   ],
+   "tone": "訂正版の送付を事務的に伝えるメールの型。チャットでは Here's the corrected ___. に崩す。",
+   "examples": [
+    "Here's the corrected version.",
+    "Please find the corrected price list attached for your records."
+   ],
+   "subs": [
+    "file",
+    "agenda",
+    "slide deck"
+   ]
+  },
+  {
+   "id": "e0510",
+   "frame": "Apologies for any confusion (this may have caused).",
+   "ja": "混乱を招いたことを詫びる",
+   "scene": "感謝・お詫び（誤りを指摘してくれた礼を言い、訂正版を送り直す・Day 83・87とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 89,
+   "days": [
+    89
+   ],
+   "tone": "訂正メールを締める定型のお詫び。重すぎず、相手を責めない。チャットでは Sorry for the mix-up! に下げる。",
+   "examples": [
+    "Sorry for the mix-up!",
+    "Apologies for any confusion this may have caused, and thank you for your patience."
+   ],
+   "subs": [
+    "the mix-up",
+    "the earlier email",
+    "the duplicate invite"
+   ]
   }
  ],
- "updated": "2026-11-29T05:35:58.287Z"
+ "updated": "2026-11-29T10:04:21.517Z"
 }

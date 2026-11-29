@@ -1,0 +1,312 @@
+{
+ "version": 1,
+ "day": 89,
+ "date": "2026-11-29",
+ "scenes": [
+  {
+   "title": "催促・フォロー（返信をやんわり催促し、部分回答でもよいと伝える・Day 74・86とは別表現）",
+   "channel": "Outlook",
+   "setting": "グループ会社のIT担当Marcoに、ライセンス棚卸しのため利用者数を問い合わせたが、1週間返信がない。相手の負担を下げつつ、Outlookでやんわり催促したい。",
+   "dialogue": {
+    "kind": "mail",
+    "learner": "Ken Sato",
+    "mails": [
+     {
+      "from": "Ken Sato",
+      "to": "Marco Rossi",
+      "subject": "RE: License review – active user count",
+      "body": "Hi Marco,\n\n**I was just wondering if you'd had a chance to** look at my email below about the active user count for your office.\n\nWe're finalizing the license renewal with the vendor next Friday, so I'd like to lock in the numbers early next week. **Even a rough estimate would be fine** for now — we can adjust it later once you have the exact figure.\n\n**Is there anything I can do on my end to help move this along?** For example, I can send you the report template we used last year.\n\nThanks in advance,\nKen"
+     },
+     {
+      "from": "Marco Rossi",
+      "to": "Ken Sato",
+      "subject": "RE: License review – active user count",
+      "body": "Hi Ken,\n\nSorry, this slipped through while we were busy with the office move.\n\nA rough figure is about 140 active users. The template would be great — I'll fill it in and send the exact numbers by Wednesday.\n\nBest,\nMarco"
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "下の件、もう見てもらえたかなと控えめに尋ねる",
+     "frame": "I was just wondering if you'd had a chance to ___.",
+     "review": true,
+     "expr": "e0223",
+     "tone": "催促を「確認」に包む柔らかい型。チャットでは Did you get a chance to ___? に縮める。",
+     "examples": [
+      "Did you get a chance to check the test results?",
+      "I was just wondering if you'd had a chance to review the draft contract."
+     ],
+     "subs": [
+      "go through the slides",
+      "confirm the dates",
+      "talk to your manager"
+     ]
+    },
+    {
+     "ja": "今はざっくりした見込みでも構わないと伝える",
+     "frame": "Even a rough ___ would be fine.",
+     "review": true,
+     "expr": "e0226",
+     "tone": "完璧な回答を待たないと示し、相手の返信ハードルを下げる。チャット・メール共通。",
+     "examples": [
+      "Even a rough number would be fine for now.",
+      "Even a rough timeline would be fine at this stage, so please share what you have."
+     ],
+     "subs": [
+      "outline",
+      "headcount",
+      "cost range"
+     ]
+    },
+    {
+     "ja": "進めるためにこちらで何かできることはあるかと申し出る",
+     "frame": "Is there anything I can do on my end to help move ___ along?",
+     "review": false,
+     "tone": "催促の角を取り、協力姿勢を見せる一言。口頭では Anything I can do to help? で十分。",
+     "examples": [
+      "Is there anything I can do to help move things along?",
+      "Is there anything I can do on my end to help move the approval along?"
+     ],
+     "subs": [
+      "the onboarding",
+      "the PO",
+      "the access request"
+     ],
+     "expr": "e0505"
+    }
+   ]
+  },
+  {
+   "title": "スモールトーク（出張帰りの時差ぼけ）から本題へ（Day 76・81とは別表現）",
+   "channel": "Teams",
+   "setting": "シンガポール出張から戻った翌日、ロンドン拠点のSarahからTeamsで連絡が来た。時差ぼけの話を軽くしてから、来週の打ち合わせの話に移りたい。",
+   "dialogue": {
+    "kind": "chat",
+    "learner": "Ken",
+    "lines": [
+     {
+      "who": "Sarah",
+      "text": "Morning Ken! Welcome back. How was Singapore?"
+     },
+     {
+      "who": "Ken",
+      "text": "Thanks, Sarah! It was busy but really productive."
+     },
+     {
+      "who": "Sarah",
+      "text": "Glad to hear it. Are you feeling OK after the flight?"
+     },
+     {
+      "who": "Ken",
+      "text": "Mostly. **The jet lag hit me harder than I expected** this time."
+     },
+     {
+      "who": "Sarah",
+      "text": "Oh no. It's only a one-hour difference, right?"
+     },
+     {
+      "who": "Ken",
+      "text": "Right, but I flew back via Hong Kong overnight and barely slept."
+     },
+     {
+      "who": "Sarah",
+      "text": "That would do it. Take it easy today!"
+     },
+     {
+      "who": "Ken",
+      "text": "Will do. Honestly, **I'm still a bit in travel mode** — slow replies today, sorry."
+     },
+     {
+      "who": "Sarah",
+      "text": "No worries at all. **Any plans for** the weekend to recover?"
+     },
+     {
+      "who": "Ken",
+      "text": "Just sleep, mostly! What about you?"
+     },
+     {
+      "who": "Sarah",
+      "text": "My sister's visiting, so a quiet one. By the way, are we still on for Tuesday?"
+     },
+     {
+      "who": "Ken",
+      "text": "Yes, Tuesday works. I'll share the notes from the Singapore meetings before then."
+     },
+     {
+      "who": "Sarah",
+      "text": "Perfect, thanks. Get some rest!"
+     },
+     {
+      "who": "Ken",
+      "text": "Thanks, Sarah. Talk soon!"
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "今回は時差ぼけが思ったよりこたえたと言う",
+     "frame": "___ hit me harder than I expected (this time).",
+     "review": false,
+     "tone": "疲れや体調を軽く打ち明けるスモールトークの型。口頭・チャット向けで、メールでは使わない。",
+     "examples": [
+      "That cold really hit me harder than I expected.",
+      "The schedule change hit our team harder than we expected, so we are still catching up."
+     ],
+     "subs": [
+      "The early start",
+      "The time difference",
+      "The heat"
+     ],
+     "expr": "e0506"
+    },
+    {
+     "ja": "まだ少し出張モードが抜けていないと言う",
+     "frame": "I'm still a bit on ___ time / in ___ mode.",
+     "review": false,
+     "tone": "本調子でないことを軽く伝え、返信の遅さを先回りで詫びる。時間帯は on ___ time、状態は in ___ mode と前置詞を使い分ける。",
+     "examples": [
+      "Sorry, I'm still a bit in holiday mode.",
+      "Apologies if I'm slow to respond today; I am still a bit on Singapore time."
+     ],
+     "subs": [
+      "Tokyo time",
+      "vacation mode",
+      "conference mode"
+     ],
+     "expr": "e0507"
+    },
+    {
+     "ja": "週末に何か予定はあるかと気軽に尋ねる",
+     "frame": "Any plans for ___?",
+     "review": true,
+     "expr": "e0329",
+     "tone": "雑談を広げる最も短い型。聞き返されたら What about you? で返すと会話が続く。",
+     "examples": [
+      "Any plans for the long weekend?",
+      "Any plans for the holidays? I hope you get some time off."
+     ],
+     "subs": [
+      "the holidays",
+      "tonight",
+      "your time off"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "感謝・お詫び（誤りを指摘してくれた礼を言い、訂正版を送り直す・Day 83・87とは別表現）",
+   "channel": "Outlook",
+   "setting": "ベンダーのDaniel宛てに送った移行スケジュールの日付に誤りがあり、Danielから指摘を受けた。礼を言い、訂正版を添付して送り直したい。",
+   "dialogue": {
+    "kind": "mail",
+    "learner": "Ken Sato",
+    "mails": [
+     {
+      "from": "Daniel Lee",
+      "to": "Ken Sato",
+      "subject": "RE: Migration schedule – draft v2",
+      "body": "Hi Ken,\n\nThanks for the updated schedule. Just a quick check — the cutover date says 12 January, but I believe we agreed on 19 January in the last meeting. Could you confirm?\n\nBest,\nDaniel"
+     },
+     {
+      "from": "Ken Sato",
+      "to": "Daniel Lee",
+      "subject": "RE: Migration schedule – draft v2 (corrected)",
+      "body": "Hi Daniel,\n\n**Thanks for catching that.** You're right — the cutover is on 19 January, as agreed.\n\n**Please find the corrected schedule attached.** I've also double-checked the other dates against the meeting notes, and they're all correct.\n\n**Apologies for any confusion this may have caused.** Please use this version going forward.\n\nBest regards,\nKen"
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "誤りに気づいてくれたことに礼を言う",
+     "frame": "Thanks for catching ___.",
+     "review": false,
+     "tone": "指摘への礼を最初に置き、ミスを素直に認める型。チャットでは Good catch, thanks! が定番。",
+     "examples": [
+      "Good catch, thanks — I'll fix it now.",
+      "Thanks for catching the error in the invoice; I've asked finance to reissue it."
+     ],
+     "subs": [
+      "that typo",
+      "the wrong link",
+      "the missing row"
+     ],
+     "expr": "e0508"
+    },
+    {
+     "ja": "訂正版の資料を添付したと伝える",
+     "frame": "Please find the corrected ___ attached.",
+     "review": false,
+     "tone": "訂正版の送付を事務的に伝えるメールの型。チャットでは Here's the corrected ___. に崩す。",
+     "examples": [
+      "Here's the corrected version.",
+      "Please find the corrected price list attached for your records."
+     ],
+     "subs": [
+      "file",
+      "agenda",
+      "slide deck"
+     ],
+     "expr": "e0509"
+    },
+    {
+     "ja": "混乱を招いたことを詫びる",
+     "frame": "Apologies for any confusion (this may have caused).",
+     "review": false,
+     "tone": "訂正メールを締める定型のお詫び。重すぎず、相手を責めない。チャットでは Sorry for the mix-up! に下げる。",
+     "examples": [
+      "Sorry for the mix-up!",
+      "Apologies for any confusion this may have caused, and thank you for your patience."
+     ],
+     "subs": [
+      "the mix-up",
+      "the earlier email",
+      "the duplicate invite"
+     ],
+     "expr": "e0510"
+    }
+   ]
+  }
+ ],
+ "backfill": [
+  {
+   "expr": "e0004",
+   "tone": "予定どおりかを念押しする型。correct? で答えやすいYes/No質問にしている。",
+   "examples": [
+    "Just to confirm, the demo is still on track for Friday, right?",
+    "Just to confirm, the data migration is still on track for 15 December, correct?"
+   ],
+   "subs": [
+    "the go-live",
+    "the UAT sign-off",
+    "the delivery"
+   ]
+  },
+  {
+   "expr": "e0005",
+   "tone": "最終手段を予告するかなり強い型。関係が悪くならないよう、事前に何度か催促した後に使う。",
+   "examples": [
+    "If we don't see progress on the fix by Monday, we'll have to escalate this.",
+    "If we do not see progress on the open defects by the end of next week, we will need to escalate internally."
+   ],
+   "subs": [
+    "the root cause analysis",
+    "the staffing issue",
+    "the contract terms"
+   ]
+  },
+  {
+   "expr": "e0006",
+   "tone": "承認待ちで止まる理由を中立に伝える型。社内外どちらにも使える。",
+   "examples": [
+    "We'll need sign-off from IT security before we can go ahead.",
+    "We will need sign-off from the steering committee before we can move forward with the second phase."
+   ],
+   "subs": [
+    "legal",
+    "the budget owner",
+    "headquarters"
+   ]
+  }
+ ],
+ "handoff": "3巡目の37日目。今日は催促・フォロー（Outlook）・スモールトーク（出張帰りの時差ぼけ・Teams）・感謝とお詫び（訂正版を送り直す・Outlook）を扱い、会議がなかったため、次回は会議を2場面含めるとよい。次回の候補は「確認・聞き返し（認識を合わせる）」を会議で、「会議の締め（要点のまとめ）」を会議でDay 82・84とは別表現で、「関係づくり（新メンバーを歓迎する）」をTeamsで扱うこと。Day 89の催促とDay 74・86の催促は表現が近いので、催促は少なくとも1週間空ける。今回の再出題は e0223・e0226・e0329 とした。優先して再出題する1x項目は前回の申し送りどおり e0437・e0439・e0445・e0446・e0447・e0451・e0453（直近14日を外れてから）。hit me harder than I expected は hit を過去形 hitted にしがちで、hit はそのまま過去形である。I was just wondering if you'd had a chance to は had を落として you had a chance と崩れやすい。Please find the corrected ___ attached は attached を文末に置く語順に注意する。I'm still on ___ time と in ___ mode は前置詞を混同しやすい。"
+}

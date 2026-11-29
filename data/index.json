@@ -1,7 +1,7 @@
 {
  "version": 1,
  "app": "Daily Business English",
- "latestDay": 88,
+ "latestDay": 89,
  "days": [
   {
    "day": 1,
@@ -4856,11 +4856,72 @@
      ]
     }
    ]
+  },
+  {
+   "day": 89,
+   "date": "2026-11-29",
+   "file": "days/day-089.json",
+   "scenes": [
+    {
+     "title": "催促・フォロー（返信をやんわり催促し、部分回答でもよいと伝える・Day 74・86とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0223",
+       "review": true
+      },
+      {
+       "id": "e0226",
+       "review": true
+      },
+      {
+       "id": "e0505",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "スモールトーク（出張帰りの時差ぼけ）から本題へ（Day 76・81とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0506",
+       "review": false
+      },
+      {
+       "id": "e0507",
+       "review": false
+      },
+      {
+       "id": "e0329",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "感謝・お詫び（誤りを指摘してくれた礼を言い、訂正版を送り直す・Day 83・87とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0508",
+       "review": false
+      },
+      {
+       "id": "e0509",
+       "review": false
+      },
+      {
+       "id": "e0510",
+       "review": false
+      }
+     ]
+    }
+   ]
   }
  ],
  "handoff": {
-  "day": 88,
-  "text": "3巡目の36日目。今日は日程調整（通話）・相手を楽にする一言（Teams）・会議の入り（画面共有）を扱い、会議が2場面になったため、次回はOutlookを2場面含めるとよい。次回の候補は「催促・フォロー（返信をやんわり催促する）」をOutlookでDay 74・86とは別表現で、「スモールトーク（出張・時差）」をTeamsで、「感謝・お詫び（対応に礼を言う）」を会議以外で扱うこと。優先して再出題する1x項目：Could you elaborate (a little) on ___?（Day 77）、What time would ___ be for you?（Day 78）、I've set aside ___ for ___.／Please come prepared to ___.／Where are we with ___?（Day 79）、Thought I'd say hi since ___.／Unfortunately, ___ falls outside ___.（Day 80）。今回の再出題はいずれも直近14日外の e0206・e0121・e0011 とした。pencil in は in を落としやすく、目的語が代名詞のときは pencil it in の語順になる。Happy to jump on a quick call は I'm を省いた形で、メールでは I'd be happy to に戻す。Bear with me は bare と綴りを誤りやすい。"
+  "day": 89,
+  "text": "3巡目の37日目。今日は催促・フォロー（Outlook）・スモールトーク（出張帰りの時差ぼけ・Teams）・感謝とお詫び（訂正版を送り直す・Outlook）を扱い、会議がなかったため、次回は会議を2場面含めるとよい。次回の候補は「確認・聞き返し（認識を合わせる）」を会議で、「会議の締め（要点のまとめ）」を会議でDay 82・84とは別表現で、「関係づくり（新メンバーを歓迎する）」をTeamsで扱うこと。Day 89の催促とDay 74・86の催促は表現が近いので、催促は少なくとも1週間空ける。今回の再出題は e0223・e0226・e0329 とした。優先して再出題する1x項目は前回の申し送りどおり e0437・e0439・e0445・e0446・e0447・e0451・e0453（直近14日を外れてから）。hit me harder than I expected は hit を過去形 hitted にしがちで、hit はそのまま過去形である。I was just wondering if you'd had a chance to は had を落として you had a chance と崩れやすい。Please find the corrected ___ attached は attached を文末に置く語順に注意する。I'm still on ___ time と in ___ mode は前置詞を混同しやすい。"
  },
- "updated": "2026-11-29T05:35:58.287Z"
+ "updated": "2026-11-29T10:04:21.517Z"
 }
