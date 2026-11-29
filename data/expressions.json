@@ -11,9 +11,16 @@
    "days": [
     1
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "状況確認を軽く求める型。quick で相手の負担を小さく見せる。社外にもそのまま使える。",
+   "examples": [
+    "Could you give us a quick update on the fix?",
+    "Could you give us a quick update on the status of the license renewal?"
+   ],
+   "subs": [
+    "the test results",
+    "the hiring",
+    "the data migration"
+   ]
   },
   {
    "id": "e0002",
@@ -25,9 +32,16 @@
    "days": [
     1
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "懸念を穏やかに伝える型。a bit で角を取り、相手を責めずに議題に乗せられる。",
+   "examples": [
+    "We're a bit concerned about the timeline for testing.",
+    "We are a bit concerned about the timeline for the second release, given the open defects."
+   ],
+   "subs": [
+    "the rollout",
+    "the vendor selection",
+    "the user training"
+   ]
   },
   {
    "id": "e0003",
@@ -39,9 +53,16 @@
    "days": [
     1
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "優先順位の変更をお願いする丁寧な型。on your end で相手側の作業であることを示す。",
+   "examples": [
+    "We'd appreciate it if you could prioritize the login issue on your end.",
+    "We would appreciate it if you could prioritize the security patch on your end ahead of the audit."
+   ],
+   "subs": [
+    "the critical defects",
+    "the interface testing",
+    "the account setup"
+   ]
   },
   {
    "id": "e0004",
@@ -149,11 +170,19 @@
    "channel": "",
    "firstDay": 3,
    "days": [
-    3
+    3,
+    88
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "説明に入る合図。順を追って丁寧に見せる響きがあり、口頭でもメールでも使える。",
+   "examples": [
+    "Let me walk you through the main changes.",
+    "Let me walk you through the proposed approval flow in the attached document."
+   ],
+   "subs": [
+    "the timeline",
+    "the test results",
+    "the new process"
+   ]
   },
   {
    "id": "e0012",
@@ -1740,11 +1769,19 @@
    "channel": "Teams",
    "firstDay": 25,
    "days": [
-    25
+    25,
+    88
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "チャットでの気軽な声かけを促す。ping はくだけた語なので、メールでは feel free to message me に替える。",
+   "examples": [
+    "If the build fails again, just ping me.",
+    "If you have any trouble accessing the folder, just ping me on Teams."
+   ],
+   "subs": [
+    "anything looks off",
+    "you need a second opinion",
+    "the numbers don't match"
+   ]
   },
   {
    "id": "e0122",
@@ -2969,11 +3006,19 @@
    "firstDay": 39,
    "days": [
     39,
-    46
+    46,
+    88
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "候補が絞れた段階で、軽く決定を提案する型。押しつけ感がなく、相手が No と言いやすい。",
+   "examples": [
+    "Shall we say three o'clock, then?",
+    "Shall we say Wednesday the 10th at 2 p.m. your time, then?"
+   ],
+   "subs": [
+    "Friday at noon",
+    "the first week of January",
+    "30 minutes"
+   ]
   },
   {
    "id": "e0207",
@@ -7183,6 +7228,133 @@
    "tone": "",
    "examples": [],
    "subs": []
+  },
+  {
+   "id": "e0499",
+   "frame": "I could do ___ or ___ — would either of those work for you?",
+   "ja": "火曜の午前か木曜の午後なら空いているが、どちらか都合はつくかと候補を2つ出す",
+   "scene": "日程調整（社外に候補日を通話で出す・Day 39・60とは別表現）",
+   "channel": "会議",
+   "firstDay": 88,
+   "days": [
+    88
+   ],
+   "tone": "自分の空きを2つ示して相手に選ばせる口頭の定番。メールでは I am available on ___ or ___. Would either of these work for you? に整える。",
+   "examples": [
+    "I could do Monday or Wednesday — would either of those work for you?",
+    "I could do the morning of the 12th or the afternoon of the 14th. Would either of those work for you?"
+   ],
+   "subs": [
+    "10 a.m. or 3 p.m.",
+    "this Friday or early next week",
+    "the 3rd or the 5th"
+   ]
+  },
+  {
+   "id": "e0500",
+   "frame": "Let's pencil in ___ for now, and I'll ___.",
+   "ja": "ひとまず火曜で仮押さえし、こちらで会議室を取っておくと伝える",
+   "scene": "日程調整（社外に候補日を通話で出す・Day 39・60とは別表現）",
+   "channel": "会議",
+   "firstDay": 88,
+   "days": [
+    88
+   ],
+   "tone": "確定前の仮押さえを示す。相手に確認の余地を残しつつ、自分の次の動きを添えて話を前に進める。",
+   "examples": [
+    "Let's pencil in Friday for now, and I'll send a placeholder.",
+    "Let's pencil in the 20th for now, and I will send a calendar invite once everyone has confirmed."
+   ],
+   "subs": [
+    "next Thursday",
+    "the afternoon slot",
+    "a one-hour call"
+   ]
+  },
+  {
+   "id": "e0501",
+   "frame": "It's always better to ask than to ___.",
+   "ja": "古い資料も多いので、推測するより聞いた方がいいと伝える",
+   "scene": "相手を楽にする一言（気軽に質問していいと伝える・Day 19とは別表現）",
+   "channel": "Teams",
+   "firstDay": 88,
+   "days": [
+    88
+   ],
+   "tone": "質問のハードルを下げつつ、勝手な判断を防ぐ一言。口頭・チャット向けで、メールでもそのまま使える。",
+   "examples": [
+    "It's always better to ask than to guess.",
+    "If anything is unclear in the procedure, it is always better to ask than to assume."
+   ],
+   "subs": [
+    "assume",
+    "redo it later",
+    "work around it"
+   ]
+  },
+  {
+   "id": "e0502",
+   "frame": "Happy to jump on a quick call if ___.",
+   "ja": "説明しにくければ、ちょっと通話しようかと申し出る",
+   "scene": "相手を楽にする一言（気軽に質問していいと伝える・Day 19とは別表現）",
+   "channel": "Teams",
+   "firstDay": 88,
+   "days": [
+    88
+   ],
+   "tone": "文字のやり取りが長引きそうなときに、口頭に切り替える提案。I'm を省いた軽い型で、メールでは I'd be happy to have a quick call if ___. に整える。",
+   "examples": [
+    "Happy to jump on a quick call if it helps.",
+    "I would be happy to jump on a quick call if it would be easier to go through the details together."
+   ],
+   "subs": [
+    "it helps",
+    "you'd prefer to talk it through",
+    "that's quicker"
+   ]
+  },
+  {
+   "id": "e0503",
+   "frame": "Bear with me (a second) while I ___.",
+   "ja": "正しいウィンドウを探すので少し待ってほしいと頼む",
+   "scene": "会議の入り（画面共有して説明に入る・Day 36とは別表現）",
+   "channel": "会議",
+   "firstDay": 88,
+   "days": [
+    88
+   ],
+   "tone": "操作中の沈黙を埋める定番。謝りすぎずに待ってもらえる。チャットでは One sec, ___. でも足りる。",
+   "examples": [
+    "Bear with me a second while I open the file.",
+    "Please bear with me while I reconnect to the meeting."
+   ],
+   "subs": [
+    "pull up the slides",
+    "switch screens",
+    "find the link"
+   ]
+  },
+  {
+   "id": "e0504",
+   "frame": "Are you seeing ___, or still ___?",
+   "ja": "ダッシュボードが見えているか、まだメールが映っているかを確かめる",
+   "scene": "会議の入り（画面共有して説明に入る・Day 36とは別表現）",
+   "channel": "会議",
+   "firstDay": 88,
+   "days": [
+    88
+   ],
+   "tone": "共有画面の切り替えを具体的に確かめる型。Can you see it? より相手が答えやすい。",
+   "examples": [
+    "Are you seeing the slides, or still my desktop?",
+    "Are you seeing the updated version, or still the draft from last week?"
+   ],
+   "subs": [
+    "the spreadsheet / the browser",
+    "the second slide / the first one",
+    "the demo site / the login page"
+   ]
   }
- ]
+ ],
+ "updated": "2026-11-29T05:35:58.287Z"
 }

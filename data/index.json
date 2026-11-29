@@ -1,7 +1,7 @@
 {
  "version": 1,
  "app": "Daily Business English",
- "latestDay": 87,
+ "latestDay": 88,
  "days": [
   {
    "day": 1,
@@ -4795,10 +4795,72 @@
      ]
     }
    ]
+  },
+  {
+   "day": 88,
+   "date": "2026-11-28",
+   "file": "days/day-088.json",
+   "scenes": [
+    {
+     "title": "日程調整（社外に候補日を通話で出す・Day 39・60とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0499",
+       "review": false
+      },
+      {
+       "id": "e0206",
+       "review": true
+      },
+      {
+       "id": "e0500",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "相手を楽にする一言（気軽に質問していいと伝える・Day 19とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0501",
+       "review": false
+      },
+      {
+       "id": "e0121",
+       "review": true
+      },
+      {
+       "id": "e0502",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "会議の入り（画面共有して説明に入る・Day 36とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0503",
+       "review": false
+      },
+      {
+       "id": "e0504",
+       "review": false
+      },
+      {
+       "id": "e0011",
+       "review": true
+      }
+     ]
+    }
+   ]
   }
  ],
  "handoff": {
-  "day": 87,
-  "text": "3巡目の35日目。次回は「日程調整（社外に候補日を出す）」を通話でDay 39・60とは別表現で、「相手を楽にする一言（気軽に質問していいと伝える）」をTeamsでDay 19とは別表現で、「会議の入り（画面共有）」をOutlook以外でDay 36とは別表現で扱うとよい。優先して再出題する1x項目：Could you elaborate (a little) on ___?（Day 77）、What time would ___ be for you?（Day 78）、I've set aside ___ for ___.／Please come prepared to ___.／Where are we with ___?（Day 79）、Thought I'd say hi since ___.／I've heard great things about ___.／Unfortunately, ___ falls outside ___.／That said, we'd be happy to ___.／Could you start again from ___?／did you say ___?（Day 80）。give ___ a once-over は冠詞 a を落としやすい。We've had to push ___ back to ___. は目的語が代名詞のとき push it back の語順になる。Thanks to ___, we were able to ___. は thanks to の後に名詞を置き、節を続けない。Does ___ make sense to you?、This is (mainly) down to ___.、Thank you for sorting out ___. は出題2回目のため、次は2週間以上間隔を空ける。"
- }
+  "day": 88,
+  "text": "3巡目の36日目。今日は日程調整（通話）・相手を楽にする一言（Teams）・会議の入り（画面共有）を扱い、会議が2場面になったため、次回はOutlookを2場面含めるとよい。次回の候補は「催促・フォロー（返信をやんわり催促する）」をOutlookでDay 74・86とは別表現で、「スモールトーク（出張・時差）」をTeamsで、「感謝・お詫び（対応に礼を言う）」を会議以外で扱うこと。優先して再出題する1x項目：Could you elaborate (a little) on ___?（Day 77）、What time would ___ be for you?（Day 78）、I've set aside ___ for ___.／Please come prepared to ___.／Where are we with ___?（Day 79）、Thought I'd say hi since ___.／Unfortunately, ___ falls outside ___.（Day 80）。今回の再出題はいずれも直近14日外の e0206・e0121・e0011 とした。pencil in は in を落としやすく、目的語が代名詞のときは pencil it in の語順になる。Happy to jump on a quick call は I'm を省いた形で、メールでは I'd be happy to に戻す。Bear with me は bare と綴りを誤りやすい。"
+ },
+ "updated": "2026-11-29T05:35:58.287Z"
 }
