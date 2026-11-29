@@ -1,7 +1,7 @@
 /* Service Worker：アプリ本体を事前キャッシュし、教材データは通信優先で取得する。
    アプリのファイルを更新したら VERSION を上げる（app.js の APP_VERSION と揃える）。
    教材データ（data/）は毎晩増えるため、VERSION を上げなくても反映される。 */
-const VERSION = '1.0.0';
+const VERSION = '1.1.0';
 const SHELL = 'beapp-shell-' + VERSION;
 const DATA = 'beapp-data';
 const SHELL_ASSETS = [

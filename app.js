@@ -1,7 +1,7 @@
 /* Daily Business English — PWA本体（ライブラリ・ビルド工程なし）
    ファイルを更新したら APP_VERSION と sw.js の VERSION を同じ値に上げる。 */
 'use strict';
-const APP_VERSION = '1.0.0';
+const APP_VERSION = '1.1.0';
 
 /* ---------- 小道具 ---------- */
 const $ = (s, el = document) => el.querySelector(s);
@@ -229,17 +229,92 @@ function dialogueHtml(doc, s, si) {
       <button class="btn" data-act="play" data-key="${key}">▶ 通しで聞く</button>
       <button class="btn ${role ? 'on' : ''}" data-act="role" data-key="${key}">ロールプレイ${role ? '中' : ''}</button>
     </div>`;
+  const ctx = { key, me, doc, s };
   let body;
-  if (d.kind === 'mail') {
-    body = d.mails.map((m, mi) => `<div class="mail ${m.from === me ? 'me' : ''}" data-act="line" data-key="${key}" data-li="${mi}">
-      <div class="mh"><b>From:</b> ${esc(m.from)}<br><b>To:</b> ${esc(m.to)}<br><b>Subject:</b> ${esc(m.subject)}</div>
-      <div class="mb">${rich(m.body)}</div></div>`).join('');
-  } else {
-    body = d.lines.map((l, li) => `<div class="ln ${l.who === me ? 'me' : ''}" data-act="line" data-key="${key}" data-li="${li}">
+  if (d.kind === 'mail') body = mailHtml(d, ctx);
+  else if (s.channel === 'Teams') body = teamsHtml(d, ctx);
+  else if (s.channel === '会議') body = meetingHtml(d, ctx, /対面/.test(s.setting || ''));
+  else body = d.lines.map((l, li) => `<div class="ln ${l.who === me ? 'me' : ''}" ${lineAttrs(key, li)}>
       <span class="who">${esc(l.who)}</span><div class="bub">${rich(l.text)}</div></div>`).join('');
-  }
   return `<div class="dlg ${role ? 'role' : ''}" id="dlg-${key}">${tools}${role ? `<p class="muted small">あなたは <b>${esc(me)}</b> 役。自分の番で英語を言ってから、タップして答えを見る。</p>` : ''}${body}</div>`;
 }
+
+/* ---------- チャネル別の画面（表示用の飾り。データ形式は変えない） ---------- */
+const ICONS = {
+  mic: '<path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/>',
+  cam: '<path d="M17 10.5V7a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3.5l4 4v-11z"/>',
+  share: '<path d="M20 4H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h6v2H8v2h8v-2h-2v-2h6a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm-8 3 4 4h-3v4h-2v-4H8z"/>',
+  leave: '<path d="M12 9c-1.6 0-3.2.25-4.7.73v3.1c0 .4-.23.74-.56.9-.98.5-1.87 1.12-2.66 1.85a1 1 0 0 1-1.41-.02L.3 13.2a1 1 0 0 1 0-1.41C3.4 8.9 7.5 7 12 7s8.6 1.9 11.7 4.8a1 1 0 0 1 0 1.41l-2.3 2.4a1 1 0 0 1-1.41.02c-.79-.73-1.68-1.35-2.66-1.85a1 1 0 0 1-.56-.9v-3.1C15.2 9.25 13.6 9 12 9z"/>',
+  phone: '<path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/>',
+  reply: '<path d="M10 9V5l-7 7 7 7v-4.1c5 0 8.5 1.6 11 5.1-1-5-4-10-11-11z"/>',
+  replyAll: '<path d="M7 8V5l-7 7 7 7v-3l-4-4zm6 1V5l-7 7 7 7v-4.1c5 0 8.5 1.6 11 5.1-1-5-4-10-11-11z"/>',
+  fwd: '<path d="M14 9V5l7 7-7 7v-4.1c-5 0-8.5 1.6-11 5.1 1-5 4-10 11-11z"/>',
+  send: '<path d="M2 21l21-9L2 3v7l15 2-15 2z"/>'
+};
+const ic = n => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS[n]}</svg>`;
+const uniq = a => [...new Set(a)];
+const lineAttrs = (key, i) => `data-act="line" data-key="${key}" data-li="${i}"`;
+const initials = n => String(n).trim().split(/\s+/).map(w => w[0] || '').join('').slice(0, 2).toUpperCase();
+const hue = n => { let h = 0; for (const c of String(n)) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
+const avatar = (n, size = '') => `<span class="av ${size}" style="--h:${hue(n)}" aria-hidden="true">${esc(initials(n))}</span>`;
+// 表示用の時刻：10:02 から 2分・1分・2分…と交互に進める（乱数を使わず、毎回同じ表示にする）
+const minAt = i => 2 + i + Math.floor((i + 1) / 2);
+const clock = i => { const m = minAt(i); return `${10 + Math.floor(m / 60)}:${pad(m % 60)}`; };
+const elapsed = i => `${pad(minAt(i) - 2)}:${pad((i * 23) % 60)}`;
+const mdw = s => { const d = new Date(s + 'T00:00:00'); return isNaN(d) ? '' : `${d.getMonth() + 1}/${d.getDate()}(${'日月火水木金土'[d.getDay()]})`; };
+
+function teamsHtml(d, { key, me }) {
+  const others = uniq(d.lines.map(l => l.who).filter(w => w !== me));
+  const head = `<div class="tm-head"><span class="avs">${others.slice(0, 2).map(n => avatar(n)).join('')}</span>
+    <div class="tm-ttl"><b>${esc(others.join(', ') || me)}</b><span>チャット</span></div>
+    <span class="tm-ic" aria-hidden="true">${ic('cam')}${ic('phone')}</span></div>`;
+  const msgs = d.lines.map((l, i) => {
+    const t = `<time>${clock(i)}</time>`;
+    return l.who === me
+      ? `<div class="tm-msg me" ${lineAttrs(key, i)}><div class="tm-col"><div class="tm-meta">${t}</div><div class="bub">${rich(l.text)}</div></div></div>`
+      : `<div class="tm-msg" ${lineAttrs(key, i)}>${avatar(l.who, 'sm')}<div class="tm-col"><div class="tm-meta"><b>${esc(l.who)}</b>${t}</div><div class="bub">${rich(l.text)}</div></div></div>`;
+  }).join('');
+  return `<div class="tm">${head}<div class="tm-body">${msgs}</div>
+    <div class="tm-compose" aria-hidden="true"><span class="ph">新しいメッセージを入力</span><span class="yt">あなたの番：英語で言ってから、ぼかした行をタップ</span>${ic('send')}</div></div>`;
+}
+
+function mailHtml(d, { key, me, doc }) {
+  const subj = (d.mails[0]?.subject || '').replace(/^\s*((re|fw|fwd)\s*:\s*)+/i, '');
+  const when = i => `${mdw(doc.date)} ${clock(i)}`;
+  const mails = d.mails.map((m, i) => m.from === me
+    ? `<div class="ol-mail ol-compose me" ${lineAttrs(key, i)}>
+        <div class="ol-ctop" aria-hidden="true"><span class="ol-send">${ic('send')}送信</span><span class="ol-deco">破棄</span><time>${when(i)}</time></div>
+        <div class="ol-field"><span>差出人</span>${esc(m.from)}</div>
+        <div class="ol-field"><span>宛先</span><span class="ol-chip">${esc(m.to)}</span></div>
+        <div class="ol-field"><span>件名</span>${esc(m.subject)}</div>
+        <div class="ol-body">${rich(m.body)}</div></div>`
+    : `<div class="ol-mail" ${lineAttrs(key, i)}>
+        <div class="ol-head">${avatar(m.from)}<div class="ol-from"><b>${esc(m.from)}</b><div>To: ${esc(m.to)}</div></div><time>${when(i)}</time></div>
+        <div class="ol-acts" aria-hidden="true"><span>${ic('reply')}返信</span><span>${ic('replyAll')}全員に返信</span><span>${ic('fwd')}転送</span></div>
+        <div class="ol-body">${rich(m.body)}</div></div>`).join('');
+  return `<div class="ol"><div class="ol-subj">${esc(subj)}</div><div class="ol-n">${d.mails.length} 件のメッセージ</div>${mails}</div>`;
+}
+
+// room=true：setting に「対面」を含む場面。会議室風（テーブルを囲む座席）にする
+function meetingHtml(d, { key, me, s }, room) {
+  const others = uniq(d.lines.map(l => l.who).filter(w => w !== me));
+  const name = esc(s.title.replace(/（.*$/, ''));
+  const tile = p => `<div class="mt-tile ${p === me ? 'me' : ''}" data-tile="${esc(p)}">${avatar(p, 'lg')}<span class="nm">${esc(p)}${p === me ? '（あなた）' : ''}</span><span class="yt">あなたの番</span></div>`;
+  const caps = d.lines.map((l, i) => `<div class="mt-cap ${l.who === me ? 'me' : ''}" ${lineAttrs(key, i)} data-t="${elapsed(i)}"><b>${esc(l.who)}</b><span class="cap-text">${rich(l.text)}</span></div>`).join('');
+  const top = `<div class="mt-top">${room ? '<span class="mt-room">会議室</span>' : '<span class="mt-rec" aria-hidden="true"></span>'}<b>${name}</b><span class="mt-clock">${elapsed(0)}</span></div>`;
+  const stage = room
+    ? `<div class="mt-stage"><div class="mt-seats">${others.map(tile).join('')}</div><div class="mt-table" aria-hidden="true"></div><div class="mt-seats">${tile(me)}</div></div>`
+    : `<div class="mt-stage"><div class="mt-grid">${[...others, me].map(tile).join('')}</div></div>`;
+  const ctl = room ? '' : `<div class="mt-ctl" aria-hidden="true"><span>${ic('mic')}<small>マイク</small></span><span>${ic('cam')}<small>カメラ</small></span><span>${ic('share')}<small>共有</small></span><span class="leave">${ic('leave')}<small>退出</small></span></div>`;
+  return `<div class="mt ${room ? 'room' : ''}">${top}${stage}<div class="mt-caps"><div class="cap-h">${room ? '会話の字幕' : 'ライブキャプション'}</div>${caps}</div>${ctl}</div>`;
+}
+
+// 再生中の演出：話者タイルの強調・自分の番の案内・会議の経過時間
+function stage(root, who, cls, on) {
+  root.querySelectorAll('[data-tile]').forEach(t => { if (t.dataset.tile === who) t.classList.toggle(cls, on); });
+  if (cls === 'turn') root.classList.toggle('myturn', on);
+}
+function clockTo(root, el) { const c = root.querySelector('.mt-clock'); if (c && el.dataset.t) c.textContent = el.dataset.t; }
 
 function memosHtml(s, si, doc, done) {
   return `<h3>答え合わせ＋表現メモ</h3>${s.items.map((it, i) => {
@@ -275,7 +350,7 @@ async function playDialogue(key) {
   const [day, si] = key.split('-').map(Number);
   const doc = S.dayDocs.get(day); const s = doc.scenes[si]; const d = s.dialogue;
   const root = $('#dlg-' + key);
-  if (TTS.playing === key) { TTS.stop(); TTS.playing = null; root.querySelectorAll('.speaking,.turn').forEach(x => x.classList.remove('speaking', 'turn')); return; }
+  if (TTS.playing === key) { TTS.stop(); TTS.playing = null; root.querySelectorAll('.speaking,.turn').forEach(x => x.classList.remove('speaking', 'turn')); root.classList.remove('myturn'); return; }
   TTS.stop(); const my = TTS.token; TTS.playing = key;
   const items = d.kind === 'mail' ? d.mails.map(m => ({ who: m.from, text: m.body })) : d.lines;
   const role = S.ui.role[key];
@@ -284,15 +359,16 @@ async function playDialogue(key) {
     const el = root.querySelector(`[data-li="${i}"]`);
     const isMe = items[i].who === d.learner;
     if (role && isMe && !el.classList.contains('shown')) {
-      el.classList.add('turn'); el.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      el.classList.add('turn'); stage(root, items[i].who, 'turn', true); clockTo(root, el);
+      el.scrollIntoView({ block: 'center', behavior: 'smooth' });
       await new Promise(res => { el.addEventListener('click', res, { once: true }); });
-      el.classList.remove('turn');
+      el.classList.remove('turn'); stage(root, items[i].who, 'turn', false);
       if (TTS.token !== my) return;
       continue;
     }
-    el.classList.add('speaking');
+    el.classList.add('speaking'); stage(root, items[i].who, 'speaking', true); clockTo(root, el);
     await TTS.speak(items[i].text, !isMe);
-    el.classList.remove('speaking');
+    el.classList.remove('speaking'); stage(root, items[i].who, 'speaking', false);
   }
   if (TTS.token === my) TTS.playing = null;
 }
@@ -544,7 +620,10 @@ document.addEventListener('click', async ev => {
     if (TTS.playing) return;
     const [day, si] = el.dataset.key.split('-').map(Number); const d = S.dayDocs.get(day).scenes[si].dialogue;
     const item = d.kind === 'mail' ? { who: d.mails[el.dataset.li].from, text: d.mails[el.dataset.li].body } : d.lines[el.dataset.li];
-    TTS.stop(); el.classList.add('speaking'); await TTS.speak(item.text, item.who !== d.learner); el.classList.remove('speaking');
+    const root = el.closest('.dlg');
+    TTS.stop(); el.classList.add('speaking'); stage(root, item.who, 'speaking', true); clockTo(root, el);
+    await TTS.speak(item.text, item.who !== d.learner);
+    el.classList.remove('speaking'); stage(root, item.who, 'speaking', false);
   }
   else if (a === 'say') { ev.stopPropagation(); TTS.stop(); TTS.speak(el.dataset.text); }
   else if (a === 'done') {

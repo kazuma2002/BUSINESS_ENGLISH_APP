@@ -15,6 +15,12 @@
   --teams: #5059c9;
   --outlook: #0a64b4;
   --meet: #7a4fb0;
+  --tm-bg: #f5f5f8;
+  --tm-me: #e8ebfa;
+  --teams-ink: #5b5fc7;
+  --ol-bg: #f3f6fa;
+  --turn-bg: #fff6e5;
+  --meet-hl: #9b7ce0;
   --radius: 14px;
   --tabh: 62px;
   color-scheme: light dark;
@@ -31,6 +37,11 @@
     --me: #1f3a30;
     --other: #252d31;
     --slot: #7fd3e3;
+    --tm-bg: #141719;
+    --tm-me: #34386b;
+    --teams-ink: #9ea2ff;
+    --ol-bg: #14191c;
+    --turn-bg: #3a2f17;
   }
 }
 * { box-sizing: border-box; }
@@ -127,6 +138,108 @@ strong { color: var(--slot); }
 .mail .mh { background: var(--other); padding: 8px 10px; font-size: .82rem; }
 .mail .mb { padding: 10px; white-space: normal; }
 .mail.me .mh { background: var(--me); }
+
+/* ---------- チャネル別の画面（共通） ---------- */
+.ic { width: 18px; height: 18px; fill: currentColor; flex: none; }
+.av { --h: 200; display: inline-flex; align-items: center; justify-content: center; flex: none;
+  width: 34px; height: 34px; border-radius: 50%; background: hsl(var(--h) 42% 42%); color: #fff;
+  font-size: .78rem; font-weight: 700; letter-spacing: .02em; }
+.av.sm { width: 28px; height: 28px; font-size: .68rem; }
+.av.lg { width: 52px; height: 52px; font-size: 1.05rem; }
+[data-act="line"] { cursor: pointer; }
+.role .me:not(.shown) .bub, .role .me:not(.shown) .ol-body, .role .me:not(.shown) .cap-text { filter: blur(6px); user-select: none; }
+.yt { display: none; }
+
+/* ---------- Teams ---------- */
+.tm { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--tm-bg); }
+.tm-head { display: flex; align-items: center; gap: 10px; padding: 9px 12px; background: var(--card); border-bottom: 1px solid var(--line); }
+.tm-head .avs { display: flex; }
+.tm-head .avs .av + .av { margin-left: -10px; box-shadow: 0 0 0 2px var(--card); }
+.tm-ttl { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; flex: 1; }
+.tm-ttl b { font-size: .92rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tm-ttl span { font-size: .72rem; color: var(--teams-ink); font-weight: 700; border-bottom: 2px solid var(--teams-ink); align-self: flex-start; }
+.tm-ic { display: flex; gap: 12px; color: var(--muted); }
+.tm-body { padding: 10px 10px 4px; }
+.tm-msg { display: flex; gap: 8px; align-items: flex-start; margin: 0 0 10px; }
+.tm-msg.me { justify-content: flex-end; }
+.tm-col { display: flex; flex-direction: column; max-width: 82%; min-width: 0; }
+.tm-msg.me .tm-col { align-items: flex-end; }
+.tm-meta { font-size: .7rem; color: var(--muted); margin: 0 2px 2px; display: flex; gap: 8px; }
+.tm-meta b { color: var(--text); font-weight: 600; }
+.tm-msg .bub { background: var(--card); padding: 7px 11px; border-radius: 6px; box-shadow: 0 1px 1px rgba(0,0,0,.06); }
+.tm-msg.me .bub { background: var(--tm-me); }
+.tm-msg.speaking .bub { outline: 2px solid var(--teams); }
+.tm-msg.turn .bub { outline: 2px dashed var(--mid); }
+.role .tm-msg.me:not(.shown) .tm-meta::before { content: 'タップで表示'; }
+.tm-compose { display: flex; align-items: center; gap: 8px; margin: 4px 10px 10px; padding: 9px 12px; background: var(--card);
+  border: 1px solid var(--line); border-bottom: 2px solid var(--teams); border-radius: 6px; color: var(--muted); font-size: .84rem; }
+.tm-compose .ph, .tm-compose .yt { flex: 1; }
+.tm-compose .ic { color: var(--teams); }
+.myturn .tm-compose { border-color: var(--mid); background: var(--turn-bg); color: var(--text); }
+.myturn .tm-compose .ph { display: none; }
+.myturn .tm-compose .yt { display: block; font-weight: 700; }
+
+/* ---------- Outlook ---------- */
+.ol { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--ol-bg); padding: 10px; }
+.ol-subj { font-size: 1rem; font-weight: 700; line-height: 1.4; padding: 2px 2px 0; }
+.ol-n { font-size: .72rem; color: var(--muted); margin: 0 2px 8px; }
+.ol-mail { background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--outlook); border-radius: 6px; margin-top: 8px; padding: 10px 12px; }
+.ol-head { display: flex; gap: 10px; align-items: flex-start; }
+.ol-from { flex: 1; min-width: 0; font-size: .78rem; color: var(--muted); line-height: 1.35; }
+.ol-from b { display: block; color: var(--text); font-size: .9rem; }
+.ol-head time, .ol-ctop time { font-size: .7rem; color: var(--muted); white-space: nowrap; }
+.ol-acts { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0 2px; }
+.ol-acts span { display: inline-flex; align-items: center; gap: 4px; font-size: .72rem; color: var(--text);
+  border: 1px solid var(--line); border-radius: 4px; padding: 2px 8px; }
+.ol-acts .ic { width: 14px; height: 14px; color: var(--outlook); }
+.ol-body { margin-top: 8px; font-size: .9rem; }
+.ol-compose { border-left-color: var(--mid); }
+.ol-ctop { display: flex; align-items: center; gap: 8px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.ol-send { display: inline-flex; align-items: center; gap: 4px; background: var(--outlook); color: #fff; border-radius: 4px; padding: 3px 12px; font-size: .8rem; font-weight: 700; }
+.ol-send .ic { width: 14px; height: 14px; }
+.ol-deco { font-size: .78rem; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 2px 10px; }
+.ol-ctop time { margin-left: auto; }
+.ol-field { display: flex; gap: 10px; align-items: center; font-size: .82rem; padding: 5px 0; border-bottom: 1px solid var(--line); }
+.ol-field > span:first-child { color: var(--muted); width: 3.5em; flex: none; }
+.ol-chip { background: var(--brand-2); border-radius: 99px; padding: 0 8px; }
+.ol-mail.speaking { outline: 2px solid var(--outlook); }
+.ol-mail.turn { outline: 2px dashed var(--mid); }
+.role .ol-mail.me:not(.shown) .ol-ctop::after { content: 'タップで表示'; font-size: .72rem; color: var(--mid); font-weight: 700; }
+
+/* ---------- 会議（ビデオ会議・会議室） ---------- */
+.mt { border-radius: 12px; overflow: hidden; background: #1f1f24; color: #eceef2; }
+.mt-top { display: flex; align-items: center; gap: 8px; padding: 9px 12px; background: #2a2a31; font-size: .86rem; }
+.mt-top b { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mt-rec { width: 9px; height: 9px; border-radius: 50%; background: #e5484d; flex: none; }
+.mt-room { font-size: .7rem; background: #3d3d47; border-radius: 4px; padding: 1px 6px; }
+.mt-clock { font-variant-numeric: tabular-nums; font-size: .8rem; color: #b9bdc7; }
+.mt-stage { padding: 10px; }
+.mt-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 8px; }
+.mt-tile { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+  min-height: 104px; background: #2e2e36; border-radius: 8px; border: 2px solid transparent; padding: 8px 4px; transition: border-color .15s; }
+.mt-tile .nm { font-size: .74rem; color: #d6d9e0; text-align: center; }
+.mt-tile.speaking { border-color: var(--meet-hl); box-shadow: 0 0 0 3px rgba(155,124,224,.35); }
+.mt-tile.turn { border-color: var(--mid); }
+.mt-tile .yt { position: absolute; top: 6px; left: 50%; transform: translateX(-50%); white-space: nowrap;
+  background: var(--mid); color: #fff; font-size: .68rem; font-weight: 700; border-radius: 99px; padding: 0 8px; }
+.mt-tile.turn .yt { display: block; }
+.mt.room .mt-seats { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+.mt.room .mt-tile { min-height: 0; width: 112px; background: transparent; padding: 18px 4px 4px; }
+.mt-table { height: 34px; margin: 6px 12%; border-radius: 99px; background: #5a4634; box-shadow: inset 0 -4px 0 rgba(0,0,0,.25); }
+.mt-caps { margin: 0 10px 10px; background: rgba(0,0,0,.35); border-radius: 8px; padding: 8px 10px; }
+.cap-h { font-size: .7rem; color: #9ea3ae; margin-bottom: 4px; }
+.mt-cap { padding: 4px 6px; border-radius: 6px; font-size: .88rem; line-height: 1.5; }
+.mt-cap b { color: #c9b6f2; font-weight: 700; margin-right: 6px; font-size: .78rem; }
+.mt-cap.me b { color: #8fd3b8; }
+.mt-cap strong { color: #ffd479; }
+.mt-cap.speaking { background: rgba(155,124,224,.22); }
+.mt-cap.turn { outline: 2px dashed var(--mid); }
+.role .mt-cap.me:not(.shown) b::after { content: '（タップで表示）'; font-weight: 400; color: #9ea3ae; }
+.mt-ctl { display: flex; justify-content: center; gap: 6px; padding: 8px 10px 12px; }
+.mt-ctl span { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 56px; padding: 6px 4px; border-radius: 8px; background: #2e2e36; }
+.mt-ctl small { font-size: .64rem; color: #c3c7d0; }
+.mt-ctl .leave { background: #c4314b; }
+.mt-ctl .leave small { color: #fff; }
 
 .memo { border-top: 1px solid var(--line); padding: 12px 0 4px; }
 .memo:first-of-type { border-top: 0; }
