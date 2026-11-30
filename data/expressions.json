@@ -72,9 +72,10 @@
    "channel": "",
    "firstDay": 1,
    "days": [
-    1
+    1,
+    90
    ],
-   "tone": "予定どおりかを念押しする型。correct? で答えやすいYes/No質問にしている。",
+   "tone": "予定どおりかを念押しする型。correct? で答えやすいYes/No質問にしている。口頭では right? に下げてよい。",
    "examples": [
     "Just to confirm, the demo is still on track for Friday, right?",
     "Just to confirm, the data migration is still on track for 15 December, correct?"
@@ -137,9 +138,16 @@
    "days": [
     2
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "確定前に必要な承認プロセスを伝える型。相手を待たせる理由を、ルールとして中立に示せる。",
+   "examples": [
+    "This needs to go through Legal before we can finalize it.",
+    "The contract needs to go through our procurement review before we can finalize it."
+   ],
+   "subs": [
+    "the IT steering committee",
+    "Finance",
+    "the security review"
+   ]
   },
   {
    "id": "e0008",
@@ -151,9 +159,16 @@
    "days": [
     2
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "報告義務があることを事実として説明する型。データ提供を頼む理由づけにも使える。",
+   "examples": [
+    "We're required to report IT costs to the parent company on a monthly basis.",
+    "We are required to report security incidents to the parent company on a quarterly basis."
+   ],
+   "subs": [
+    "license usage",
+    "project status",
+    "system downtime"
+   ]
   },
   {
    "id": "e0009",
@@ -165,9 +180,16 @@
    "days": [
     2
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "後で手戻りにならないよう、関係者を早めに巻き込もうと提案する型。前向きで角が立たない。",
+   "examples": [
+    "Let's loop in the security team early so we're aligned with group policy.",
+    "I suggest we loop in the HQ IT team early so we are aligned with group policy from the start."
+   ],
+   "subs": [
+    "Legal",
+    "the data protection officer",
+    "the regional IT lead"
+   ]
   },
   {
    "id": "e0010",
@@ -1219,11 +1241,19 @@
    "channel": "会議",
    "firstDay": 18,
    "days": [
-    18
+    18,
+    90
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "会議の最後に合意事項を短くまとめる定番。口頭向け。メールでは To summarize, ___ や Here's a quick recap: に寄せる。",
+   "examples": [
+    "So, to recap — you'll send the logs, and I'll raise the ticket.",
+    "To recap, we agreed to keep the current vendor until the end of the fiscal year."
+   ],
+   "subs": [
+    "we'll go live in March",
+    "the budget stays as is",
+    "Priya will own the testing"
+   ]
   },
   {
    "id": "e0083",
@@ -1426,11 +1456,19 @@
    "channel": "Teams",
    "firstDay": 21,
    "days": [
-    21
+    21,
+    90
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "新メンバーへの最初の一言の定番。チャットでは感嘆符で明るく、メールでは We are delighted to have you on board. に寄せる。",
+   "examples": [
+    "Welcome to the team, Sara — great to have you on board!",
+    "Welcome to the team, Daniel. We are very glad to have you on board."
+   ],
+   "subs": [
+    "Lucas",
+    "everyone",
+    "Ms. Tan"
+   ]
   },
   {
    "id": "e0097",
@@ -7525,7 +7563,133 @@
     "the earlier email",
     "the duplicate invite"
    ]
+  },
+  {
+   "id": "e0511",
+   "frame": "Let me make sure I've got this right: ___(?)",
+   "ja": "相手の説明を自分の言葉で言い直し、理解が合っているか確かめる",
+   "scene": "確認・聞き返し（ベンダーと移行範囲の認識を通話で合わせる・Day 80・86とは別表現）",
+   "channel": "会議",
+   "firstDay": 90,
+   "days": [
+    90
+   ],
+   "tone": "言い直しで認識を合わせる定番。相手の説明を疑うのではなく、自分の理解を確かめる姿勢になる。メールでは To make sure I have understood correctly, ___ に寄せる。",
+   "examples": [
+    "Let me make sure I've got this right: you need the logs by noon?",
+    "Let me make sure I have this right: the license fee includes support for the first year?"
+   ],
+   "subs": [
+    "the deadline is Thursday",
+    "you want two separate reports",
+    "the vendor will cover the cost"
+   ]
+  },
+  {
+   "id": "e0512",
+   "frame": "Are we talking about ___ or ___?",
+   "ja": "「アーカイブ」が旧ERPのデータのことか、ファイルサーバーのことかを確かめる",
+   "scene": "確認・聞き返し（ベンダーと移行範囲の認識を通話で合わせる・Day 80・86とは別表現）",
+   "channel": "会議",
+   "firstDay": 90,
+   "days": [
+    90
+   ],
+   "tone": "指している対象を二択で絞る型。we を主語にするので、相手の言い方が曖昧だと責める響きにならない。",
+   "examples": [
+    "Are we talking about this week or next week?",
+    "Just to clarify, are we talking about the production environment or the test environment?"
+   ],
+   "subs": [
+    "all users or just admins",
+    "the Japan office or the whole group",
+    "the current version or the new one"
+   ]
+  },
+  {
+   "id": "e0513",
+   "frame": "Have I missed anything (on ___)?",
+   "ja": "研修の件で、まとめから漏れていることがないか確かめる",
+   "scene": "会議の締め（グループ会社との週次定例で要点をまとめる・Day 82・84とは別表現）",
+   "channel": "会議",
+   "firstDay": 90,
+   "days": [
+    90
+   ],
+   "tone": "まとめの直後に抜けを拾う一言。I を主語にするので、相手が補足しやすい。メールでは Please let me know if I've missed anything. に寄せる。",
+   "examples": [
+    "Have I missed anything on the budget?",
+    "I have listed the open points below. Have I missed anything on the security side?"
+   ],
+   "subs": [
+    "the timeline",
+    "the data side",
+    "the user communications"
+   ]
+  },
+  {
+   "id": "e0514",
+   "frame": "Let's leave it there for today (and pick up ___ next time).",
+   "ja": "今日はここまでにして、研修計画は来週続けようと切り上げる",
+   "scene": "会議の締め（グループ会社との週次定例で要点をまとめる・Day 82・84とは別表現）",
+   "channel": "会議",
+   "firstDay": 90,
+   "days": [
+    90
+   ],
+   "tone": "時間切れや区切りで会議を穏やかに終える型。and pick up ___ を付けると、積み残しの扱いまで示せる。",
+   "examples": [
+    "Let's leave it there for today and pick up the pricing next time.",
+    "I suggest we leave it there for today and pick up the remaining items at our next meeting."
+   ],
+   "subs": [
+    "the open issues",
+    "the cost discussion",
+    "the rollout plan"
+   ]
+  },
+  {
+   "id": "e0515",
+   "frame": "Feel free to ___ at your own pace.",
+   "ja": "残りの資料は自分のペースで読んでいいと伝える",
+   "scene": "関係づくり（新メンバーをTeamsで歓迎し、窓口を伝える・Day 80・85とは別表現）",
+   "channel": "Teams",
+   "firstDay": 90,
+   "days": [
+    90
+   ],
+   "tone": "急がなくてよいと伝えて相手の負担を軽くする型。新しい人やトレーニング中の人に向く。",
+   "examples": [
+    "Feel free to try the tool at your own pace.",
+    "Please feel free to complete the e-learning modules at your own pace."
+   ],
+   "subs": [
+    "read the manuals",
+    "work through the checklist",
+    "explore the sandbox"
+   ]
+  },
+  {
+   "id": "e0516",
+   "frame": "Your go-to person for ___ is ___.",
+   "ja": "システムのアクセスについての窓口はAyaだと伝える",
+   "scene": "関係づくり（新メンバーをTeamsで歓迎し、窓口を伝える・Day 80・85とは別表現）",
+   "channel": "Teams",
+   "firstDay": 90,
+   "days": [
+    90
+   ],
+   "tone": "何を誰に聞けばよいかを一言で示す型。go-to は「頼りにしてよい人」というくだけた言い方で、メールでは The best person to contact about ___ is ___. に寄せる。",
+   "examples": [
+    "Your go-to person for anything budget-related is Mark.",
+    "The best person to contact about invoices is Ms. Lee in Finance."
+   ],
+   "subs": [
+    "IT questions",
+    "travel bookings",
+    "the vendor contract"
+   ]
   }
  ],
- "updated": "2026-11-29T10:04:21.517Z"
+ "updated": "2026-11-30T10:11:09.609Z"
 }
