@@ -201,9 +201,16 @@
    "days": [
     2
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "グループ基準への準拠を理由に変更を求める硬めの型。社内の関係者を説得するときにも使える。口頭では We need to bring ___ in line with HQ's requirements. に下げる。",
+   "examples": [
+    "To stay compliant with group standards, we'll need to align our password policy with HQ's requirements.",
+    "To stay compliant with group standards, we will need to align the retention period for audit logs with headquarters' requirements by the end of Q1."
+   ],
+   "subs": [
+    "the access review process",
+    "our backup policy",
+    "the vendor onboarding checklist"
+   ]
   },
   {
    "id": "e0011",
@@ -237,9 +244,16 @@
    "days": [
     3
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "データから結論を引き出して示す説明の型。数字を見せたあとに一言で意味づけする。会議でも報告メールでも使える。",
+   "examples": [
+    "What this data tells us is that most tickets come in on Monday mornings.",
+    "What this data tells us is that license usage has dropped by 30% since the new tool was introduced."
+   ],
+   "subs": [
+    "the delay is mainly on the vendor side",
+    "adoption is still low in Europe",
+    "costs peak at quarter-end"
+   ]
   },
   {
    "id": "e0013",
@@ -251,9 +265,16 @@
    "days": [
     3
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "数字や規模を身近なものと比べて実感させる補足の型。プレゼンや経営層向けの説明で効く。",
+   "examples": [
+    "To put this into perspective, that's about one outage every two weeks.",
+    "To put this into perspective, the annual license cost is roughly equal to the budget of the entire helpdesk team."
+   ],
+   "subs": [
+    "that's twice last year's volume",
+    "it's less than a single day of downtime",
+    "it covers about 80% of our users"
+   ]
   },
   {
    "id": "e0014",
@@ -1508,11 +1529,19 @@
    "channel": "会議",
    "firstDay": 21,
    "days": [
-    21
+    21,
+    91
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "レビューの焦点を示す丁寧な型。全体を見てもらうより相手の負担が軽くなる。口頭では I'd love your thoughts on ___ に下げる。",
+   "examples": [
+    "I'd especially appreciate your input on the cost slide.",
+    "I'd especially appreciate your input on the proposed approval flow, given your experience with the ERP rollout."
+   ],
+   "subs": [
+    "the timeline",
+    "the risk section",
+    "the vendor comparison"
+   ]
   },
   {
    "id": "e0100",
@@ -2862,11 +2891,19 @@
    "channel": "Outlook",
    "firstDay": 36,
    "days": [
-    36
+    36,
+    91
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "理由を細かく言わずに予定変更を切り出す定番。on my end で自分側の事情だと示す。チャットでは Something came up, so ___ と短くする。",
+   "examples": [
+    "Something has come up on my end, and I need to leave by four today.",
+    "Something has come up on my end, and I'm afraid I'll need to move our call on Friday."
+   ],
+   "subs": [
+    "I can't join the call",
+    "I'll be offline this afternoon",
+    "I'll need to push this back a day"
+   ]
   },
   {
    "id": "e0193",
@@ -3828,11 +3865,19 @@
    "channel": "Teams",
    "firstDay": 47,
    "days": [
-    47
+    47,
+    91
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "システムやページが使える状態になったことを一言で伝える完了報告の定番。チャットでも社内告知メールでもそのまま使える。",
+   "examples": [
+    "The new booking page is now live — feel free to try it.",
+    "The updated expense portal is now live for all employees in the APAC region."
+   ],
+   "subs": [
+    "The new VPN",
+    "The self-service portal",
+    "The updated dashboard"
+   ]
   },
   {
    "id": "e0258",
@@ -7689,7 +7734,133 @@
     "travel bookings",
     "the vendor contract"
    ]
+  },
+  {
+   "id": "e0517",
+   "frame": "It's still a work in progress, so ___.",
+   "ja": "まだ作成途中なので、一部の章は骨子だけだと断っておく",
+   "scene": "依頼（初めての相手にガイドライン案のレビューを頼む・Day 69・87とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 91,
+   "days": [
+    91
+   ],
+   "tone": "未完成であることを先に伝え、完成度への指摘を避けつつ気軽に見てもらう前置き。チャットでは It's still WIP, so ___ と略すこともある。",
+   "examples": [
+    "It's still a work in progress, so don't mind the formatting.",
+    "The dashboard is still a work in progress, so some figures may change before the final version."
+   ],
+   "subs": [
+    "some numbers are placeholders",
+    "the layout will change",
+    "please focus on the overall direction"
+   ]
+  },
+  {
+   "id": "e0518",
+   "frame": "I realize you must be busy, so ___.",
+   "ja": "お忙しいと思うので、大まかなコメントで十分だと相手の負担を下げる",
+   "scene": "依頼（初めての相手にガイドライン案のレビューを頼む・Day 69・87とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 91,
+   "days": [
+    91
+   ],
+   "tone": "相手の状況を気遣ったうえで依頼の負担を下げる。初対面や目上の相手へのメールで特に効く。チャットでは I know you're busy, so ___ で足りる。",
+   "examples": [
+    "I realize you must be busy, so just a yes or no is fine.",
+    "I realize you must be busy this time of year, so please feel free to delegate this to someone on your team."
+   ],
+   "subs": [
+    "a short reply is fine",
+    "there's no rush",
+    "even a quick look would help"
+   ]
+  },
+  {
+   "id": "e0519",
+   "frame": "Would you have any availability ___ instead?",
+   "ja": "代わりに来週の前半で空いている時間はないかと尋ねる",
+   "scene": "日程調整（ベンダーとの定例のリスケをお願いする・Day 70・82とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 91,
+   "days": [
+    91
+   ],
+   "tone": "リスケで代案の時間を相手に尋ねる丁寧な型。availability は不可算で s を付けない。チャットでは Are you free ___ instead? で足りる。",
+   "examples": [
+    "Would you have any availability tomorrow morning instead?",
+    "Would you have any availability later this week instead? I could do Thursday or Friday afternoon."
+   ],
+   "subs": [
+    "on Wednesday",
+    "later in the week",
+    "the week of the 14th"
+   ]
+  },
+  {
+   "id": "e0520",
+   "frame": "Thank you for your understanding (and flexibility).",
+   "ja": "ご理解いただきありがとうございますと、お願いのメールを締める",
+   "scene": "日程調整（ベンダーとの定例のリスケをお願いする・Day 70・82とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 91,
+   "days": [
+    91
+   ],
+   "tone": "こちらの都合で迷惑をかけるときの締めの定型。「ご了承ください」に近い。チャットでは Thanks for understanding! と軽くする。",
+   "examples": [
+    "Thanks for your understanding — I'll make it up to you next week.",
+    "We apologize for the delay, and thank you for your understanding and flexibility."
+   ],
+   "subs": [
+    "patience",
+    "flexibility",
+    "cooperation"
+   ]
+  },
+  {
+   "id": "e0521",
+   "frame": "Let me know if you notice anything off with ___.",
+   "ja": "リンクやアクセス権でおかしな点に気づいたら知らせてほしいと伝える",
+   "scene": "進捗共有（ファイルサーバー移行の完了をTeamsで知らせる・Day 76・81とは別表現）",
+   "channel": "Teams",
+   "firstDay": 91,
+   "days": [
+    91
+   ],
+   "tone": "完了後の小さな不具合を拾うための気軽な一言。off は「何か変・ずれている」。メールでは If you notice any issues with ___, please let me know. に寄せる。",
+   "examples": [
+    "Let me know if you notice anything off with the numbers.",
+    "Please let me know if you notice anything off with the migrated data, and we'll look into it right away."
+   ],
+   "subs": [
+    "the new layout",
+    "your mailbox",
+    "the report"
+   ]
+  },
+  {
+   "id": "e0522",
+   "frame": "That's one less thing to worry about (before ___).",
+   "ja": "これで年末前に心配ごとが一つ減ったと、完了を前向きに締める",
+   "scene": "進捗共有（ファイルサーバー移行の完了をTeamsで知らせる・Day 76・81とは別表現）",
+   "channel": "Teams",
+   "firstDay": 91,
+   "days": [
+    91
+   ],
+   "tone": "片付いた安堵を共有する口語の決まり文句。チャット・会議向けで、メールでは This means ___ is no longer a concern. に寄せる。",
+   "examples": [
+    "The contract's signed? Great, that's one less thing to worry about.",
+    "With the certificates renewed, that is one less thing to worry about before the audit."
+   ],
+   "subs": [
+    "the go-live",
+    "the audit",
+    "the year-end close"
+   ]
   }
  ],
- "updated": "2026-11-30T10:11:09.609Z"
+ "updated": "2026-12-01T10:11:20.869Z"
 }

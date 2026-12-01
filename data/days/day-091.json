@@ -1,0 +1,312 @@
+{
+ "version": 1,
+ "day": 91,
+ "date": "2026-12-01",
+ "scenes": [
+  {
+   "title": "依頼（初めての相手にガイドライン案のレビューを頼む・Day 69・87とは別表現）",
+   "channel": "Outlook",
+   "setting": "本社IT部門のKenが、面識のないドイツのグループ会社のセキュリティ責任者Martinに、作成中のアクセス管理ガイドライン案のレビューをOutlookで丁寧に頼む。",
+   "dialogue": {
+    "kind": "mail",
+    "learner": "Ken Sato",
+    "mails": [
+     {
+      "from": "Ken Sato",
+      "to": "Martin Weber",
+      "subject": "Request for review – draft access management guideline",
+      "body": "Hi Martin,\n\nI hope this email finds you well. My name is Ken Sato, and I work on the corporate IT team at headquarters. Anna Schmidt kindly suggested I contact you.\n\nWe're putting together a common access management guideline for all group companies, and I've attached the current draft. **It's still a work in progress, so** some sections are only in outline form.\n\n**I'd especially appreciate your input on** section 3, which covers privileged accounts. Your team's experience from the recent audit would be very helpful here.\n\n**I realize you must be busy, so** a few high-level comments would be more than enough. If possible, could you send them by Friday, December 11?\n\nThank you in advance for your help.\n\nBest regards,\nKen"
+     },
+     {
+      "from": "Martin Weber",
+      "to": "Ken Sato",
+      "subject": "RE: Request for review – draft access management guideline",
+      "body": "Hi Ken,\n\nThanks for reaching out, and nice to meet you. Happy to help — I'll go through section 3 with my team this week and send you our comments by the 11th.\n\nOne quick question: should we also comment on the review frequency in section 5, or is that out of scope for now?\n\nBest regards,\nMartin"
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "まだ作成途中なので、一部の章は骨子だけだと断っておく",
+     "frame": "It's still a work in progress, so ___.",
+     "review": false,
+     "tone": "未完成であることを先に伝え、完成度への指摘を避けつつ気軽に見てもらう前置き。チャットでは It's still WIP, so ___ と略すこともある。",
+     "examples": [
+      "It's still a work in progress, so don't mind the formatting.",
+      "The dashboard is still a work in progress, so some figures may change before the final version."
+     ],
+     "subs": [
+      "some numbers are placeholders",
+      "the layout will change",
+      "please focus on the overall direction"
+     ],
+     "expr": "e0517"
+    },
+    {
+     "ja": "特に第3章について意見をもらえるとありがたいと、見てほしい箇所を絞る",
+     "frame": "I'd especially appreciate your input on ___.",
+     "review": true,
+     "expr": "e0099",
+     "tone": "レビューの焦点を示す丁寧な型。全体を見てもらうより相手の負担が軽くなる。口頭では I'd love your thoughts on ___ に下げる。",
+     "examples": [
+      "I'd especially appreciate your input on the cost slide.",
+      "I'd especially appreciate your input on the proposed approval flow, given your experience with the ERP rollout."
+     ],
+     "subs": [
+      "the timeline",
+      "the risk section",
+      "the vendor comparison"
+     ]
+    },
+    {
+     "ja": "お忙しいと思うので、大まかなコメントで十分だと相手の負担を下げる",
+     "frame": "I realize you must be busy, so ___.",
+     "review": false,
+     "tone": "相手の状況を気遣ったうえで依頼の負担を下げる。初対面や目上の相手へのメールで特に効く。チャットでは I know you're busy, so ___ で足りる。",
+     "examples": [
+      "I realize you must be busy, so just a yes or no is fine.",
+      "I realize you must be busy this time of year, so please feel free to delegate this to someone on your team."
+     ],
+     "subs": [
+      "a short reply is fine",
+      "there's no rush",
+      "even a quick look would help"
+     ],
+     "expr": "e0518"
+    }
+   ]
+  },
+  {
+   "title": "日程調整（ベンダーとの定例のリスケをお願いする・Day 70・82とは別表現）",
+   "channel": "Outlook",
+   "setting": "Kenが、シンガポールのベンダー営業担当Rachelに、木曜の月次サービスレビューを急用で来週へ動かしてほしいとOutlookでお願いする。",
+   "dialogue": {
+    "kind": "mail",
+    "learner": "Ken Sato",
+    "mails": [
+     {
+      "from": "Ken Sato",
+      "to": "Rachel Tan",
+      "subject": "Request to reschedule – monthly service review (Dec 3)",
+      "body": "Hi Rachel,\n\n**Something has come up on my end, and** I'm afraid I won't be able to make our monthly service review this Thursday, December 3. Sorry for the late change.\n\n**Would you have any availability** early next week **instead**? Monday afternoon or Tuesday morning (your time) would work well for me, but I'm happy to fit around your schedule.\n\nThe agenda can stay the same, so there's no need to update the materials.\n\n**Thank you for your understanding.**\n\nBest regards,\nKen"
+     },
+     {
+      "from": "Rachel Tan",
+      "to": "Ken Sato",
+      "subject": "RE: Request to reschedule – monthly service review (Dec 3)",
+      "body": "Hi Ken,\n\nNo problem at all — these things happen. Tuesday, December 8 at 10:00 (Singapore time) works for us. I'll send an updated invitation shortly.\n\nBest regards,\nRachel"
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "こちらで急用が入り、木曜の定例に出られなくなったと切り出す",
+     "frame": "Something has come up on my end, and ___.",
+     "review": true,
+     "expr": "e0192",
+     "tone": "理由を細かく言わずに予定変更を切り出す定番。on my end で自分側の事情だと示す。チャットでは Something came up, so ___ と短くする。",
+     "examples": [
+      "Something has come up on my end, and I need to leave by four today.",
+      "Something has come up on my end, and I'm afraid I'll need to move our call on Friday."
+     ],
+     "subs": [
+      "I can't join the call",
+      "I'll be offline this afternoon",
+      "I'll need to push this back a day"
+     ]
+    },
+    {
+     "ja": "代わりに来週の前半で空いている時間はないかと尋ねる",
+     "frame": "Would you have any availability ___ instead?",
+     "review": false,
+     "tone": "リスケで代案の時間を相手に尋ねる丁寧な型。availability は不可算で s を付けない。チャットでは Are you free ___ instead? で足りる。",
+     "examples": [
+      "Would you have any availability tomorrow morning instead?",
+      "Would you have any availability later this week instead? I could do Thursday or Friday afternoon."
+     ],
+     "subs": [
+      "on Wednesday",
+      "later in the week",
+      "the week of the 14th"
+     ],
+     "expr": "e0519"
+    },
+    {
+     "ja": "ご理解いただきありがとうございますと、お願いのメールを締める",
+     "frame": "Thank you for your understanding (and flexibility).",
+     "review": false,
+     "tone": "こちらの都合で迷惑をかけるときの締めの定型。「ご了承ください」に近い。チャットでは Thanks for understanding! と軽くする。",
+     "examples": [
+      "Thanks for your understanding — I'll make it up to you next week.",
+      "We apologize for the delay, and thank you for your understanding and flexibility."
+     ],
+     "subs": [
+      "patience",
+      "flexibility",
+      "cooperation"
+     ],
+     "expr": "e0520"
+    }
+   ]
+  },
+  {
+   "title": "進捗共有（ファイルサーバー移行の完了をTeamsで知らせる・Day 76・81とは別表現）",
+   "channel": "Teams",
+   "setting": "週末にグループ会社の経理チームのファイルサーバーをSharePointへ移行し終えた。Kenが現地IT担当のAnnaに、完了と今後の注意点をTeamsで短く知らせる。",
+   "dialogue": {
+    "kind": "chat",
+    "learner": "Ken",
+    "lines": [
+     {
+      "who": "Ken",
+      "text": "Hi Anna, quick update on the file server migration."
+     },
+     {
+      "who": "Anna",
+      "text": "Hi Ken! How did it go over the weekend?"
+     },
+     {
+      "who": "Ken",
+      "text": "All done. **The new SharePoint site is now live** for your finance team."
+     },
+     {
+      "who": "Anna",
+      "text": "That's great news! Did everything move over?"
+     },
+     {
+      "who": "Ken",
+      "text": "Yes, all 12 folders, and the permissions are the same as before."
+     },
+     {
+      "who": "Anna",
+      "text": "Perfect. I'll let the team know this morning."
+     },
+     {
+      "who": "Ken",
+      "text": "Thanks. **Let me know if you notice anything off with** the links or access rights."
+     },
+     {
+      "who": "Anna",
+      "text": "Will do. What happens to the old file server?"
+     },
+     {
+      "who": "Ken",
+      "text": "It'll stay read-only until the end of the month, and then we'll shut it down."
+     },
+     {
+      "who": "Anna",
+      "text": "Makes sense. Honestly, that's a relief before year-end closing."
+     },
+     {
+      "who": "Ken",
+      "text": "Agreed. **That's one less thing to worry about before** the holidays."
+     },
+     {
+      "who": "Anna",
+      "text": "Exactly. Thanks for all your work on this, Ken!"
+     },
+     {
+      "who": "Ken",
+      "text": "My pleasure. Have a good day!"
+     },
+     {
+      "who": "Anna",
+      "text": "You too!"
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "新しいSharePointサイトが経理チーム向けに稼働したと完了を知らせる",
+     "frame": "___ is now live (for ___).",
+     "review": true,
+     "expr": "e0257",
+     "tone": "システムやページが使える状態になったことを一言で伝える完了報告の定番。チャットでも社内告知メールでもそのまま使える。",
+     "examples": [
+      "The new booking page is now live — feel free to try it.",
+      "The updated expense portal is now live for all employees in the APAC region."
+     ],
+     "subs": [
+      "The new VPN",
+      "The self-service portal",
+      "The updated dashboard"
+     ]
+    },
+    {
+     "ja": "リンクやアクセス権でおかしな点に気づいたら知らせてほしいと伝える",
+     "frame": "Let me know if you notice anything off with ___.",
+     "review": false,
+     "tone": "完了後の小さな不具合を拾うための気軽な一言。off は「何か変・ずれている」。メールでは If you notice any issues with ___, please let me know. に寄せる。",
+     "examples": [
+      "Let me know if you notice anything off with the numbers.",
+      "Please let me know if you notice anything off with the migrated data, and we'll look into it right away."
+     ],
+     "subs": [
+      "the new layout",
+      "your mailbox",
+      "the report"
+     ],
+     "expr": "e0521"
+    },
+    {
+     "ja": "これで年末前に心配ごとが一つ減ったと、完了を前向きに締める",
+     "frame": "That's one less thing to worry about (before ___).",
+     "review": false,
+     "tone": "片付いた安堵を共有する口語の決まり文句。チャット・会議向けで、メールでは This means ___ is no longer a concern. に寄せる。",
+     "examples": [
+      "The contract's signed? Great, that's one less thing to worry about.",
+      "With the certificates renewed, that is one less thing to worry about before the audit."
+     ],
+     "subs": [
+      "the go-live",
+      "the audit",
+      "the year-end close"
+     ],
+     "expr": "e0522"
+    }
+   ]
+  }
+ ],
+ "backfill": [
+  {
+   "expr": "e0010",
+   "tone": "グループ基準への準拠を理由に変更を求める硬めの型。社内の関係者を説得するときにも使える。口頭では We need to bring ___ in line with HQ's requirements. に下げる。",
+   "examples": [
+    "To stay compliant with group standards, we'll need to align our password policy with HQ's requirements.",
+    "To stay compliant with group standards, we will need to align the retention period for audit logs with headquarters' requirements by the end of Q1."
+   ],
+   "subs": [
+    "the access review process",
+    "our backup policy",
+    "the vendor onboarding checklist"
+   ]
+  },
+  {
+   "expr": "e0012",
+   "tone": "データから結論を引き出して示す説明の型。数字を見せたあとに一言で意味づけする。会議でも報告メールでも使える。",
+   "examples": [
+    "What this data tells us is that most tickets come in on Monday mornings.",
+    "What this data tells us is that license usage has dropped by 30% since the new tool was introduced."
+   ],
+   "subs": [
+    "the delay is mainly on the vendor side",
+    "adoption is still low in Europe",
+    "costs peak at quarter-end"
+   ]
+  },
+  {
+   "expr": "e0013",
+   "tone": "数字や規模を身近なものと比べて実感させる補足の型。プレゼンや経営層向けの説明で効く。",
+   "examples": [
+    "To put this into perspective, that's about one outage every two weeks.",
+    "To put this into perspective, the annual license cost is roughly equal to the budget of the entire helpdesk team."
+   ],
+   "subs": [
+    "that's twice last year's volume",
+    "it's less than a single day of downtime",
+    "it covers about 80% of our users"
+   ]
+  }
+ ],
+ "handoff": "3巡目の39日目。今日は依頼（レビューを頼む・Outlook）・日程調整（リスケをお願いする・Outlook）・進捗共有（完了を知らせる・Teams）を扱い、会議がなかったため、次回は会議を少なくとも1場面含めるとよい。次回の候補は「感謝・お詫び（やんわり断る・代案を出す）」を会議で、「催促・フォロー（会議後にフォローする）」をOutlookで、「スモールトーク（年末・休暇）」をTeamsでDay 81とは別表現で扱うこと。リスケ依頼はDay 82・91と続いたので2週間空け、今日のレビュー依頼とDay 87のレビュー依頼（Teams）は同日に併出しない。今回の再出題は e0099・e0192・e0257 とした。優先して再出題する1x項目は e0437・e0439・e0445・e0446・e0447・e0451・e0453（直近14日を外れてから）。Would you have any availability は availabilities と複数にしがちだが不可算である。Thank you for your understanding は your を落とさない方が丁寧である。anything off with は anything strange と逐語訳しがちだが、off の方が軽く自然である。"
+}
