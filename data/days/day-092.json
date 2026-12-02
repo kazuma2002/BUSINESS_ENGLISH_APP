@@ -1,0 +1,356 @@
+{
+ "version": 1,
+ "day": 92,
+ "date": "2026-12-02",
+ "scenes": [
+  {
+   "title": "感謝・お詫び・お断り（グループ会社の追加レポート依頼を通話でやんわり断り、代案を出す・Day 80・85とは別表現）",
+   "channel": "会議",
+   "setting": "グループ会社のIT担当Marcoが、定例の最後に「年内にライセンス利用レポートを作ってほしい」と頼んできた。年末の移行作業で手一杯なので、中身を確かめたうえでやんわり断り、歩み寄りの代案を出したい。",
+   "dialogue": {
+    "kind": "chat",
+    "learner": "Ken",
+    "lines": [
+     {
+      "who": "Marco",
+      "text": "Ken, one more thing before we finish. Could your team build a custom license report for us before the holidays?"
+     },
+     {
+      "who": "Ken",
+      "text": "Thanks for raising it. **Could you elaborate a little on** what you'd need the report to show?"
+     },
+     {
+      "who": "Marco",
+      "text": "Mainly license usage by department, refreshed every week. Our CFO wants it for the January budget review."
+     },
+     {
+      "who": "Ken",
+      "text": "I see. That makes sense."
+     },
+     {
+      "who": "Marco",
+      "text": "Do you think it's doable by mid-December?"
+     },
+     {
+      "who": "Ken",
+      "text": "Honestly, we're tied up with the file server cutover until the 20th. **I'd hate to overpromise on the timeline** and then let you down."
+     },
+     {
+      "who": "Marco",
+      "text": "Understood. Is there anything you could do sooner?"
+     },
+     {
+      "who": "Ken",
+      "text": "**Could we meet you halfway? We could share** the raw usage data this week, and your team could build a simple pivot from it."
+     },
+     {
+      "who": "Marco",
+      "text": "That could work. We have someone who's good with Excel."
+     },
+     {
+      "who": "Ken",
+      "text": "Great. Then we can build the proper weekly report in January, once the cutover is done."
+     },
+     {
+      "who": "Marco",
+      "text": "That sounds fair. The CFO mainly needs the numbers, not a polished format."
+     },
+     {
+      "who": "Ken",
+      "text": "Perfect. I'll send the export by Friday."
+     },
+     {
+      "who": "Marco",
+      "text": "Thanks, Ken. I appreciate you finding a way."
+     },
+     {
+      "who": "Ken",
+      "text": "Of course. Sorry we can't do the full version right now."
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "頼まれたレポートに何を載せたいのか、もう少し詳しく聞かせてほしいと頼む",
+     "frame": "Could you elaborate (a little) on ___?",
+     "review": true,
+     "expr": "e0437",
+     "tone": "断る前に中身を確かめる、丁寧で中立的な聞き方。a little を入れると圧が下がる。チャットでは Could you say a bit more about ___? も軽くてよい。",
+     "examples": [
+      "Could you elaborate a little on the error you're seeing?",
+      "Could you elaborate on the security requirements you mentioned in your last email?"
+     ],
+     "subs": [
+      "the scope",
+      "what you mean by 'real-time'",
+      "the approval process on your side"
+     ]
+    },
+    {
+     "ja": "期限について安請け合いして、あとでがっかりさせたくないと伝える",
+     "frame": "I'd hate to overpromise on ___ (and then ___).",
+     "review": false,
+     "tone": "断りの理由を「相手のため」に置き換える柔らかい型。口頭でもメールでも使える。メールでは I would not want to overpromise on ___. と少し硬くしてもよい。",
+     "examples": [
+      "I'd hate to overpromise on the date and then have to move it again.",
+      "I'd hate to overpromise on the delivery schedule, so I'll confirm a realistic date once the vendor has reviewed the scope."
+     ],
+     "subs": [
+      "the deadline",
+      "the scope",
+      "what the tool can do"
+     ],
+     "expr": "e0523"
+    },
+    {
+     "ja": "歩み寄りとして、生データだけ先に共有する案を出す",
+     "frame": "Could we meet you halfway (on ___)? We could ___.",
+     "review": false,
+     "tone": "全部は無理だが一部なら、という代案の切り出し。疑問形で相手に選ばせるのでやわらかい。meet you in the middle とも言うが、halfway の方が定番である。",
+     "examples": [
+      "Could we meet you halfway? We could do the training online instead of on-site.",
+      "Could we meet you halfway on the timeline? We could deliver the core features by January and the reports in February."
+     ],
+     "subs": [
+      "the budget",
+      "the number of users",
+      "the support hours"
+     ],
+     "expr": "e0524"
+    }
+   ]
+  },
+  {
+   "title": "催促・フォロー（ベンダーとの要件ワークショップ後にお礼と宿題を送る・Day 82・89とは別表現）",
+   "channel": "Outlook",
+   "setting": "ベンダーのSarahたちと要件定義ワークショップを行った。その日のうちに、礼・決まったこと・双方の宿題をメールで送り、年末休暇の前に残件を片付けたいと伝えたい。",
+   "dialogue": {
+    "kind": "mail",
+    "learner": "Ken Sato",
+    "mails": [
+     {
+      "from": "Ken Sato",
+      "to": "Sarah Collins",
+      "subject": "Follow-up: Requirements workshop (Dec 2)",
+      "body": "Hi Sarah,\n\n**It was great to connect with you and the team today.** Thank you for walking us through the integration options in so much detail.\n\nHere are the main points we agreed on:\n- We'll go with the API-based integration rather than file transfer.\n- Phase 1 will cover the HR and finance systems only.\n- The target go-live remains the end of March.\n\nOn your side, could you send over the updated effort estimate by Wednesday, December 9? On our side, we'll confirm the list of user roles by the same date.\n\n**If anything comes up with the estimate, just let me know** — we can always jump on a quick call.\n\nAlso, **I'll be out of the office from December 24 to January 4**, so it would be great to settle the open points before then.\n\nBest regards,\nKen"
+     },
+     {
+      "from": "Sarah Collins",
+      "to": "Ken Sato",
+      "subject": "RE: Follow-up: Requirements workshop (Dec 2)",
+      "body": "Hi Ken,\n\nThanks for the clear summary — it matches our notes.\n\nWe'll send the updated estimate by December 9. One quick question: should the role list also include external contractors?\n\nNoted on your holiday dates. We'll aim to wrap up the open points by the 18th.\n\nBest,\nSarah"
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "会議後のフォローメールの冒頭で、今日はお会いできてよかったと書く",
+     "frame": "It was great to connect with ___ (today).",
+     "review": false,
+     "tone": "初回や久しぶりの打ち合わせ後の、温かい書き出しの定番。オンライン会議でも使える。connect to ではなく connect with にする。",
+     "examples": [
+      "Great to connect with you earlier — let's keep in touch.",
+      "It was great to connect with you and your team at yesterday's kickoff."
+     ],
+     "subs": [
+      "you and the team",
+      "everyone in Singapore",
+      "your project lead"
+     ],
+     "expr": "e0525"
+    },
+    {
+     "ja": "見積もりの件で何か問題があれば、遠慮なく知らせてほしいと書く",
+     "frame": "If anything comes up with ___, (just) let me know.",
+     "review": true,
+     "expr": "e0436",
+     "tone": "宿題を渡したあとに相談の窓口を開けておく一言。just を入れると気軽さが増す。メールでは please let me know に寄せてもよい。",
+     "examples": [
+      "If anything comes up with the test, just let me know.",
+      "If anything comes up with the data migration over the weekend, please let me know and we can adjust the plan."
+     ],
+     "subs": [
+      "the contract",
+      "the user list",
+      "the test environment"
+     ]
+    },
+    {
+     "ja": "12月24日から1月4日まで不在になると伝える",
+     "frame": "I'll be out (of the office) from ___ to ___.",
+     "review": true,
+     "expr": "e0108",
+     "tone": "不在期間の事前連絡の基本形。チャットでは I'm off from ___ to ___ とさらに軽く言える。期限の調整とセットで書くと相手が動きやすい。",
+     "examples": [
+      "Heads-up: I'll be out from Thursday to Monday.",
+      "I'll be out of the office from December 28 to January 5, with limited access to email."
+     ],
+     "subs": [
+      "next Monday to Wednesday",
+      "the 15th to the 19th",
+      "Christmas Eve to the New Year"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "スモールトーク（年末の挨拶）から年明けの段取りへ（Day 81・89とは別表現）",
+   "channel": "Teams",
+   "setting": "シンガポールのグループ会社のMei Lingと、年内最後になりそうなTeamsのやり取り。一年をねぎらい、保留中の提案は年明けに仕切り直そうと伝えたい。",
+   "dialogue": {
+    "kind": "chat",
+    "learner": "Ken",
+    "lines": [
+     {
+      "who": "Ken",
+      "text": "Hi Mei Ling, do you have a minute?"
+     },
+     {
+      "who": "Mei Ling",
+      "text": "Sure, Ken. What's up?"
+     },
+     {
+      "who": "Ken",
+      "text": "Nothing urgent. Just wanted to say thanks before things get hectic. **It's been quite a year for the DX team, hasn't it?**"
+     },
+     {
+      "who": "Mei Ling",
+      "text": "Tell me about it! Three rollouts and a migration."
+     },
+     {
+      "who": "Ken",
+      "text": "And we survived them all. Your team did a lot of the heavy lifting."
+     },
+     {
+      "who": "Mei Ling",
+      "text": "That's kind of you. It was a real team effort."
+     },
+     {
+      "who": "Ken",
+      "text": "By the way, about the data platform proposal — I don't think we'll get to it this month."
+     },
+     {
+      "who": "Mei Ling",
+      "text": "No problem. Everyone is busy with year-end anyway."
+     },
+     {
+      "who": "Ken",
+      "text": "**Let's regroup on the proposal in the second week of January.** I'll send an invite."
+     },
+     {
+      "who": "Mei Ling",
+      "text": "Sounds good. Our office reopens on January 2."
+     },
+     {
+      "who": "Ken",
+      "text": "Great. Are you around next week, or are you already winding down?"
+     },
+     {
+      "who": "Mei Ling",
+      "text": "I'm in until Friday, then off for two weeks."
+     },
+     {
+      "who": "Ken",
+      "text": "Nice. **If I don't catch you before then, have a great holiday!**"
+     },
+     {
+      "who": "Mei Ling",
+      "text": "You too, Ken! Enjoy the break."
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "DXチームにとって今年は本当にいろいろあった一年だったね、とねぎらう",
+     "frame": "It's been quite a year for ___(, hasn't it)?",
+     "review": false,
+     "tone": "良くも悪くも濃い一年だったと振り返る年末の定番。quite a ___ は「大変な・すごい」両方の含みがあり、ねぎらいに便利である。メールでは What a year it has been for ___. とも書く。",
+     "examples": [
+      "It's been quite a week, hasn't it?",
+      "It has been quite a year for the infrastructure team, and I want to thank everyone for their hard work."
+     ],
+     "subs": [
+      "all of us",
+      "the project",
+      "the helpdesk"
+     ],
+     "expr": "e0526"
+    },
+    {
+     "ja": "保留中の提案の件は、1月第2週に仕切り直そうと言う",
+     "frame": "Let's regroup on ___ (in/after ___).",
+     "review": false,
+     "tone": "いったん止めた話を、時期を決めて改めて集まろうという前向きな言い方。circle back より「集まって仕切り直す」感じが強い。",
+     "examples": [
+      "Let's regroup after lunch.",
+      "Let's regroup on the budget plan once the Q4 numbers are final."
+     ],
+     "subs": [
+      "the roadmap",
+      "early next year",
+      "after the go-live"
+     ],
+     "expr": "e0527"
+    },
+    {
+     "ja": "それまでに話せなかったら、よい休暇をと伝える",
+     "frame": "If I don't catch you before ___, have a great ___!",
+     "review": false,
+     "tone": "休暇前・異動前などに先回りして挨拶する気さくな一言。catch は「つかまえて話す」の意味である。メールの結びでは In case I don't hear from you before ___, I wish you a ___. と硬くできる。",
+     "examples": [
+      "If I don't catch you before Friday, have a great weekend!",
+      "In case I don't catch you before the break, I wish you and your family a wonderful New Year."
+     ],
+     "subs": [
+      "the long weekend",
+      "your trip",
+      "the New Year"
+     ],
+     "expr": "e0528"
+    }
+   ]
+  }
+ ],
+ "backfill": [
+  {
+   "expr": "e0014",
+   "tone": "説明の最後に要点を一つに絞って言い切る型。プレゼンでもメールの結論部でも使える。口頭では The bottom line is ___. とも言う。",
+   "examples": [
+    "The key takeaway here is that most issues come from one system.",
+    "The key takeaway here is that we can cut license costs by about 20% without affecting users."
+   ],
+   "subs": [
+    "we need to act before Q2",
+    "the pilot worked",
+    "the risk is manageable"
+   ]
+  },
+  {
+   "expr": "e0015",
+   "tone": "資料の特定箇所に注目させる、やや改まった型。会議の画面共有中やメールで重要点を示すときに使う。カジュアルには I'd like to point out ___. / Take a look at ___.",
+   "examples": [
+    "I'd like to draw your attention to the red line on this chart.",
+    "I'd like to draw your attention to section 3, which outlines the changes to the approval flow."
+   ],
+   "subs": [
+    "the cost breakdown",
+    "the open risks",
+    "the revised timeline"
+   ]
+  },
+  {
+   "expr": "e0016",
+   "tone": "フォローや催促のメールを角を立てずに書き出す定番。チャットでは Just following up on ___. と短くする。",
+   "examples": [
+    "Just following up on yesterday's question about the VPN.",
+    "I'm writing to follow up on our call last week regarding the server migration schedule."
+   ],
+   "subs": [
+    "the quote you sent",
+    "my previous email",
+    "the access request"
+   ]
+  }
+ ],
+ "handoff": "3巡目の40日目。今日は感謝・お詫び・お断り（やんわり断る・代案を出す・会議）、催促・フォロー（会議後にフォローする・Outlook）、スモールトーク（年末の挨拶・Teams）を扱った。次回は会議の入り（アイスブレイク・アジェンダ確認）を会議で、相手を楽にする一言（何かあれば連絡してほしい）をOutlookで、確認・聞き返し（意図を確認する）をTeamsで扱うとよい。今日の「会議後のフォローメール」とDay 82の「キックオフ後の要点まとめメール」は性質が近いので同日に併出せず、断り・代案は Day 80・85・92 と続いたので2週間空ける。今回の再出題は e0437・e0436・e0108 とした。優先して再出題する1x項目は e0439・e0440・e0442・e0444・e0445・e0446・e0447（直近14日を外れてから）。meet you halfway は meet you half と途中で切りがちである。connect with を connect to としない。If I don't catch you は see でも通じるが、catch の方が「つかまえて話す」の感じが出て自然である。"
+}

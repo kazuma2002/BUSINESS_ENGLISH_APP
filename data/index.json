@@ -1,7 +1,7 @@
 {
  "version": 1,
  "app": "Daily Business English",
- "latestDay": 91,
+ "latestDay": 92,
  "days": [
   {
    "day": 1,
@@ -5039,11 +5039,72 @@
      ]
     }
    ]
+  },
+  {
+   "day": 92,
+   "date": "2026-12-02",
+   "file": "days/day-092.json",
+   "scenes": [
+    {
+     "title": "感謝・お詫び・お断り（グループ会社の追加レポート依頼を通話でやんわり断り、代案を出す・Day 80・85とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0437",
+       "review": true
+      },
+      {
+       "id": "e0523",
+       "review": false
+      },
+      {
+       "id": "e0524",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "催促・フォロー（ベンダーとの要件ワークショップ後にお礼と宿題を送る・Day 82・89とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0525",
+       "review": false
+      },
+      {
+       "id": "e0436",
+       "review": true
+      },
+      {
+       "id": "e0108",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "スモールトーク（年末の挨拶）から年明けの段取りへ（Day 81・89とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0526",
+       "review": false
+      },
+      {
+       "id": "e0527",
+       "review": false
+      },
+      {
+       "id": "e0528",
+       "review": false
+      }
+     ]
+    }
+   ]
   }
  ],
  "handoff": {
-  "day": 91,
-  "text": "3巡目の39日目。今日は依頼（レビューを頼む・Outlook）・日程調整（リスケをお願いする・Outlook）・進捗共有（完了を知らせる・Teams）を扱い、会議がなかったため、次回は会議を少なくとも1場面含めるとよい。次回の候補は「感謝・お詫び（やんわり断る・代案を出す）」を会議で、「催促・フォロー（会議後にフォローする）」をOutlookで、「スモールトーク（年末・休暇）」をTeamsでDay 81とは別表現で扱うこと。リスケ依頼はDay 82・91と続いたので2週間空け、今日のレビュー依頼とDay 87のレビュー依頼（Teams）は同日に併出しない。今回の再出題は e0099・e0192・e0257 とした。優先して再出題する1x項目は e0437・e0439・e0445・e0446・e0447・e0451・e0453（直近14日を外れてから）。Would you have any availability は availabilities と複数にしがちだが不可算である。Thank you for your understanding は your を落とさない方が丁寧である。anything off with は anything strange と逐語訳しがちだが、off の方が軽く自然である。"
+  "day": 92,
+  "text": "3巡目の40日目。今日は感謝・お詫び・お断り（やんわり断る・代案を出す・会議）、催促・フォロー（会議後にフォローする・Outlook）、スモールトーク（年末の挨拶・Teams）を扱った。次回は会議の入り（アイスブレイク・アジェンダ確認）を会議で、相手を楽にする一言（何かあれば連絡してほしい）をOutlookで、確認・聞き返し（意図を確認する）をTeamsで扱うとよい。今日の「会議後のフォローメール」とDay 82の「キックオフ後の要点まとめメール」は性質が近いので同日に併出せず、断り・代案は Day 80・85・92 と続いたので2週間空ける。今回の再出題は e0437・e0436・e0108 とした。優先して再出題する1x項目は e0439・e0440・e0442・e0444・e0445・e0446・e0447（直近14日を外れてから）。meet you halfway は meet you half と途中で切りがちである。connect with を connect to としない。If I don't catch you は see でも通じるが、catch の方が「つかまえて話す」の感じが出て自然である。"
  },
- "updated": "2026-12-01T10:11:20.869Z"
+ "updated": "2026-12-02T10:12:17.162Z"
 }
