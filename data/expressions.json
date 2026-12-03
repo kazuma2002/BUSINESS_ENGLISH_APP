@@ -350,9 +350,16 @@
    "days": [
     4
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "資料を添付したと伝えるメール定型。for your reference を付けると「目を通しておいて」程度の軽さになる。チャットでは I've attached ___. で足りる。",
+   "examples": [
+    "I've attached last month's report for your reference.",
+    "Please find attached the updated project plan for your reference."
+   ],
+   "subs": [
+    "the meeting notes",
+    "the draft contract",
+    "the current network diagram"
+   ]
   },
   {
    "id": "e0018",
@@ -364,9 +371,16 @@
    "days": [
     4
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "進める前にリスクや懸念を指摘しておく型。flag は「旗を立てる」感覚で、責める響きはない。",
+   "examples": [
+    "Quick one — I wanted to flag a possible license issue before we go ahead.",
+    "I wanted to flag a potential conflict with the year-end freeze before we proceed with the deployment."
+   ],
+   "subs": [
+    "a budget gap",
+    "a dependency on the HR system",
+    "a data privacy concern"
+   ]
   },
   {
    "id": "e0019",
@@ -378,9 +392,16 @@
    "days": [
     4
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "候補や案を出したあとに都合を聞く型。日程調整にも提案にも使える。",
+   "examples": [
+    "How about 3pm tomorrow? Let me know if that works for you.",
+    "I've suggested Tuesday, December 15 at 10:00 JST. Please let me know if this works for you."
+   ],
+   "subs": [
+    "the proposed format",
+    "a 30-minute slot",
+    "the revised deadline"
+   ]
   },
   {
    "id": "e0020",
@@ -6609,11 +6630,19 @@
    "channel": "会議",
    "firstDay": 78,
    "days": [
-    78
+    78,
+    93
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "本音や反対意見を促す一言。相手が言いにくそうな場面で効く。メールでは Please feel free to be candid if ___. と柔らかくする。",
+   "examples": [
+    "Don't hold back if you think the plan won't work.",
+    "Please don't hold back if you see any risks in the proposed timeline."
+   ],
+   "subs": [
+    "something doesn't add up",
+    "you disagree",
+    "the scope seems too big"
+   ]
   },
   {
    "id": "e0443",
@@ -6638,11 +6667,19 @@
    "channel": "Outlook",
    "firstDay": 78,
    "days": [
-    78
+    78,
+    93
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "本対応が終わるまでのつなぎの指示や回避策を出す型。チャットでもメールでも使える。",
+   "examples": [
+    "The fix will take a day or two. In the meantime, you can use the web version.",
+    "We expect to receive the new licenses next week. In the meantime, please use the shared account for testing."
+   ],
+   "subs": [
+    "please hold off on any changes",
+    "I'll keep you posted",
+    "feel free to use the old form"
+   ]
   },
   {
    "id": "e0445",
@@ -8031,7 +8068,154 @@
     "your trip",
     "the New Year"
    ]
+  },
+  {
+   "id": "e0529",
+   "frame": "How's ___ treating you (so far)?",
+   "ja": "（会議の冒頭で）12月はどう？順調？と軽く聞く",
+   "scene": "会議の入り（月例会議の冒頭でアイスブレイクからアジェンダ確認へ・Day 36・88とは別表現）",
+   "channel": "会議",
+   "firstDay": 93,
+   "days": [
+    93
+   ],
+   "tone": "時期・新しい環境・新ツールなどについて軽く近況を聞く雑談の入り。口頭・チャット向け。メールでは I hope ___ is going well. に寄せる。",
+   "examples": [
+    "How's the new role treating you so far?",
+    "I hope the new office is treating you well — how's the move been?"
+   ],
+   "subs": [
+    "the new year",
+    "the new system",
+    "Tokyo"
+   ]
+  },
+  {
+   "id": "e0530",
+   "frame": "We've got a lot to get through (today), so ___.",
+   "ja": "今日は議題が多いので、さっそく始めようと言う",
+   "scene": "会議の入り（月例会議の冒頭でアイスブレイクからアジェンダ確認へ・Day 36・88とは別表現）",
+   "channel": "会議",
+   "firstDay": 93,
+   "days": [
+    93
+   ],
+   "tone": "雑談を切り上げて本題に移る合図。せかす感じが出ず、全員の時間を大切にする響きになる。メールでは We have a full agenda, so ___. とする。",
+   "examples": [
+    "We've got a lot to get through, so let's keep each item to ten minutes.",
+    "We have a lot to get through on Thursday, so I'd suggest we start promptly at 9:00."
+   ],
+   "subs": [
+    "let's get started",
+    "I'll keep my update short",
+    "let's park anything off-topic"
+   ]
+  },
+  {
+   "id": "e0531",
+   "frame": "Here's where things stand on ___ (as of ___).",
+   "ja": "（週次報告の冒頭で）今日時点での状況は次のとおりだと伝える",
+   "scene": "進捗共有（週次の状況を短くメールで報告し、何かあれば連絡してほしいと添える・Day 78・87とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 93,
+   "days": [
+    93
+   ],
+   "tone": "状況報告の書き出しの定番。箇条書きの前に置くと読みやすい。チャットでは Quick status on ___: で始めてもよい。",
+   "examples": [
+    "Here's where things stand on the hiring right now.",
+    "Here's where things stand on the data migration as of the end of this week."
+   ],
+   "subs": [
+    "the budget",
+    "the vendor selection",
+    "the security review"
+   ]
+  },
+  {
+   "id": "e0532",
+   "frame": "Just drop me a line if ___.",
+   "ja": "質問や気になる点があれば気軽に連絡してほしいと添える",
+   "scene": "進捗共有（週次の状況を短くメールで報告し、何かあれば連絡してほしいと添える・Day 78・87とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 93,
+   "days": [
+    93
+   ],
+   "tone": "Please don't hesitate to reach out より気軽でくだけた締め。社内やなじみの相手向け。初対面の社外相手には Please let me know if ___. が無難である。",
+   "examples": [
+    "Just drop me a line if you need the login details again.",
+    "Just drop me a line if you have any trouble accessing the shared folder."
+   ],
+   "subs": [
+    "anything comes up",
+    "you'd like a walkthrough",
+    "the numbers don't match"
+   ]
+  },
+  {
+   "id": "e0533",
+   "frame": "Could you tell me a bit more about what ___ is for?",
+   "ja": "データを出す前に、その一覧が何に使われるのか少し教えてほしいと頼む",
+   "scene": "確認・聞き返し（依頼メールの意図と必要な範囲をメールで確認する・Day 55・86とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 93,
+   "days": [
+    93
+   ],
+   "tone": "依頼の目的を、相手を疑っている印象を与えずに聞く型。a bit more で柔らかくなる。口頭では What's ___ for, by the way? でもよい。",
+   "examples": [
+    "Could you tell me a bit more about what the report is for?",
+    "Could you tell me a bit more about what the extract will be used for, so that we can choose the right format?"
+   ],
+   "subs": [
+    "the dashboard",
+    "the extra budget",
+    "this test environment"
+   ]
+  },
+  {
+   "id": "e0534",
+   "frame": "Do you need ___, or would ___ do?",
+   "ja": "全アカウントが必要か、それともアクティブユーザーだけで足りるかを確認する",
+   "scene": "確認・聞き返し（依頼メールの意図と必要な範囲をメールで確認する・Day 55・86とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 93,
+   "days": [
+    93
+   ],
+   "tone": "必要な範囲を二択で絞る実務的な確認。would ___ do は「それで足りるか」の自然な言い方である。チャットでもメールでも使える。",
+   "examples": [
+    "Do you need the full deck, or would a one-pager do?",
+    "Do you need the final figures, or would an estimate do for now?"
+   ],
+   "subs": [
+    "the raw data / a summary",
+    "a formal quote / a rough estimate",
+    "all regions / Asia only"
+   ]
+  },
+  {
+   "id": "e0535",
+   "frame": "That way, ___.",
+   "ja": "そうすれば、必要なものだけを送れると理由を添える",
+   "scene": "確認・聞き返し（依頼メールの意図と必要な範囲をメールで確認する・Day 55・86とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 93,
+   "days": [
+    93
+   ],
+   "tone": "直前の依頼や提案の狙いを一言で添える型。お願いの押しつけ感が減る。チャット・口頭・メールのどれでも使える。",
+   "examples": [
+    "Let's share the agenda tonight. That way, everyone can prepare.",
+    "I'd suggest we fix the requirements first. That way, we can avoid rework during testing."
+   ],
+   "subs": [
+    "we won't miss anything",
+    "you don't have to wait for me",
+    "we can start testing on Monday"
+   ]
   }
  ],
- "updated": "2026-12-02T10:12:17.162Z"
+ "updated": "2026-12-03T10:11:44.773Z"
 }

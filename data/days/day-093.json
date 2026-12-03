@@ -1,0 +1,312 @@
+{
+ "version": 1,
+ "day": 93,
+ "date": "2026-12-03",
+ "scenes": [
+  {
+   "title": "会議の入り（月例会議の冒頭でアイスブレイクからアジェンダ確認へ・Day 36・88とは別表現）",
+   "channel": "会議",
+   "setting": "グループ会社（シンガポール）のIT担当MeiとDanielとの月例オンライン会議。冒頭で軽く雑談をしてから、議題が多いことを伝え、遠慮なく意見を出してほしいと促したい。",
+   "dialogue": {
+    "kind": "chat",
+    "learner": "Ken",
+    "lines": [
+     {
+      "who": "Ken",
+      "text": "Hi Mei, hi Daniel. Good to see you both."
+     },
+     {
+      "who": "Mei",
+      "text": "Hi Ken! Good to see you too."
+     },
+     {
+      "who": "Ken",
+      "text": "**How's December treating you** so far?"
+     },
+     {
+      "who": "Mei",
+      "text": "Busy, as usual. Everyone's trying to close things out before the holidays."
+     },
+     {
+      "who": "Daniel",
+      "text": "Same here. But the office party is next week, so that's something to look forward to."
+     },
+     {
+      "who": "Ken",
+      "text": "Nice. Ours is on Friday. I'm told there'll be karaoke, so wish me luck."
+     },
+     {
+      "who": "Daniel",
+      "text": "Ha, good luck! We'll want a full report."
+     },
+     {
+      "who": "Ken",
+      "text": "Deal. OK, **we've got a lot to get through today, so** let's jump in."
+     },
+     {
+      "who": "Mei",
+      "text": "Sure. Did you get the agenda I sent yesterday?"
+     },
+     {
+      "who": "Ken",
+      "text": "I did, thanks. Four items: the license renewal, the help desk handover, the audit findings, and next year's budget."
+     },
+     {
+      "who": "Daniel",
+      "text": "Can we take the audit findings first? I have to drop off at half past."
+     },
+     {
+      "who": "Ken",
+      "text": "No problem, let's start with that. And **don't hold back if** anything in the findings looks unrealistic to you."
+     },
+     {
+      "who": "Daniel",
+      "text": "Thanks. Honestly, a couple of the deadlines do look tight."
+     },
+     {
+      "who": "Ken",
+      "text": "That's exactly what we need to hear. Let me share my screen and we'll go through them one by one."
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "（会議の冒頭で）12月はどう？順調？と軽く聞く",
+     "frame": "How's ___ treating you (so far)?",
+     "review": false,
+     "tone": "時期・新しい環境・新ツールなどについて軽く近況を聞く雑談の入り。口頭・チャット向け。メールでは I hope ___ is going well. に寄せる。",
+     "examples": [
+      "How's the new role treating you so far?",
+      "I hope the new office is treating you well — how's the move been?"
+     ],
+     "subs": [
+      "the new year",
+      "the new system",
+      "Tokyo"
+     ],
+     "expr": "e0529"
+    },
+    {
+     "ja": "今日は議題が多いので、さっそく始めようと言う",
+     "frame": "We've got a lot to get through (today), so ___.",
+     "review": false,
+     "tone": "雑談を切り上げて本題に移る合図。せかす感じが出ず、全員の時間を大切にする響きになる。メールでは We have a full agenda, so ___. とする。",
+     "examples": [
+      "We've got a lot to get through, so let's keep each item to ten minutes.",
+      "We have a lot to get through on Thursday, so I'd suggest we start promptly at 9:00."
+     ],
+     "subs": [
+      "let's get started",
+      "I'll keep my update short",
+      "let's park anything off-topic"
+     ],
+     "expr": "e0530"
+    },
+    {
+     "ja": "指摘事項に非現実的なものがあれば、遠慮なく言ってほしいと伝える",
+     "frame": "Don't hold back if ___.",
+     "review": true,
+     "expr": "e0442",
+     "tone": "本音や反対意見を促す一言。相手が言いにくそうな場面で効く。メールでは Please feel free to be candid if ___. と柔らかくする。",
+     "examples": [
+      "Don't hold back if you think the plan won't work.",
+      "Please don't hold back if you see any risks in the proposed timeline."
+     ],
+     "subs": [
+      "something doesn't add up",
+      "you disagree",
+      "the scope seems too big"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "進捗共有（週次の状況を短くメールで報告し、何かあれば連絡してほしいと添える・Day 78・87とは別表現）",
+   "channel": "Outlook",
+   "setting": "グループ各社に展開中の新しい経費精算システムについて、各社の担当者へ週次の状況を短くメールで報告する。1社の遅れと当面の回避策を伝え、気軽に連絡してほしいと添えたい。",
+   "dialogue": {
+    "kind": "mail",
+    "learner": "Ken Sato",
+    "mails": [
+     {
+      "from": "Ken Sato",
+      "to": "Group company IT leads",
+      "subject": "Expense system rollout – weekly update (Dec 3)",
+      "body": "Hi all,\n\n**Here's where things stand on** the expense system rollout as of today:\n\n- Singapore and Thailand: live, no major issues reported\n- Vietnam: user training completed, go-live on Dec 10 as planned\n- Indonesia: go-live moved to Jan 14 due to a delay in the tax setting changes\n\nFor Indonesia, the vendor is working on the tax settings this week. **In the meantime,** please continue to submit expenses through the current system.\n\nWe'll also hold an open Q&A session next Tuesday for anyone who would like to join.\n\n**Just drop me a line if** you have any questions or notice anything unexpected.\n\nBest regards,\nKen"
+     },
+     {
+      "from": "Rina Hartono",
+      "to": "Ken Sato",
+      "subject": "RE: Expense system rollout – weekly update (Dec 3)",
+      "body": "Hi Ken,\n\nThanks for the clear update.\n\nUnderstood on the new date for Indonesia. I'll let our finance team know that they should keep using the current system until mid-January.\n\nOne quick question: will the Q&A session be recorded? A few of our users may not be able to join live.\n\nBest regards,\nRina"
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "（週次報告の冒頭で）今日時点での状況は次のとおりだと伝える",
+     "frame": "Here's where things stand on ___ (as of ___).",
+     "review": false,
+     "tone": "状況報告の書き出しの定番。箇条書きの前に置くと読みやすい。チャットでは Quick status on ___: で始めてもよい。",
+     "examples": [
+      "Here's where things stand on the hiring right now.",
+      "Here's where things stand on the data migration as of the end of this week."
+     ],
+     "subs": [
+      "the budget",
+      "the vendor selection",
+      "the security review"
+     ],
+     "expr": "e0531"
+    },
+    {
+     "ja": "（遅れている拠点について）それまでの間は、今のシステムで申請を続けてほしいと伝える",
+     "frame": "In the meantime, ___.",
+     "review": true,
+     "expr": "e0444",
+     "tone": "本対応が終わるまでのつなぎの指示や回避策を出す型。チャットでもメールでも使える。",
+     "examples": [
+      "The fix will take a day or two. In the meantime, you can use the web version.",
+      "We expect to receive the new licenses next week. In the meantime, please use the shared account for testing."
+     ],
+     "subs": [
+      "please hold off on any changes",
+      "I'll keep you posted",
+      "feel free to use the old form"
+     ]
+    },
+    {
+     "ja": "質問や気になる点があれば気軽に連絡してほしいと添える",
+     "frame": "Just drop me a line if ___.",
+     "review": false,
+     "tone": "Please don't hesitate to reach out より気軽でくだけた締め。社内やなじみの相手向け。初対面の社外相手には Please let me know if ___. が無難である。",
+     "examples": [
+      "Just drop me a line if you need the login details again.",
+      "Just drop me a line if you have any trouble accessing the shared folder."
+     ],
+     "subs": [
+      "anything comes up",
+      "you'd like a walkthrough",
+      "the numbers don't match"
+     ],
+     "expr": "e0532"
+    }
+   ]
+  },
+  {
+   "title": "確認・聞き返し（依頼メールの意図と必要な範囲をメールで確認する・Day 55・86とは別表現）",
+   "channel": "Outlook",
+   "setting": "グループ会社の監査担当Thomasから「全ユーザーの一覧を送ってほしい」とだけ依頼が来た。用途と必要な範囲がわからないため、送る前にメールで確認したい。",
+   "dialogue": {
+    "kind": "mail",
+    "learner": "Ken Sato",
+    "mails": [
+     {
+      "from": "Ken Sato",
+      "to": "Thomas Becker",
+      "subject": "RE: User list request",
+      "body": "Hi Thomas,\n\nThanks for your email. I'd be happy to help with this.\n\nBefore I pull the data, **could you tell me a bit more about what the list is for?** For example, is it for the annual access review, or for license planning?\n\nAlso, **do you need every account, or would active users only do?** The full list includes around 300 test and system accounts.\n\n**That way, we can** send you exactly what you need, without any extra clean-up on your side.\n\nBest regards,\nKen"
+     },
+     {
+      "from": "Thomas Becker",
+      "to": "Ken Sato",
+      "subject": "RE: User list request",
+      "body": "Hi Ken,\n\nGood question — sorry, I should have been clearer.\n\nIt's for the annual access review. Active users only would be fine, but could you include each user's department and last login date?\n\nIf possible, I'd like to have it by the end of next week.\n\nThanks,\nThomas"
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "データを出す前に、その一覧が何に使われるのか少し教えてほしいと頼む",
+     "frame": "Could you tell me a bit more about what ___ is for?",
+     "review": false,
+     "tone": "依頼の目的を、相手を疑っている印象を与えずに聞く型。a bit more で柔らかくなる。口頭では What's ___ for, by the way? でもよい。",
+     "examples": [
+      "Could you tell me a bit more about what the report is for?",
+      "Could you tell me a bit more about what the extract will be used for, so that we can choose the right format?"
+     ],
+     "subs": [
+      "the dashboard",
+      "the extra budget",
+      "this test environment"
+     ],
+     "expr": "e0533"
+    },
+    {
+     "ja": "全アカウントが必要か、それともアクティブユーザーだけで足りるかを確認する",
+     "frame": "Do you need ___, or would ___ do?",
+     "review": false,
+     "tone": "必要な範囲を二択で絞る実務的な確認。would ___ do は「それで足りるか」の自然な言い方である。チャットでもメールでも使える。",
+     "examples": [
+      "Do you need the full deck, or would a one-pager do?",
+      "Do you need the final figures, or would an estimate do for now?"
+     ],
+     "subs": [
+      "the raw data / a summary",
+      "a formal quote / a rough estimate",
+      "all regions / Asia only"
+     ],
+     "expr": "e0534"
+    },
+    {
+     "ja": "そうすれば、必要なものだけを送れると理由を添える",
+     "frame": "That way, ___.",
+     "review": false,
+     "tone": "直前の依頼や提案の狙いを一言で添える型。お願いの押しつけ感が減る。チャット・口頭・メールのどれでも使える。",
+     "examples": [
+      "Let's share the agenda tonight. That way, everyone can prepare.",
+      "I'd suggest we fix the requirements first. That way, we can avoid rework during testing."
+     ],
+     "subs": [
+      "we won't miss anything",
+      "you don't have to wait for me",
+      "we can start testing on Monday"
+     ],
+     "expr": "e0535"
+    }
+   ]
+  }
+ ],
+ "backfill": [
+  {
+   "expr": "e0017",
+   "tone": "資料を添付したと伝えるメール定型。for your reference を付けると「目を通しておいて」程度の軽さになる。チャットでは I've attached ___. で足りる。",
+   "examples": [
+    "I've attached last month's report for your reference.",
+    "Please find attached the updated project plan for your reference."
+   ],
+   "subs": [
+    "the meeting notes",
+    "the draft contract",
+    "the current network diagram"
+   ]
+  },
+  {
+   "expr": "e0018",
+   "tone": "進める前にリスクや懸念を指摘しておく型。flag は「旗を立てる」感覚で、責める響きはない。",
+   "examples": [
+    "Quick one — I wanted to flag a possible license issue before we go ahead.",
+    "I wanted to flag a potential conflict with the year-end freeze before we proceed with the deployment."
+   ],
+   "subs": [
+    "a budget gap",
+    "a dependency on the HR system",
+    "a data privacy concern"
+   ]
+  },
+  {
+   "expr": "e0019",
+   "tone": "候補や案を出したあとに都合を聞く型。日程調整にも提案にも使える。",
+   "examples": [
+    "How about 3pm tomorrow? Let me know if that works for you.",
+    "I've suggested Tuesday, December 15 at 10:00 JST. Please let me know if this works for you."
+   ],
+   "subs": [
+    "the proposed format",
+    "a 30-minute slot",
+    "the revised deadline"
+   ]
+  }
+ ],
+ "handoff": "3巡目の41日目。今日は会議の入り（アイスブレイクからアジェンダ確認・会議）、進捗共有（週次の状況報告・Outlook）、確認・聞き返し（依頼の意図と範囲を確認する・Outlook）を扱った。前回の申し送りの「相手を楽にする一言×Outlook」はDay 84、「確認・聞き返し×Teams」はDay 84と14日以内に重なるため、「何かあれば連絡してほしい」は進捗共有メールの締め（Just drop me a line if）に組み込み、意図の確認はOutlookで扱った。直近14日で未使用の組み合わせは、関係づくり×会議、スモールトーク×会議、会議の入りと締め×Teams である。次回は関係づくり（自己紹介）を会議で、会議の締め（次のアクションの確認）をTeamsで扱い、残り1場面はスモールトーク（週末・休暇）を会議で扱うとよい。ただし会議が2場面になるため、Teams・会議の2種類でよい。今日の「How's ___ treating you?」と Day 86 の「I hope ___ is off to a good start.」は同日に併出しない。今回の再出題は e0442・e0444 とした。優先して再出題する1x項目は e0439・e0440・e0445・e0446・e0447・e0450（直近14日を外れてから）。would ___ do の do を be enough と言い換えると長くなりがちである。drop me a line は社外の初対面には軽すぎるので Please let me know if に切り替える。"
+}
