@@ -1,0 +1,380 @@
+{
+ "version": 1,
+ "day": 94,
+ "date": "2026-12-04",
+ "scenes": [
+  {
+   "title": "関係づくり（新しいプロジェクトの初回会議で自己紹介する・Day 54・73とは別表現）",
+   "channel": "会議",
+   "setting": "グループ会社（シンガポール）と始まる経費精算システム刷新の初回オンライン会議。冒頭で、本社側の担当として自分の役割と連絡の取りやすい時間を伝えたい。",
+   "dialogue": {
+    "kind": "chat",
+    "learner": "Ken",
+    "lines": [
+     {
+      "who": "Mei",
+      "text": "Shall we do quick introductions before we start? Ken, would you like to go first?"
+     },
+     {
+      "who": "Ken",
+      "text": "Sure. Hi everyone, I'm Ken from the IT and DX team in Tokyo."
+     },
+     {
+      "who": "Ken",
+      "text": "**I look after the finance systems for the group companies in Asia.**"
+     },
+     {
+      "who": "Mei",
+      "text": "Great, so you'll know most of the current setup already."
+     },
+     {
+      "who": "Ken",
+      "text": "Mostly, yes. On this project, **I'll be working closely with Raj on the data migration.**"
+     },
+     {
+      "who": "Raj",
+      "text": "Looking forward to it, Ken. I'll set up a short call next week."
+     },
+     {
+      "who": "Ken",
+      "text": "Sounds good. One thing to keep in mind is the time difference."
+     },
+     {
+      "who": "Ken",
+      "text": "**Our working hours only overlap between 10 and 6 my time,** so mornings in Singapore work best."
+     },
+     {
+      "who": "Raj",
+      "text": "That's fine. Nine to eleven our time is usually quiet for me."
+     },
+     {
+      "who": "Ken",
+      "text": "Perfect. And if something's urgent outside those hours, just send me a message on Teams."
+     },
+     {
+      "who": "Mei",
+      "text": "Thanks, Ken. That's really helpful. Raj, over to you."
+     },
+     {
+      "who": "Raj",
+      "text": "Thanks. I'm Raj, and I look after the integration side here in Singapore."
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "自分はアジアのグループ会社の財務系システムを担当していると言う",
+     "frame": "I look after ___ (for ___).",
+     "review": false,
+     "tone": "自分の担当範囲を軽く言う定番の型。I'm in charge of よりも柔らかく、自己紹介の口頭・メールどちらでも使える。",
+     "examples": [
+      "I look after the help desk, so feel free to ping me anytime.",
+      "I look after IT procurement for our European subsidiaries."
+     ],
+     "subs": [
+      "the network infrastructure",
+      "vendor contracts",
+      "user onboarding"
+     ],
+     "expr": "e0536"
+    },
+    {
+     "ja": "このプロジェクトでは、データ移行でRajと密に連携すると伝える",
+     "frame": "I'll be working closely with ___ on ___.",
+     "review": false,
+     "tone": "誰と何で組むかを示し、相手に窓口のイメージを持たせる。メールでは I will be working closely with ___ と縮約を外す。",
+     "examples": [
+      "I'll be working closely with Anna on the testing.",
+      "I will be working closely with your security team on the access review."
+     ],
+     "subs": [
+      "the vendor",
+      "the local IT team",
+      "the rollout"
+     ],
+     "expr": "e0537"
+    },
+    {
+     "ja": "勤務時間が重なるのはこちらの時間で10時から6時の間だけだと伝える",
+     "frame": "Our working hours (only) overlap between ___ and ___ (my/your time).",
+     "review": true,
+     "expr": "e0440",
+     "tone": "時差を事実として示し、調整しやすい時間帯を相手に考えてもらう。only を入れると制約の強さが伝わる。",
+     "examples": [
+      "Our working hours only overlap between 4 and 6 my time.",
+      "Our working hours overlap between 9 a.m. and 11 a.m. your time, so we would suggest a meeting in that window."
+     ],
+     "subs": [
+      "8 and 10",
+      "3 and 5 your time",
+      "noon and 2"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "会議の締め（通話後にTeamsで次のアクションと担当を確認する・Day 53・84とは別表現）",
+   "channel": "Teams",
+   "setting": "ベンダーとの定例が時間切れで慌ただしく終わった。Teamsのグループチャットで、誰が何をいつまでにやるかを確定させたい。",
+   "dialogue": {
+    "kind": "chat",
+    "learner": "Ken",
+    "lines": [
+     {
+      "who": "Ken",
+      "text": "Thanks for today, everyone. Sorry we ran out of time at the end."
+     },
+     {
+      "who": "Laura",
+      "text": "No problem! It was a packed agenda."
+     },
+     {
+      "who": "Ken",
+      "text": "Just to tie up the loose ends: Laura, **could you take the lead on the test plan?**"
+     },
+     {
+      "who": "Laura",
+      "text": "Sure, I can do that. I'll share a first draft by Wednesday."
+     },
+     {
+      "who": "Ken",
+      "text": "Great, thanks. I'll handle the user list on our side."
+     },
+     {
+      "who": "Tom",
+      "text": "What about the open question on the license count?"
+     },
+     {
+      "who": "Ken",
+      "text": "Good point. **I'll put that on the agenda for next Thursday.**"
+     },
+     {
+      "who": "Tom",
+      "text": "OK. Our account manager might want to join for that one."
+     },
+     {
+      "who": "Ken",
+      "text": "That works. Hiro couldn't make it today, so **I'll make sure he knows about the new deadline.**"
+     },
+     {
+      "who": "Laura",
+      "text": "Thanks, Ken. That covers everything from my side."
+     },
+     {
+      "who": "Tom",
+      "text": "Same here. Have a good afternoon!"
+     },
+     {
+      "who": "Ken",
+      "text": "You too. Talk next week."
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "Lauraにテスト計画の取りまとめを担当してほしいと頼む",
+     "frame": "Could you take the lead on ___?",
+     "review": false,
+     "tone": "作業の主担当を丁寧に割り振る型。全部やってではなく旗振りを頼むニュアンス。メールでは Would you be able to take the lead on ___? に上げる。",
+     "examples": [
+      "Could you take the lead on the demo next week?",
+      "Would you be able to take the lead on coordinating the regional training sessions?"
+     ],
+     "subs": [
+      "the cutover plan",
+      "the user survey",
+      "the vendor follow-up"
+     ],
+     "expr": "e0538"
+    },
+    {
+     "ja": "その件は来週木曜の議題に入れておくと言う",
+     "frame": "I'll put ___ on the agenda for ___.",
+     "review": false,
+     "tone": "今ここで結論を出さず、次回に預けると明確にする。議論を打ち切る角が立たない。",
+     "examples": [
+      "Let's not get into that now — I'll put it on the agenda for Monday.",
+      "I will put the budget question on the agenda for our next steering meeting."
+     ],
+     "subs": [
+      "the access issue",
+      "the training plan",
+      "next month's review"
+     ],
+     "expr": "e0539"
+    },
+    {
+     "ja": "欠席したHiroにも新しい締切をきちんと伝えておくと言う",
+     "frame": "I'll make sure ___ knows (___).",
+     "review": true,
+     "expr": "e0450",
+     "tone": "情報の伝達を引き受けて相手を安心させる。チャットでも社外メールでもそのまま使える。",
+     "examples": [
+      "No worries, I'll make sure the team knows.",
+      "I will make sure our finance manager knows about the revised schedule."
+     ],
+     "subs": [
+      "my manager",
+      "the help desk",
+      "everyone on our side"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "スモールトーク（金曜の会議の終わりに週末の予定を話す・Day 30・59とは別表現）",
+   "channel": "会議",
+   "setting": "金曜夕方、グループ会社（ロンドン）の担当Chrisとの1対1の通話が早めに終わった。週末の予定を軽く話して気持ちよく締めたい。",
+   "dialogue": {
+    "kind": "chat",
+    "learner": "Ken",
+    "lines": [
+     {
+      "who": "Chris",
+      "text": "I think that's everything on my list. Anything else from you?"
+     },
+     {
+      "who": "Ken",
+      "text": "No, that's all from me. It's been a long week, hasn't it?"
+     },
+     {
+      "who": "Chris",
+      "text": "Tell me about it. I'm ready for the weekend."
+     },
+     {
+      "who": "Ken",
+      "text": "Same here. **I'm hoping to get out of the city this weekend.**"
+     },
+     {
+      "who": "Chris",
+      "text": "Oh nice, where are you heading?"
+     },
+     {
+      "who": "Ken",
+      "text": "Just a small hot spring town about two hours from Tokyo."
+     },
+     {
+      "who": "Chris",
+      "text": "**That sounds like just what you need after this week.**"
+     },
+     {
+      "who": "Ken",
+      "text": "Exactly. How about you? Anything planned?"
+     },
+     {
+      "who": "Chris",
+      "text": "Nothing much. My daughter has a football match on Saturday morning."
+     },
+     {
+      "who": "Ken",
+      "text": "That sounds fun. I hope they win!"
+     },
+     {
+      "who": "Chris",
+      "text": "Thanks! Anyway, it's getting late for you."
+     },
+     {
+      "who": "Ken",
+      "text": "It is. **Let's call it a week.** Have a great weekend, Chris."
+     },
+     {
+      "who": "Chris",
+      "text": "You too, Ken. Enjoy the hot springs!"
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "この週末は街を離れられたらいいなと思っていると言う",
+     "frame": "I'm hoping to ___ this ___.",
+     "review": false,
+     "tone": "予定を「できれば」の温度で話す型。確定していなくても言えるので雑談で使いやすい。",
+     "examples": [
+      "I'm hoping to catch up on some sleep this weekend.",
+      "I am hoping to finalize the contract this month, subject to legal review."
+     ],
+     "subs": [
+      "see some friends",
+      "take a day off",
+      "finish the report"
+     ],
+     "expr": "e0540"
+    },
+    {
+     "ja": "今週のあとなら、まさにそれが必要だねと共感する",
+     "frame": "That sounds like just what you need (after ___).",
+     "review": false,
+     "tone": "相手の予定に温かく共感する一言。口頭・チャット向けで、メールでは That sounds like a well-deserved break. に寄せる。",
+     "examples": [
+      "A quiet weekend? That sounds like just what you need.",
+      "A week off sounds like just what you need after such a busy quarter."
+     ],
+     "subs": [
+      "the go-live",
+      "all those late calls",
+      "the audit"
+     ],
+     "expr": "e0541"
+    },
+    {
+     "ja": "今週はこれで終わりにしようと言う",
+     "frame": "Let's call it a ___ (and ___).",
+     "review": false,
+     "tone": "作業や会議を切り上げる口語の定型。day・week・night を差し替える。メールでは使わず、口頭とチャット限定。",
+     "examples": [
+      "It's almost seven — let's call it a day.",
+      "Let's call it a night and pick this up first thing tomorrow."
+     ],
+     "subs": [
+      "day",
+      "night",
+      "week and regroup on Monday"
+     ],
+     "expr": "e0542"
+    }
+   ]
+  }
+ ],
+ "backfill": [
+  {
+   "expr": "e0020",
+   "tone": "返信や対応の遅れを冒頭で短く詫びる型。社内チャットでは Sorry for the slow reply. に下げる。",
+   "examples": [
+    "Apologies for the delay in getting back to you!",
+    "Apologies for the delay in sending over the revised proposal."
+   ],
+   "subs": [
+    "replying",
+    "confirming the dates",
+    "sharing the minutes"
+   ]
+  },
+  {
+   "expr": "e0021",
+   "tone": "脱線した話題をいったん脇に置く会議進行の型。否定せずに保留できる。",
+   "examples": [
+    "Let's park the pricing question and circle back to it later.",
+    "I suggest we park the data retention issue and circle back to it once legal has reviewed it."
+   ],
+   "subs": [
+    "the naming discussion",
+    "the second phase",
+    "the reporting format"
+   ]
+  },
+  {
+   "expr": "e0022",
+   "tone": "次の議題に移る前に懸念を拾う型。発言しにくい参加者に場を開く。",
+   "examples": [
+    "Before we move on, does anyone have concerns about the timeline?",
+    "Before we move on, does anyone have any concerns about the proposed access policy?"
+   ],
+   "subs": [
+    "the budget",
+    "the cutover date",
+    "the new workflow"
+   ]
+  }
+ ],
+ "handoff": "3巡目の42日目。今日は関係づくり（初回会議での自己紹介・会議）、会議の締め（通話後に次のアクションと担当を確認・Teams）、スモールトーク（金曜の週末の予定・会議）を扱った。前回の申し送りどおり、会議2場面＋Teams1場面とした。直近14日で未使用の組み合わせは、日程調整×Teams（Day 82を除く）、催促・フォロー×会議、依頼×会議（Day 83が外れた後）、相手を楽にする一言×Teams（Day 88が外れた後）である。次回は催促・フォロー（やんわり進捗を聞く）を会議で、依頼（資料提供）をOutlookで、日程調整（時差を踏まえる）をTeamsで扱うとよい。今日の「Let's call it a ___.」は Day 90 の「Let's leave it there for today」と同日に併出しない。今回の再出題は e0440・e0450 とした。優先して再出題する1x項目は e0439・e0445・e0446・e0447・e0451・e0452（直近14日を外れてから）。call it a day はメールでは使わず、口頭・チャット限定と念押しする。I look after は I'm in charge of より柔らかいことを意識させる。"
+}

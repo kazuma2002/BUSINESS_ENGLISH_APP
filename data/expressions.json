@@ -414,9 +414,16 @@
     4,
     22
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "返信や対応の遅れを冒頭で短く詫びる型。社内チャットでは Sorry for the slow reply. に下げる。",
+   "examples": [
+    "Apologies for the delay in getting back to you!",
+    "Apologies for the delay in sending over the revised proposal."
+   ],
+   "subs": [
+    "replying",
+    "confirming the dates",
+    "sharing the minutes"
+   ]
   },
   {
    "id": "e0021",
@@ -428,9 +435,16 @@
    "days": [
     6
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "脱線した話題をいったん脇に置く会議進行の型。否定せずに保留できる。",
+   "examples": [
+    "Let's park the pricing question and circle back to it later.",
+    "I suggest we park the data retention issue and circle back to it once legal has reviewed it."
+   ],
+   "subs": [
+    "the naming discussion",
+    "the second phase",
+    "the reporting format"
+   ]
   },
   {
    "id": "e0022",
@@ -442,9 +456,16 @@
    "days": [
     6
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "次の議題に移る前に懸念を拾う型。発言しにくい参加者に場を開く。",
+   "examples": [
+    "Before we move on, does anyone have concerns about the timeline?",
+    "Before we move on, does anyone have any concerns about the proposed access policy?"
+   ],
+   "subs": [
+    "the budget",
+    "the cutover date",
+    "the new workflow"
+   ]
   },
   {
    "id": "e0023",
@@ -6601,11 +6622,19 @@
    "channel": "Teams",
    "firstDay": 78,
    "days": [
-    78
+    78,
+    94
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "時差を事実として示し、調整しやすい時間帯を相手に考えてもらう。only を入れると制約の強さが伝わる。",
+   "examples": [
+    "Our working hours only overlap between 4 and 6 my time.",
+    "Our working hours overlap between 9 a.m. and 11 a.m. your time, so we would suggest a meeting in that window."
+   ],
+   "subs": [
+    "8 and 10",
+    "3 and 5 your time",
+    "noon and 2"
+   ]
   },
   {
    "id": "e0441",
@@ -6761,11 +6790,19 @@
    "channel": "Teams",
    "firstDay": 79,
    "days": [
-    79
+    79,
+    94
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "情報の伝達を引き受けて相手を安心させる。チャットでも社外メールでもそのまま使える。",
+   "examples": [
+    "No worries, I'll make sure the team knows.",
+    "I will make sure our finance manager knows about the revised schedule."
+   ],
+   "subs": [
+    "my manager",
+    "the help desk",
+    "everyone on our side"
+   ]
   },
   {
    "id": "e0451",
@@ -8215,7 +8252,154 @@
     "you don't have to wait for me",
     "we can start testing on Monday"
    ]
+  },
+  {
+   "id": "e0536",
+   "frame": "I look after ___ (for ___).",
+   "ja": "自分はアジアのグループ会社の財務系システムを担当していると言う",
+   "scene": "関係づくり（新しいプロジェクトの初回会議で自己紹介する・Day 54・73とは別表現）",
+   "channel": "会議",
+   "firstDay": 94,
+   "days": [
+    94
+   ],
+   "tone": "自分の担当範囲を軽く言う定番の型。I'm in charge of よりも柔らかく、自己紹介の口頭・メールどちらでも使える。",
+   "examples": [
+    "I look after the help desk, so feel free to ping me anytime.",
+    "I look after IT procurement for our European subsidiaries."
+   ],
+   "subs": [
+    "the network infrastructure",
+    "vendor contracts",
+    "user onboarding"
+   ]
+  },
+  {
+   "id": "e0537",
+   "frame": "I'll be working closely with ___ on ___.",
+   "ja": "このプロジェクトでは、データ移行でRajと密に連携すると伝える",
+   "scene": "関係づくり（新しいプロジェクトの初回会議で自己紹介する・Day 54・73とは別表現）",
+   "channel": "会議",
+   "firstDay": 94,
+   "days": [
+    94
+   ],
+   "tone": "誰と何で組むかを示し、相手に窓口のイメージを持たせる。メールでは I will be working closely with ___ と縮約を外す。",
+   "examples": [
+    "I'll be working closely with Anna on the testing.",
+    "I will be working closely with your security team on the access review."
+   ],
+   "subs": [
+    "the vendor",
+    "the local IT team",
+    "the rollout"
+   ]
+  },
+  {
+   "id": "e0538",
+   "frame": "Could you take the lead on ___?",
+   "ja": "Lauraにテスト計画の取りまとめを担当してほしいと頼む",
+   "scene": "会議の締め（通話後にTeamsで次のアクションと担当を確認する・Day 53・84とは別表現）",
+   "channel": "Teams",
+   "firstDay": 94,
+   "days": [
+    94
+   ],
+   "tone": "作業の主担当を丁寧に割り振る型。全部やってではなく旗振りを頼むニュアンス。メールでは Would you be able to take the lead on ___? に上げる。",
+   "examples": [
+    "Could you take the lead on the demo next week?",
+    "Would you be able to take the lead on coordinating the regional training sessions?"
+   ],
+   "subs": [
+    "the cutover plan",
+    "the user survey",
+    "the vendor follow-up"
+   ]
+  },
+  {
+   "id": "e0539",
+   "frame": "I'll put ___ on the agenda for ___.",
+   "ja": "その件は来週木曜の議題に入れておくと言う",
+   "scene": "会議の締め（通話後にTeamsで次のアクションと担当を確認する・Day 53・84とは別表現）",
+   "channel": "Teams",
+   "firstDay": 94,
+   "days": [
+    94
+   ],
+   "tone": "今ここで結論を出さず、次回に預けると明確にする。議論を打ち切る角が立たない。",
+   "examples": [
+    "Let's not get into that now — I'll put it on the agenda for Monday.",
+    "I will put the budget question on the agenda for our next steering meeting."
+   ],
+   "subs": [
+    "the access issue",
+    "the training plan",
+    "next month's review"
+   ]
+  },
+  {
+   "id": "e0540",
+   "frame": "I'm hoping to ___ this ___.",
+   "ja": "この週末は街を離れられたらいいなと思っていると言う",
+   "scene": "スモールトーク（金曜の会議の終わりに週末の予定を話す・Day 30・59とは別表現）",
+   "channel": "会議",
+   "firstDay": 94,
+   "days": [
+    94
+   ],
+   "tone": "予定を「できれば」の温度で話す型。確定していなくても言えるので雑談で使いやすい。",
+   "examples": [
+    "I'm hoping to catch up on some sleep this weekend.",
+    "I am hoping to finalize the contract this month, subject to legal review."
+   ],
+   "subs": [
+    "see some friends",
+    "take a day off",
+    "finish the report"
+   ]
+  },
+  {
+   "id": "e0541",
+   "frame": "That sounds like just what you need (after ___).",
+   "ja": "今週のあとなら、まさにそれが必要だねと共感する",
+   "scene": "スモールトーク（金曜の会議の終わりに週末の予定を話す・Day 30・59とは別表現）",
+   "channel": "会議",
+   "firstDay": 94,
+   "days": [
+    94
+   ],
+   "tone": "相手の予定に温かく共感する一言。口頭・チャット向けで、メールでは That sounds like a well-deserved break. に寄せる。",
+   "examples": [
+    "A quiet weekend? That sounds like just what you need.",
+    "A week off sounds like just what you need after such a busy quarter."
+   ],
+   "subs": [
+    "the go-live",
+    "all those late calls",
+    "the audit"
+   ]
+  },
+  {
+   "id": "e0542",
+   "frame": "Let's call it a ___ (and ___).",
+   "ja": "今週はこれで終わりにしようと言う",
+   "scene": "スモールトーク（金曜の会議の終わりに週末の予定を話す・Day 30・59とは別表現）",
+   "channel": "会議",
+   "firstDay": 94,
+   "days": [
+    94
+   ],
+   "tone": "作業や会議を切り上げる口語の定型。day・week・night を差し替える。メールでは使わず、口頭とチャット限定。",
+   "examples": [
+    "It's almost seven — let's call it a day.",
+    "Let's call it a night and pick this up first thing tomorrow."
+   ],
+   "subs": [
+    "day",
+    "night",
+    "week and regroup on Monday"
+   ]
   }
  ],
- "updated": "2026-12-03T10:11:44.773Z"
+ "updated": "2026-12-04T10:10:52.561Z"
 }
