@@ -478,9 +478,16 @@
     6,
     18
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "会議の終盤で認識のずれを防ぐ型。Let's make sure で全員を巻き込む。メールでは I'd like to make sure we're aligned on ___. に寄せる。",
+   "examples": [
+    "Let's make sure we're aligned on the owners before we wrap up.",
+    "Before we close the meeting, let's make sure we're aligned on the scope of phase two."
+   ],
+   "subs": [
+    "the deadlines",
+    "next steps",
+    "who's sending the summary"
+   ]
   },
   {
    "id": "e0024",
@@ -492,9 +499,16 @@
    "days": [
     6
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "時間不足を理由に議題を飛ばす進行役の型。a bit で柔らかくし、fast-forward で軽い口調を保つ。口頭向けで、メールでは使わない。",
+   "examples": [
+    "We're running a bit short on time, so let's fast-forward to the budget.",
+    "We're running a bit short on time, so let's fast-forward to the decisions we need from today."
+   ],
+   "subs": [
+    "the open issues",
+    "the last slide",
+    "action items"
+   ]
   },
   {
    "id": "e0025",
@@ -506,9 +520,16 @@
    "days": [
     6
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "参加者全員に順番に発言を促す進行の型。オンライン会議では go around the room をそのまま使ってよい。発言の少ない人を拾うのに向く。",
+   "examples": [
+    "Let's go around the room — does anyone have input on the new template?",
+    "Let's go around the room quickly — does anyone have input on the proposed timeline?"
+   ],
+   "subs": [
+    "the vendor shortlist",
+    "the draft policy",
+    "the rollout order"
+   ]
   },
   {
    "id": "e0026",
@@ -2328,11 +2349,19 @@
    "channel": "Teams",
    "firstDay": 29,
    "days": [
-    29
+    29,
+    95
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "初対面の相手に、紹介者の名前で信頼を借りて切り出す定番の型。メールの冒頭向け。Teamsでは ___ said you'd be the right person to ask about ___. と崩してもよい。",
+   "examples": [
+    "Hi Jun, Maria suggested I reach out to you about the VPN setup.",
+    "Dear Mr. Tan, Ms. Lim suggested I reach out to you about the licensing terms for the Singapore office."
+   ],
+   "subs": [
+    "the backup policy",
+    "the onboarding process",
+    "the local tax requirements"
+   ]
   },
   {
    "id": "e0149",
@@ -6608,11 +6637,19 @@
    "channel": "Teams",
    "firstDay": 78,
    "days": [
-    78
+    78,
+    95
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "時差のある相手に、換算を相手に任せて確認する型。押しつけ感がない。メールでも同じ形で使える。",
+   "examples": [
+    "What time would 9 a.m. Tokyo be for you?",
+    "What time would 4 p.m. JST be for you? I want to make sure it is within your working hours."
+   ],
+   "subs": [
+    "noon my time",
+    "the end of our day",
+    "8 a.m. Monday"
+   ]
   },
   {
    "id": "e0440",
@@ -6746,11 +6783,19 @@
    "channel": "会議",
    "firstDay": 79,
    "days": [
-    79
+    79,
+    95
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "進捗を軽く尋ねる定番の型。主語が we なので相手を責める響きがない。メールでは Could you let me know where things stand with ___? に上げる。",
+   "examples": [
+    "Where are we with the access requests?",
+    "Where are we with the contract renewal? We would like to close it before the end of the month."
+   ],
+   "subs": [
+    "the invoice",
+    "the security review",
+    "the data mapping"
+   ]
   },
   {
    "id": "e0448",
@@ -8399,7 +8444,133 @@
     "night",
     "week and regroup on Monday"
    ]
+  },
+  {
+   "id": "e0543",
+   "frame": "Do you have a rough idea of when ___?",
+   "ja": "それがいつ頃終わりそうか、おおよその見通しを聞く",
+   "scene": "催促・フォロー（ベンダーとの定例で遅れている作業の進捗をやんわり聞く・Day 42・79とは別表現）",
+   "channel": "会議",
+   "firstDay": 95,
+   "days": [
+    95
+   ],
+   "tone": "確約ではなく目安を求めるので、相手が答えやすい。rough を入れることで催促の圧が下がる。チャット・メール両用。",
+   "examples": [
+    "Do you have a rough idea of when you'll be back?",
+    "Do you have a rough idea of when the revised proposal will be ready?"
+   ],
+   "subs": [
+    "the fix will be deployed",
+    "we'll get the quote",
+    "the licenses will arrive"
+   ]
+  },
+  {
+   "id": "e0544",
+   "frame": "Just so we can plan on our side, ___.",
+   "ja": "こちらの段取りのために、月曜までに知らせてほしいと理由を添えて頼む",
+   "scene": "催促・フォロー（ベンダーとの定例で遅れている作業の進捗をやんわり聞く・Day 42・79とは別表現）",
+   "channel": "会議",
+   "firstDay": 95,
+   "days": [
+    95
+   ],
+   "tone": "依頼の理由を『こちらの都合』として先に置き、催促を情報共有のお願いに変える。社内外どちらでも角が立たない。",
+   "examples": [
+    "Just so we can plan on our side, roughly how many users are we talking about?",
+    "Just so we can plan on our side, could you confirm the go-live date by Friday?"
+   ],
+   "subs": [
+    "could you share the draft schedule",
+    "will you need any support from us",
+    "how long will the downtime be"
+   ]
+  },
+  {
+   "id": "e0545",
+   "frame": "I don't mind ___ if it helps.",
+   "ja": "助かるなら自分が遅くまで残るのは構わないと申し出る",
+   "scene": "日程調整（東京・ロンドン・シンガポールの3拠点で通話時間を決める・Day 28・78とは別表現）",
+   "channel": "Teams",
+   "firstDay": 95,
+   "days": [
+    95
+   ],
+   "tone": "自分が負担を引き受ける申し出を軽く言う型。恩着せがましくならない。メールでは I'm happy to ___ if that helps. に寄せる。",
+   "examples": [
+    "I don't mind taking the notes if it helps.",
+    "I don't mind joining the call from home in the evening if it helps with the time difference."
+   ],
+   "subs": [
+    "starting early",
+    "covering the first session",
+    "sending out the minutes"
+   ]
+  },
+  {
+   "id": "e0546",
+   "frame": "How about we alternate ___ so (that) ___?",
+   "ja": "毎回同じ人が早朝にならないよう、時間枠を交互にしようと提案する",
+   "scene": "日程調整（東京・ロンドン・シンガポールの3拠点で通話時間を決める・Day 28・78とは別表現）",
+   "channel": "Teams",
+   "firstDay": 95,
+   "days": [
+    95
+   ],
+   "tone": "公平さを理由に交互案を出す提案の型。How about we ___? で柔らかく持ちかけ、so that で目的を添える。チャット・会議・メールのいずれでも使える。",
+   "examples": [
+    "How about we alternate who runs the stand-up so it's not always you?",
+    "How about we alternate the meeting location between Tokyo and Singapore so that travel is shared fairly?"
+   ],
+   "subs": [
+    "who takes the minutes",
+    "the meeting time",
+    "who hosts the review"
+   ]
+  },
+  {
+   "id": "e0547",
+   "frame": "I'm trying to get a clearer picture of ___ (before ___).",
+   "ja": "業者と話す前に、今の構成をもっとはっきり把握したいと目的を伝える",
+   "scene": "依頼（紹介された初めての相手に現行システムの資料を頼む・Day 81・91とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 95,
+   "days": [
+    95
+   ],
+   "tone": "依頼の背景を『理解したい』という形で示す型。相手に何かを押しつける響きがなく、情報提供を頼む前置きに向く。口頭・メール両用。",
+   "examples": [
+    "I'm just trying to get a clearer picture of who uses this tool.",
+    "I am trying to get a clearer picture of the current licensing costs before the budget meeting."
+   ],
+   "subs": [
+    "the approval flow",
+    "where the data comes from",
+    "the current workload"
+   ]
+  },
+  {
+   "id": "e0548",
+   "frame": "Anything you could share on ___ would be a big help.",
+   "ja": "現行環境について共有してもらえるものなら何でも大いに助かると伝える",
+   "scene": "依頼（紹介された初めての相手に現行システムの資料を頼む・Day 81・91とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 95,
+   "days": [
+    95
+   ],
+   "tone": "完璧な資料を求めず、手元にあるものでよいと伝えて相手の負担を下げる型。Even a rough ___ would be fine. と組み合わせやすい。チャットでは Anything on ___ would help. に縮める。",
+   "examples": [
+    "Anything you could share on last year's rollout would be a big help.",
+    "Anything you could share on the lessons learned from your migration would be a big help to our team."
+   ],
+   "subs": [
+    "the vendor's pricing",
+    "past incidents",
+    "your testing approach"
+   ]
   }
  ],
- "updated": "2026-12-04T10:10:52.561Z"
+ "updated": "2026-12-05T10:11:31.040Z"
 }
