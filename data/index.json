@@ -1,7 +1,7 @@
 {
  "version": 1,
  "app": "Daily Business English",
- "latestDay": 95,
+ "latestDay": 96,
  "days": [
   {
    "day": 1,
@@ -5283,11 +5283,72 @@
      ]
     }
    ]
+  },
+  {
+   "day": 96,
+   "date": "2026-12-06",
+   "file": "days/day-096.json",
+   "scenes": [
+    {
+     "title": "会議の入り（グループ会社との月次レビューの前日にアジェンダを送り、準備と追加議題を頼む・Day 79・93とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0549",
+       "review": false
+      },
+      {
+       "id": "e0446",
+       "review": true
+      },
+      {
+       "id": "e0550",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "会議の入り（開始直前にTeamsで遅れると伝え、先に始めてもらう・Day 88・93とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0551",
+       "review": false
+      },
+      {
+       "id": "e0552",
+       "review": false
+      },
+      {
+       "id": "e0553",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "相手を楽にする一言（通話の終わりに、頼んだ作業は急ぎでないと伝える・Day 82・84とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0086",
+       "review": true
+      },
+      {
+       "id": "e0218",
+       "review": true
+      },
+      {
+       "id": "e0554",
+       "review": false
+      }
+     ]
+    }
+   ]
   }
  ],
  "handoff": {
-  "day": 95,
-  "text": "3巡目の43日目。今日は催促・フォロー（定例で遅れている作業の進捗をやんわり聞く・会議）、日程調整（3拠点で通話時間を決める・Teams）、依頼（紹介された初めての相手に資料を頼む・Outlook）を扱った。Outlookの組み合わせは直近14日ですべて使用済みだったため、申し送りどおり依頼を選び、状況を『紹介経由の初対面』に変えた。次回は Day 81・82 が窓から外れるので、会議の締め（要点まとめメール）×Outlook、スモールトーク×会議以外（休暇明け・年末の話題）を候補とし、相手を楽にする一言×会議（Day 82が外れた後）も扱うとよい。今日の「Do you have a rough idea of when ___?」は Day 42・89 の「Even a rough ___ would be fine.」と同日に併出しない。「I don't mind ___ if it helps.」は e0332「That'd be ___ my time, which ___.」と同じ場面で並べると負担の話が重なるので分ける。今回の再出題は e0447・e0439・e0148 とした。優先して再出題する1x項目は e0445・e0446・e0451・e0452・e0157。rough idea は確約を求めない聞き方であり、by when? と直接聞くより圧が低いことを意識させる。"
+  "day": 96,
+  "text": "3巡目の44日目。今日は会議の入り（前日にアジェンダを送り準備と追加議題を頼む・Outlook）、会議の入り（開始直前に遅れると伝え先に始めてもらう・Teams）、相手を楽にする一言（頼んだ作業は急ぎでないと伝える・会議）を扱った。直近14日で未使用の場面×チャネルは会議の入り×Teams／Outlookだけだったため両方を使い、残り1枠は窓から外れる直前の Day 82 の組み合わせ（相手を楽にする一言×会議）を選んだ。次回は Day 83 が外れるので、依頼×会議、催促・フォロー×Teams、感謝・お詫び×Outlook を候補とし、Day 84 が外れる確認・聞き返し×Teams も次々回に回すとよい。今日の「There's no hard deadline for ___」は e0086（There's no rush on ___）と同日に出したので、次回以降は片方ずつ再出題する。「Feel free to go ahead and ___ without me.」は e0515「Feel free to ___ at your own pace.」と同じ場面に並べない。今回の再出題は e0446・e0086・e0218 とした。優先して再出題する1x項目は e0445・e0451・e0452・e0157・e0173。running late は言い訳を足さずに使えること、I'm having trouble ___ は can't より柔らかいことを意識させる。"
  },
- "updated": "2026-12-05T10:11:31.040Z"
+ "updated": "2026-12-06T10:11:50.204Z"
 }

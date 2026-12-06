@@ -1,0 +1,356 @@
+{
+ "version": 1,
+ "day": 96,
+ "date": "2026-12-06",
+ "scenes": [
+  {
+   "title": "会議の入り（グループ会社との月次レビューの前日にアジェンダを送り、準備と追加議題を頼む・Day 79・93とは別表現）",
+   "channel": "Outlook",
+   "setting": "明日はシンガポールのグループ会社と月次ITレビューがある。ケンが前日にアジェンダを送り、事前に資料へ目を通してもらうことと、追加したい議題があれば知らせてもらうことを頼みたい。",
+   "dialogue": {
+    "kind": "mail",
+    "learner": "Ken",
+    "mails": [
+     {
+      "from": "Ken",
+      "to": "Mei Lin",
+      "subject": "Agenda for tomorrow's monthly IT review",
+      "body": "Hi Mei Lin,\n\nAhead of tomorrow's monthly IT review (10:00 SGT / 11:00 JST), here is a short agenda:\n\n1. Updates since last month (10 min)\n2. Laptop replacement plan for 2027 (20 min)\n3. Security training completion rates (10 min)\n4. AOB (5 min)\n\nI've attached the draft replacement plan. **If you get a chance to look at it beforehand, that would really help** us use the time well.\n\nFor item 2, **please come prepared to share** a rough headcount for your team next year, as that will affect the number of devices we order.\n\n**If there's anything else you'd like to raise, just let me know by the end of today** and I'll add it to the list.\n\nThanks, and talk tomorrow.\n\nBest regards,\nKen"
+     },
+     {
+      "from": "Mei Lin",
+      "to": "Ken",
+      "subject": "RE: Agenda for tomorrow's monthly IT review",
+      "body": "Hi Ken,\n\nThanks for sending this through. I'll go through the replacement plan this afternoon.\n\nI should have the headcount numbers from HR by tomorrow morning, so I'll bring those along.\n\nOne thing I'd like to add, if possible: a quick update on the Wi-Fi issues in our Jurong office. Five minutes should be enough.\n\nSee you tomorrow.\n\nBest,\nMei Lin"
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "事前に添付資料に目を通してもらえると助かると、押し付けずに頼む",
+     "frame": "If you get a chance to look at ___ beforehand, ___.",
+     "review": false,
+     "tone": "事前準備を「もし時間があれば」と柔らかく頼む型。義務にしないので社外や目上にも使える。チャットでは If you get a chance to skim ___ before the call, great. くらいに縮める。",
+     "examples": [
+      "If you get a chance to look at the slides beforehand, great — if not, I'll walk you through them.",
+      "If you get a chance to look at the attached proposal beforehand, it would make our discussion on Thursday much more productive."
+     ],
+     "subs": [
+      "the draft",
+      "the test results",
+      "the comparison table"
+     ],
+     "expr": "e0549"
+    },
+    {
+     "ja": "第2項目に備えて、来年のおおよその人数を持ってきてほしいと頼む",
+     "frame": "Please come prepared to ___.",
+     "review": true,
+     "expr": "e0446",
+     "tone": "会議前に「これを用意して来てほしい」とはっきり伝える型。依頼としては明確だが失礼ではない。チャットなら Could you bring ___ to the call? の方が軽い。",
+     "examples": [
+      "Please come prepared to talk through your top three issues — we'll go round the table.",
+      "Please come prepared to share your team's priorities for Q1, so that we can agree on the overall plan."
+     ],
+     "subs": [
+      "share your feedback",
+      "discuss the budget",
+      "walk us through the timeline"
+     ]
+    },
+    {
+     "ja": "ほかに取り上げたい点があれば、今日中に知らせてほしいと伝える",
+     "frame": "If there's anything else you'd like to raise, (just) let me know by ___.",
+     "review": false,
+     "tone": "議題を相手からも募る締めの一文。期限を添えると相手が動きやすい。会議中の口頭なら Is there anything else anyone wants to raise? に変わる。",
+     "examples": [
+      "If there's anything else you'd like to raise, just let me know by lunchtime.",
+      "If there's anything else you would like to raise at the steering committee, please let me know by Wednesday so I can update the agenda."
+     ],
+     "subs": [
+      "the end of the day",
+      "Friday",
+      "noon tomorrow"
+     ],
+     "expr": "e0550"
+    }
+   ]
+  },
+  {
+   "title": "会議の入り（開始直前にTeamsで遅れると伝え、先に始めてもらう・Day 88・93とは別表現）",
+   "channel": "Teams",
+   "setting": "ケンは前の会議が長引き、ベンダーとの定例に間に合いそうにない。社内の同僚ソフィアにTeamsで連絡し、先に始めてもらう。その後、接続がうまくいかず招待リンクの再送を頼む。",
+   "dialogue": {
+    "kind": "chat",
+    "learner": "Ken",
+    "lines": [
+     {
+      "who": "Ken",
+      "text": "Hi Sofia, quick one — my previous meeting is overrunning."
+     },
+     {
+      "who": "Sofia",
+      "text": "No problem. Are you still joining the vendor call at 3?"
+     },
+     {
+      "who": "Ken",
+      "text": "Yes, but **I'm running about ten minutes late.** Sorry about that."
+     },
+     {
+      "who": "Sofia",
+      "text": "That's fine. Do you want me to tell them to wait?"
+     },
+     {
+      "who": "Ken",
+      "text": "No need. **Feel free to go ahead and start without me.** The first item is yours anyway."
+     },
+     {
+      "who": "Sofia",
+      "text": "True. I'll do the status update and leave the budget part for you."
+     },
+     {
+      "who": "Ken",
+      "text": "Perfect, thanks. I'll jump in as soon as I can."
+     },
+     {
+      "who": "Sofia",
+      "text": "Sounds good. See you soon."
+     },
+     {
+      "who": "Ken",
+      "text": "OK, I'm out. **I'm having trouble joining, though — could you resend the link?**"
+     },
+     {
+      "who": "Sofia",
+      "text": "Sure, here you go. It's the same one as last week."
+     },
+     {
+      "who": "Ken",
+      "text": "Thanks. Ah, I was clicking on the old invite. Joining now."
+     },
+     {
+      "who": "Sofia",
+      "text": "Great. We're just finishing the status update."
+     },
+     {
+      "who": "Ken",
+      "text": "Did I miss anything important?"
+     },
+     {
+      "who": "Sofia",
+      "text": "Not really. They confirmed the go-live date, that's all."
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "10分ほど遅れると、開始前にさっと伝える",
+     "frame": "I'm running about ___ late(, sorry).",
+     "review": false,
+     "tone": "遅刻の連絡の定番。running late は「予定より押している」というニュアンスで、言い訳を足さなくてよい。メールなら I'm afraid I'm running about ___ late. と I'm afraid を足す。",
+     "examples": [
+      "I'm running about five minutes late — just getting off another call.",
+      "I'm afraid I'm running about fifteen minutes late due to a train delay, but I'll join as soon as I can."
+     ],
+     "subs": [
+      "five minutes",
+      "a quarter of an hour",
+      "half an hour"
+     ],
+     "expr": "e0551"
+    },
+    {
+     "ja": "自分を待たずに先に始めてほしいと伝える",
+     "frame": "Feel free to go ahead and ___ without me.",
+     "review": false,
+     "tone": "相手に遠慮させないための一言。Feel free で「どうぞ気にせず」の温度になる。メールでもそのまま使えるが、Please don't wait for me. と並べてもよい。",
+     "examples": [
+      "Feel free to go ahead and order without me — I'll be there in ten.",
+      "If I'm not online by 10:05, please feel free to go ahead and start the review without me."
+     ],
+     "subs": [
+      "start",
+      "cover the first item",
+      "make the decision"
+     ],
+     "expr": "e0552"
+    },
+    {
+     "ja": "うまく参加できないので、リンクを送り直してほしいと頼む",
+     "frame": "I'm having trouble ___ — could you ___?",
+     "review": false,
+     "tone": "「うまくいかない」を責めずに伝え、すぐ具体的な依頼につなげる型。can't より柔らかい。メールでは I seem to be having trouble ___. と seem を足すとさらに穏やか。",
+     "examples": [
+      "I'm having trouble hearing you — could you move closer to the mic?",
+      "I seem to be having trouble opening the file you sent — could you share it via SharePoint instead?"
+     ],
+     "subs": [
+      "joining the call",
+      "accessing the folder",
+      "sharing my screen"
+     ],
+     "expr": "e0553"
+    }
+   ]
+  },
+  {
+   "title": "相手を楽にする一言（通話の終わりに、頼んだ作業は急ぎでないと伝える・Day 82・84とは別表現）",
+   "channel": "会議",
+   "setting": "英国のグループ会社のトムとの定例の終わり。不要なライセンスの棚卸しを頼んだが、トムは月末の締めで忙しい。急ぎではないこと、本業を優先してほしいことを伝えたい。",
+   "dialogue": {
+    "kind": "chat",
+    "learner": "Ken",
+    "lines": [
+     {
+      "who": "Ken",
+      "text": "One last thing before we go, Tom. Could you help us with the license review?"
+     },
+     {
+      "who": "Tom",
+      "text": "Sure. What do you need from us?"
+     },
+     {
+      "who": "Ken",
+      "text": "Just a list of users who haven't logged in for three months or more."
+     },
+     {
+      "who": "Tom",
+      "text": "OK. I can pull that from the admin console. When do you need it by?"
+     },
+     {
+      "who": "Ken",
+      "text": "**There's no rush on the list — whenever you get a chance is fine.**"
+     },
+     {
+      "who": "Tom",
+      "text": "That's good to hear, because it's month-end close here next week."
+     },
+     {
+      "who": "Ken",
+      "text": "Of course. **Don't let this get in the way of your month-end work.**"
+     },
+     {
+      "who": "Tom",
+      "text": "Thanks. Would mid-January be OK?"
+     },
+     {
+      "who": "Ken",
+      "text": "That works. **There's no hard deadline for this, so** mid-January is perfect."
+     },
+     {
+      "who": "Tom",
+      "text": "Great. Should I send it to you or put it in the shared folder?"
+     },
+     {
+      "who": "Ken",
+      "text": "The shared folder is fine. I'll pick it up from there."
+     },
+     {
+      "who": "Tom",
+      "text": "Will do. Anything else?"
+     },
+     {
+      "who": "Ken",
+      "text": "No, that's everything. Good luck with month-end!"
+     },
+     {
+      "who": "Tom",
+      "text": "Thanks, Ken. Speak soon."
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "リストは急がないので、手が空いたときでいいと伝える",
+     "frame": "There's no rush on ___ — whenever you get a chance is fine.",
+     "review": true,
+     "expr": "e0086",
+     "tone": "急ぎでないことをはっきり伝える定番。相手の都合に委ねる柔らかさがある。メールでは There's no rush on this — any time before ___ would be fine. と目安を添えてもよい。",
+     "examples": [
+      "There's no rush on the slides — whenever you get a chance is fine.",
+      "There's no rush on the feedback; whenever you get a chance over the next couple of weeks is fine."
+     ],
+     "subs": [
+      "the review",
+      "the numbers",
+      "the write-up"
+     ]
+    },
+    {
+     "ja": "この作業のせいで月末の業務に支障が出ないようにしてほしいと伝える",
+     "frame": "Don't let ___ get in the way of ___.",
+     "review": true,
+     "expr": "e0218",
+     "tone": "相手の本業を優先してよいと伝える気遣いの型。命令形だが実際は「気にしないで」に近い。メールでは Please don't let ___ get in the way of ___. と Please を付ける。",
+     "examples": [
+      "Don't let my request get in the way of the release — that comes first.",
+      "Please don't let this survey get in the way of your year-end priorities; it can wait until January."
+     ],
+     "subs": [
+      "your other priorities",
+      "the go-live",
+      "your holiday plans"
+     ]
+    },
+    {
+     "ja": "これには厳密な締切がないので、提示された時期で十分だと伝える",
+     "frame": "There's no hard deadline for ___, so ___.",
+     "review": false,
+     "tone": "hard deadline＝動かせない締切。「ない」と言うことで相手の負担を下げつつ、so 以下で目安を添えられる。社内外どちらでも、チャットとメールで形を変えずに使える。",
+     "examples": [
+      "There's no hard deadline for this, so just fit it in when you can.",
+      "There is no hard deadline for the data clean-up, so please prioritise the audit requests first."
+     ],
+     "subs": [
+      "the clean-up",
+      "the documentation",
+      "the migration of old files"
+     ],
+     "expr": "e0554"
+    }
+   ]
+  }
+ ],
+ "backfill": [
+  {
+   "expr": "e0026",
+   "tone": "条件付きで歩み寄る交渉の型。but only if で譲れない条件を明確にする。チャットでも使えるが、重要な条件はメールで残すのが無難。",
+   "examples": [
+    "We'd be open to a phased rollout, but only if the first phase covers HQ.",
+    "We would be open to extending the contract by six months, but only if the pricing stays at the current level."
+   ],
+   "subs": [
+    "a shorter trial",
+    "sharing the cost",
+    "moving the date"
+   ]
+  },
+  {
+   "expr": "e0027",
+   "tone": "相手の案を根拠付きで否定する型。I don't think で断定を避けつつ、given で理由を示す。社外にもそのまま使える。",
+   "examples": [
+    "I don't think end of March is realistic given the testing we still have to do.",
+    "I don't think a full rollout in Q1 is realistic given the current resource constraints on both sides."
+   ],
+   "subs": [
+    "the current scope",
+    "the budget",
+    "the holiday season"
+   ]
+  },
+  {
+   "expr": "e0028",
+   "tone": "社内で「交渉の余地を探ろう」と提案する型。push back は角の立たない反論の意味。相手本人に向けるより、自社チーム内で使うことが多い。",
+   "examples": [
+    "Can we push back on the delivery date and see if there's some flexibility?",
+    "Before we accept the proposal, can we push back on the maintenance fee and see if there is some flexibility?"
+   ],
+   "subs": [
+    "the price",
+    "the scope",
+    "the payment terms"
+   ]
+  }
+ ],
+ "handoff": "3巡目の44日目。今日は会議の入り（前日にアジェンダを送り準備と追加議題を頼む・Outlook）、会議の入り（開始直前に遅れると伝え先に始めてもらう・Teams）、相手を楽にする一言（頼んだ作業は急ぎでないと伝える・会議）を扱った。直近14日で未使用の場面×チャネルは会議の入り×Teams／Outlookだけだったため両方を使い、残り1枠は窓から外れる直前の Day 82 の組み合わせ（相手を楽にする一言×会議）を選んだ。次回は Day 83 が外れるので、依頼×会議、催促・フォロー×Teams、感謝・お詫び×Outlook を候補とし、Day 84 が外れる確認・聞き返し×Teams も次々回に回すとよい。今日の「There's no hard deadline for ___」は e0086（There's no rush on ___）と同日に出したので、次回以降は片方ずつ再出題する。「Feel free to go ahead and ___ without me.」は e0515「Feel free to ___ at your own pace.」と同じ場面に並べない。今回の再出題は e0446・e0086・e0218 とした。優先して再出題する1x項目は e0445・e0451・e0452・e0157・e0173。running late は言い訳を足さずに使えること、I'm having trouble ___ は can't より柔らかいことを意識させる。"
+}
