@@ -605,9 +605,16 @@
    "days": [
     7
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "即答を避け、判断材料を先に求める型。押し返しつつも前向きな姿勢が残る。社外の交渉でそのまま使える。",
+   "examples": [
+    "Before we commit to that date, we'd need to understand the test scope.",
+    "Before we commit to the additional licenses, we would need to understand how the pricing changes after the first year."
+   ],
+   "subs": [
+    "the new scope",
+    "a three-year contract",
+    "the extra headcount"
+   ]
   },
   {
    "id": "e0030",
@@ -619,9 +626,16 @@
    "days": [
     7
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "譲れない点をはっきり示しつつ、別の選択肢で関係を保つ型。budge は口語寄りなので、メールでは flexible on に替えてもよい。",
+   "examples": [
+    "That's not something we can budge on, but we could look at a shorter trial.",
+    "The go-live date is not something we can be flexible on, but we could look at phasing the training sessions."
+   ],
+   "subs": [
+    "the payment terms",
+    "a smaller first phase",
+    "extra support hours"
+   ]
   },
   {
    "id": "e0031",
@@ -633,9 +647,16 @@
    "days": [
     8
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "相手側の作業が前提条件だと明確に伝える型。going to need でやや強めになるため、催促や遅延の場面で使う。",
+   "examples": [
+    "We're going to need the test accounts from your side before we can start.",
+    "We are going to need the signed security checklist from your side before we can move forward with the connection."
+   ],
+   "subs": [
+    "the final quote",
+    "access to the server",
+    "a named contact"
+   ]
   },
   {
    "id": "e0032",
@@ -1905,11 +1926,19 @@
    "channel": "Teams",
    "firstDay": 24,
    "days": [
-    24
+    24,
+    97
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "相手の言葉をそのまま引用して意味を確かめる型。聞き返しても相手の言い方を否定しない。チャット・口頭・メールのどれでも使える。",
+   "examples": [
+    "When you say next week, do you mean Monday or later in the week?",
+    "When you say the final version, do you mean the one with Legal's comments included?"
+   ],
+   "subs": [
+    "the data",
+    "the old system",
+    "sign-off"
+   ]
   },
   {
    "id": "e0117",
@@ -2515,11 +2544,19 @@
    "channel": "会議",
    "firstDay": 31,
    "days": [
-    31
+    31,
+    97
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "「もしあれば」と軽く尋ねる型。持っていなくても相手が気まずくならない。口頭・チャット・メールのどれでも使える。",
+   "examples": [
+    "Do you happen to have the link to last week's recording?",
+    "Do you happen to have an up-to-date network diagram for the Bangkok office?"
+   ],
+   "subs": [
+    "the latest version",
+    "the vendor's contact details",
+    "a template for this"
+   ]
   },
   {
    "id": "e0158",
@@ -6916,11 +6953,19 @@
    "channel": "Teams",
    "firstDay": 80,
    "days": [
-    80
+    80,
+    97
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "初対面の相手を立てて距離を縮める型。具体的に何がよかったかを1つ続けると社交辞令で終わらない。口頭でもメールでも使える。",
+   "examples": [
+    "I've heard great things about your team from Lisa.",
+    "I've heard great things about the new dashboard from our finance team, so I was keen to learn more."
+   ],
+   "subs": [
+    "your work on the migration",
+    "the Manila office",
+    "the pilot"
+   ]
   },
   {
    "id": "e0453",
@@ -8741,7 +8786,133 @@
     "the documentation",
     "the migration of old files"
    ]
+  },
+  {
+   "id": "e0555",
+   "frame": "Would you be able to spare ___ (for ___)?",
+   "ja": "チームから2人、数日間テストのために人を割いてもらえないか頼む",
+   "scene": "依頼（グループ会社との定例の最後に、テストへの人員協力と資料を頼む・Day 83とは別表現）",
+   "channel": "会議",
+   "firstDay": 97,
+   "days": [
+    97
+   ],
+   "tone": "相手のリソース（人・時間）を借りる依頼の定番。spare に「余裕があれば」の含みがあり、押し付けにならない。チャットでも Could you spare ___? と短くできる。",
+   "examples": [
+    "Would you be able to spare ten minutes after the call?",
+    "Would you be able to spare one of your engineers for the security review next month?"
+   ],
+   "subs": [
+    "half an hour",
+    "someone from your team",
+    "a couple of days"
+   ]
+  },
+  {
+   "id": "e0556",
+   "frame": "It would really help (us) if you could ___.",
+   "ja": "来週金曜までに2人の名前を確定してもらえると本当に助かると伝える",
+   "scene": "依頼（グループ会社との定例の最後に、テストへの人員協力と資料を頼む・Day 83とは別表現）",
+   "channel": "会議",
+   "firstDay": 97,
+   "days": [
+    97
+   ],
+   "tone": "期限や条件つきの依頼を「助かる」で包む型。命令に聞こえず、理由を添えやすい。メールでは It would be a great help if you could ___. とやや改まる。",
+   "examples": [
+    "It would really help if you could send it before lunch.",
+    "It would really help us if you could confirm the final headcount by the end of this week."
+   ],
+   "subs": [
+    "share the logs",
+    "join the first session",
+    "flag any blockers early"
+   ]
+  },
+  {
+   "id": "e0557",
+   "frame": "Is that ___ your time or mine?",
+   "ja": "その9時はそちらの時間か、こちらの時間かを確かめる",
+   "scene": "確認・聞き返し（ベンダーの短い依頼の時間帯と対象を確かめる・Day 84とは別表現）",
+   "channel": "Teams",
+   "firstDay": 97,
+   "days": [
+    97
+   ],
+   "tone": "時差のある相手と時刻をすり合わせる最短の型。責める響きがなく、毎回使ってよい。メールでは Just to confirm, is that ___ (London time)? と書き換えると改まる。",
+   "examples": [
+    "Is that 3 p.m. your time or mine?",
+    "Is that 10 a.m. your time or mine? I want to make sure I put the right time in the invite."
+   ],
+   "subs": [
+    "noon",
+    "Monday morning",
+    "end of day"
+   ]
+  },
+  {
+   "id": "e0558",
+   "frame": "Just to double-check — ___?",
+   "ja": "念のため、旧ファイルサーバーへの読み取り権限だけでよいのかを確かめる",
+   "scene": "確認・聞き返し（ベンダーの短い依頼の時間帯と対象を確かめる・Day 84とは別表現）",
+   "channel": "Teams",
+   "firstDay": 97,
+   "days": [
+    97
+   ],
+   "tone": "ほぼわかっているが念のため確かめる型。相手に「わかっていない人」と思わせない。チャットでは文末を ? にするだけでよく、メールでは Just to double-check, ___, is that right? とする。",
+   "examples": [
+    "Just to double-check — the call is still on for today?",
+    "Just to double-check, the invoice should be addressed to the Singapore entity, is that right?"
+   ],
+   "subs": [
+    "this is the latest version",
+    "you've got access now",
+    "we're not including the test data"
+   ]
+  },
+  {
+   "id": "e0559",
+   "frame": "I'll be taking over ___ from ___ (as of ___).",
+   "ja": "1月1日付けで佐藤さんから人事システム展開を引き継ぐと伝える",
+   "scene": "関係づくり（担当を引き継ぎ、グループ会社の相手に自己紹介メールを送る・Day 85とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 97,
+   "days": [
+    97
+   ],
+   "tone": "担当交代を事実として短く伝える型。前任者の名前を出すと相手が安心する。チャットでは I'm taking over ___ from ___. と現在進行形でもよい。",
+   "examples": [
+    "I'm taking over the vendor calls from Mark next week.",
+    "I'll be taking over the license management from Aya as of April 1."
+   ],
+   "subs": [
+    "the project",
+    "the weekly report",
+    "this account"
+   ]
+  },
+  {
+   "id": "e0560",
+   "frame": "Feel free to reach out to me directly with anything related to ___.",
+   "ja": "展開に関することは何でも、直接自分に連絡してほしいと伝える",
+   "scene": "関係づくり（担当を引き継ぎ、グループ会社の相手に自己紹介メールを送る・Day 85とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 97,
+   "days": [
+    97
+   ],
+   "tone": "自分が窓口だと伝え、連絡のハードルを下げる型。directly で「人を介さなくてよい」と示す。チャットでは Just ping me directly about ___. と崩す。",
+   "examples": [
+    "Feel free to reach out to me directly with anything related to access.",
+    "Please feel free to reach out to me directly with anything related to the contract renewal."
+   ],
+   "subs": [
+    "the cutover",
+    "billing",
+    "the new tool"
+   ]
   }
  ],
- "updated": "2026-12-06T10:11:50.204Z"
+ "updated": "2026-12-07T10:11:23.805Z"
 }
