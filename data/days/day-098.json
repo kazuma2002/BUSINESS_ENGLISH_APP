@@ -1,0 +1,344 @@
+{
+ "version": 1,
+ "day": 98,
+ "date": "2026-12-08",
+ "scenes": [
+  {
+   "title": "相手を楽にする一言（新しい申請ツールの手順書を送り、詰まったら遠慮なく聞いてほしいと伝える・Day 84とは別表現）",
+   "channel": "Outlook",
+   "setting": "グループ会社の経理担当Lauraに、来月から使う新しい経費申請ツールの手順書を送る。初めて使う相手が気後れしないよう、詰まったら気軽に聞いてよいと添えたい。",
+   "dialogue": {
+    "kind": "mail",
+    "learner": "Ken Sato",
+    "mails": [
+     {
+      "from": "Ken Sato",
+      "to": "Laura Chen",
+      "subject": "New expense tool – step-by-step guide",
+      "body": "Hi Laura,\n\nAs promised, I've attached the step-by-step guide for the new expense tool, which goes live on January 5.\n\nThe guide covers the main steps, but some of the approval settings can be a little tricky. **If you get stuck at any point, just send me a quick message** and I'll walk you through it.\n\nAlso, **nobody expects you to know every feature right away** — most people only use three or four screens on a regular basis.\n\nPlease don't think twice about asking questions, even small ones. **That's what I'm here for.**\n\nBest regards,\nKen"
+     },
+     {
+      "from": "Laura Chen",
+      "to": "Ken Sato",
+      "subject": "RE: New expense tool – step-by-step guide",
+      "body": "Hi Ken,\n\nThank you so much for the guide — and for the reassurance! I had a quick look, and it seems very clear.\n\nI'll try submitting a test claim this week and will let you know if I run into anything.\n\nBest,\nLaura"
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "途中で行き詰まったら、どの段階でも短いメッセージを送ってくれればいいと伝える",
+     "frame": "If you get stuck at any point, ___.",
+     "review": false,
+     "tone": "詰まること自体を前提にして、助けを求めるハードルを下げる型。後半に具体的な連絡手段を置く。チャットでは just ping me、メールでは feel free to contact me に寄せる。",
+     "examples": [
+      "If you get stuck at any point, just ping me.",
+      "If you get stuck at any point during the setup, please feel free to contact me or anyone on the IT team."
+     ],
+     "subs": [
+      "just give me a call",
+      "check the FAQ first",
+      "let us know on the project channel"
+     ],
+     "expr": "e0561"
+    },
+    {
+     "ja": "すべての機能をすぐに覚えることなど誰も期待していないと伝える",
+     "frame": "Nobody expects you to ___ (right away).",
+     "review": false,
+     "tone": "新任者や不慣れな相手のプレッシャーを外す一言。続けて「実際はこの程度で十分」と添えると安心感が増す。口頭でもメールでも使える。",
+     "examples": [
+      "Nobody expects you to remember all the codes right away.",
+      "Nobody expects you to be an expert on the new system in your first month, so please take things step by step."
+     ],
+     "subs": [
+      "have all the answers",
+      "get it right the first time",
+      "read the whole manual"
+     ],
+     "expr": "e0562"
+    },
+    {
+     "ja": "小さな質問でも遠慮しないでほしい、そのために自分がいるのだからと伝える",
+     "frame": "That's what ___ is/are here for.",
+     "review": true,
+     "expr": "e0466",
+     "tone": "「迷惑ではない」と言い切って遠慮を外す型。相手が恐縮したときの返しにも、先回りの一言にも使える。チャット・口頭では That's what I'm here for! と軽く、メールでは前に Please don't hesitate to ask. を添える。",
+     "examples": [
+      "No need to apologize — that's what I'm here for!",
+      "Please do not hesitate to use the support desk for any access issues. That's what they are here for."
+     ],
+     "subs": [
+      "the help desk",
+      "these sessions",
+      "we"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "感謝・お詫び・お断り（Teamsの質問への返信が遅れたことを詫び、回答の時期を伝える・Day 85とは別表現）",
+   "channel": "Teams",
+   "setting": "グループ会社のMarcoから2日前にTeamsで質問を受けていたが、返信を忘れていた。催促が来たので、礼と詫びを伝え、回答をいつ送るかを約束したい。",
+   "dialogue": {
+    "kind": "chat",
+    "learner": "Ken",
+    "lines": [
+     {
+      "who": "Marco",
+      "text": "Hi Ken, sorry to bother you again. Any thoughts on my question about the shared mailbox?"
+     },
+     {
+      "who": "Ken",
+      "text": "Hi Marco, **thanks for following up on this — and sorry for the silence.**"
+     },
+     {
+      "who": "Marco",
+      "text": "No problem, I know it's a busy time of year."
+     },
+     {
+      "who": "Ken",
+      "text": "To be honest, **your message completely slipped my mind** after Tuesday's meeting."
+     },
+     {
+      "who": "Ken",
+      "text": "That's on me, not on the workload."
+     },
+     {
+      "who": "Marco",
+      "text": "Ha, it happens to all of us. It's not urgent, but the team keeps asking."
+     },
+     {
+      "who": "Ken",
+      "text": "Understood. I need to check one setting with the mail team first."
+     },
+     {
+      "who": "Ken",
+      "text": "**I'll get a proper answer to you by Thursday noon** your time."
+     },
+     {
+      "who": "Marco",
+      "text": "That works. Should I tell the team to keep using the old mailbox until then?"
+     },
+     {
+      "who": "Ken",
+      "text": "Yes, please. Nothing will change on their side before Thursday."
+     },
+     {
+      "who": "Marco",
+      "text": "Great. Thanks, Ken."
+     },
+     {
+      "who": "Ken",
+      "text": "Thanks for your patience, Marco. Speak soon."
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "この件で再度連絡をくれたことに礼を言い、返事がなかったことを詫びる",
+     "frame": "Thanks for following up on ___ — and sorry for ___.",
+     "review": true,
+     "expr": "e0473",
+     "tone": "催促を受けたときに、まず礼で受け止めてから詫びる型。相手に「催促してしまった」と気まずく思わせない。チャットでは sorry for the silence、メールでは sorry for the delay in getting back to you が自然。",
+     "examples": [
+      "Thanks for following up on the invoice — and sorry for the wait.",
+      "Thank you for following up on the access request, and sorry for the delay in getting back to you."
+     ],
+     "subs": [
+      "the slow reply",
+      "the radio silence",
+      "keeping you waiting"
+     ]
+    },
+    {
+     "ja": "あなたのメッセージのことをすっかり忘れていたと正直に伝える",
+     "frame": "(Sorry,) ___ completely slipped my mind.",
+     "review": false,
+     "tone": "忘れていたことを率直に認める型。言い訳を重ねないので、かえって誠実に響く。社内やなじみの相手向けで、社外の改まったメールでは I overlooked ___ に寄せる。",
+     "examples": [
+      "Sorry, the meeting notes completely slipped my mind.",
+      "I'm sorry — sending you the updated schedule completely slipped my mind yesterday. Please find it attached."
+     ],
+     "subs": [
+      "your request",
+      "the deadline",
+      "replying to you"
+     ],
+     "expr": "e0563"
+    },
+    {
+     "ja": "木曜の正午までにきちんとした回答を送ると約束する",
+     "frame": "I'll get ___ (over) to you by ___.",
+     "review": false,
+     "tone": "何を・いつまでに渡すかを1文で約束する型。詫びたあとに必ず添えると、相手が次の動きを決めやすい。チャットでも、メールでも同じ形で使える。",
+     "examples": [
+      "I'll get the slides over to you by tonight.",
+      "I will get the revised quote to you by the end of the week at the latest."
+     ],
+     "subs": [
+      "the final numbers",
+      "a draft",
+      "my comments"
+     ],
+     "expr": "e0564"
+    }
+   ]
+  },
+  {
+   "title": "進捗共有（グループ会社との週次通話の冒頭で、状況を手短に報告する・Day 85・87とは別表現）",
+   "channel": "会議",
+   "setting": "グループ会社との週次通話で、Kenが端末入れ替え作業の状況を最初に2〜3分で報告する。大きな問題はないが、一点だけ先方に知っておいてほしいことがある。",
+   "dialogue": {
+    "kind": "chat",
+    "learner": "Ken",
+    "lines": [
+     {
+      "who": "Anita",
+      "text": "Ken, do you want to start with the laptop replacement?"
+     },
+     {
+      "who": "Ken",
+      "text": "Sure. I'll keep it short. **Nothing major to report on the replacement this week.**"
+     },
+     {
+      "who": "Anita",
+      "text": "Good to hear. Where are we in terms of numbers?"
+     },
+     {
+      "who": "Ken",
+      "text": "**We've finished the finance team and are now moving on to sales.**"
+     },
+     {
+      "who": "Ken",
+      "text": "That's about 120 laptops done out of 300."
+     },
+     {
+      "who": "Anita",
+      "text": "Nice. Any problems with the data transfer?"
+     },
+     {
+      "who": "Ken",
+      "text": "A few users had trouble with their bookmarks, but we fixed those on the spot."
+     },
+     {
+      "who": "Ken",
+      "text": "**Just so you're aware, the sales team will be offline for about an hour each** during the swap."
+     },
+     {
+      "who": "Anita",
+      "text": "OK. Have you told their manager?"
+     },
+     {
+      "who": "Ken",
+      "text": "Not yet. Could you pass that on, or should I email him directly?"
+     },
+     {
+      "who": "Anita",
+      "text": "I'll mention it in my team meeting tomorrow."
+     },
+     {
+      "who": "Ken",
+      "text": "Perfect, thanks. That's it from me."
+     },
+     {
+      "who": "Anita",
+      "text": "Great, thanks Ken. Let's move on to the next item."
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "今週、入れ替え作業について特に大きな報告事項はないと伝える",
+     "frame": "Nothing major to report on ___ (this week).",
+     "review": false,
+     "tone": "順調であることを最初の一文で示す型。報告の冒頭に置くと聞き手が安心して続きを聞ける。口頭・チャットでは主語を省いた形、メールでは There is nothing major to report on ___. とする。",
+     "examples": [
+      "Nothing major to report on the migration this week.",
+      "There is nothing major to report on the security review this week; we expect to share the draft findings next Friday."
+     ],
+     "subs": [
+      "the budget",
+      "our side",
+      "the pilot"
+     ],
+     "expr": "e0565"
+    },
+    {
+     "ja": "財務チームの分は終わり、今は営業チームに移っていると伝える",
+     "frame": "We've finished ___ and are now moving on to ___.",
+     "review": false,
+     "tone": "終わったことと今やっていることを1文で並べ、進み具合を相手に想像させる型。数字を後ろに1つ添えると伝わりやすい。口頭でもメールでも使える。",
+     "examples": [
+      "We've finished the design and are now moving on to testing.",
+      "We have finished the data cleansing for the Thai entity and are now moving on to the Vietnamese one."
+     ],
+     "subs": [
+      "phase one",
+      "the first round of interviews",
+      "the user training"
+     ],
+     "expr": "e0566"
+    },
+    {
+     "ja": "念のため伝えると、入れ替えの間、営業の各メンバーは1時間ほど使えなくなる",
+     "frame": "Just so you're aware, ___.",
+     "review": true,
+     "expr": "e0471",
+     "tone": "大事件ではないが知っておいてほしい事実を、構えさせずに伝える型。順調な報告の中に1点だけ注意を差し込むときに向く。チャット・口頭・メールのどれでも使える。",
+     "examples": [
+      "Just so you're aware, the VPN will be down on Saturday night.",
+      "Just so you are aware, the license renewal is due at the end of January, so we will need approval by mid-month."
+     ],
+     "subs": [
+      "I'll be out on Friday",
+      "the deadline has moved",
+      "Legal is now involved"
+     ]
+    }
+   ]
+  }
+ ],
+ "backfill": [
+  {
+   "expr": "e0032",
+   "tone": "遅れそのものを責めず、原因の説明を求める型。社外ベンダーにもそのまま使える。原因がわかれば対策を一緒に考える姿勢を後ろに添えるとよい。",
+   "examples": [
+    "Could you clarify what's causing the delay on the test environment?",
+    "Could you clarify what is causing the delay on the data extract, so that we can see whether there is anything we can do on our side?"
+   ],
+   "subs": [
+    "the license keys",
+    "the fix",
+    "the quote"
+   ]
+  },
+  {
+   "expr": "e0033",
+   "tone": "窓口の一本化を穏やかに求める型。担当交代や連絡の行き違いがあった後に使う。going forward で「今後は」を示す。",
+   "examples": [
+    "We'd like to keep Sarah as the point of contact going forward.",
+    "To avoid any confusion, we would like to keep the PMO mailbox as the point of contact going forward."
+   ],
+   "subs": [
+    "you",
+    "the project lead",
+    "the service desk"
+   ]
+  },
+  {
+   "expr": "e0034",
+   "tone": "問題がまだ小さいうちに、自社側への波及を事実として伝える型。starting to で「今のうちに手を打ちたい」という温度を出す。",
+   "examples": [
+    "This is starting to impact our testing schedule on our end.",
+    "I wanted to let you know that the outage is starting to impact our month-end reporting on our end."
+   ],
+   "subs": [
+    "the rollout",
+    "our users",
+    "other projects"
+   ]
+  }
+ ],
+ "handoff": "3巡目の46日目。今日は相手を楽にする一言（新ツールの手順書を送り、詰まったら聞いてほしいと伝える・Outlook）、感謝・お詫び・お断り（返信の遅れを詫び回答時期を約束する・Teams）、進捗共有（週次通話の冒頭で手短に報告する・会議）を扱った。前回の申し送りどおり、窓の内側で最終使用が最も古い相手を楽にする一言×Outlook（Day 84）、感謝・お詫び・お断り×Teams（Day 85）、進捗共有×会議（Day 85・87）を選んだ。次回は催促・フォロー×Teams とスモールトーク×Outlook（Day 86）、その次は依頼×Teams・感謝×Outlook（Day 87）を回すとよい。今日の「Thanks for following up on ___ — and sorry for ___.」は e0179（Sorry for the slow reply — ___.）と同じ場面に並べない。「Nothing major to report on ___.」は e0383（___ is going smoothly so far.）、e0165（___ is on track for ___.）と同日に出さない。「Nobody expects you to ___.」は e0397（Don't worry too much about ___ for now.）と並べると重複感が出るので分ける。今回の再出題は e0466・e0473・e0471 とした。優先して再出題する1x項目は e0445・e0451・e0173・e0463・e0465・e0469・e0472。slipped my mind は社内向け、社外の改まったメールでは I overlooked に寄せると添えること。"
+}

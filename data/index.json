@@ -1,7 +1,7 @@
 {
  "version": 1,
  "app": "Daily Business English",
- "latestDay": 97,
+ "latestDay": 98,
  "days": [
   {
    "day": 1,
@@ -5405,11 +5405,72 @@
      ]
     }
    ]
+  },
+  {
+   "day": 98,
+   "date": "2026-12-08",
+   "file": "days/day-098.json",
+   "scenes": [
+    {
+     "title": "相手を楽にする一言（新しい申請ツールの手順書を送り、詰まったら遠慮なく聞いてほしいと伝える・Day 84とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0561",
+       "review": false
+      },
+      {
+       "id": "e0562",
+       "review": false
+      },
+      {
+       "id": "e0466",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "感謝・お詫び・お断り（Teamsの質問への返信が遅れたことを詫び、回答の時期を伝える・Day 85とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0473",
+       "review": true
+      },
+      {
+       "id": "e0563",
+       "review": false
+      },
+      {
+       "id": "e0564",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "進捗共有（グループ会社との週次通話の冒頭で、状況を手短に報告する・Day 85・87とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0565",
+       "review": false
+      },
+      {
+       "id": "e0566",
+       "review": false
+      },
+      {
+       "id": "e0471",
+       "review": true
+      }
+     ]
+    }
+   ]
   }
  ],
  "handoff": {
-  "day": 97,
-  "text": "3巡目の45日目。今日は依頼（定例の最後にテストへの人員協力と資料を頼む・会議）、確認・聞き返し（ベンダーの短い依頼の時間帯と対象を確かめる・Teams）、関係づくり（担当を引き継ぎ自己紹介メールを送る・Outlook）を扱った。直近14日（Day 83〜96）では全30の場面×チャネルが使用済みだったため、最終使用が最も古い依頼×会議（Day 83）、確認・聞き返し×Teams（Day 84）、関係づくり×Outlook（Day 85）を選んだ。なお前回挙げた催促・フォロー×Teams（Day 86）と感謝・お詫び×Outlook（Day 87・89）はまだ窓の内側だった。次回は Day 84・85 が外れるので、相手を楽にする一言×Outlook（Day 84）、感謝・お詫び・お断り×Teams（Day 85）、進捗共有×会議（Day 85・87）を候補とし、その次は催促・フォロー×Teams とスモールトーク×Outlook（Day 86）を回すとよい。今日の「Just to double-check — ___?」は e0511（Let me make sure I've got this right）、e0280（Sorry, I'm not sure I follow）と同日に出さない。「Feel free to reach out to me directly with anything related to ___.」は e0532（Just drop me a line if ___）・e0436 と同じ場面に並べない。今回の再出題は e0157・e0116・e0452 とした。優先して再出題する1x項目は e0445・e0451・e0173・e0463・e0465・e0466。Is that ___ your time or mine? は相手の時刻が曖昧なときに毎回使ってよいこと、spare は人や時間を借りるときの動詞として定着させる。"
+  "day": 98,
+  "text": "3巡目の46日目。今日は相手を楽にする一言（新ツールの手順書を送り、詰まったら聞いてほしいと伝える・Outlook）、感謝・お詫び・お断り（返信の遅れを詫び回答時期を約束する・Teams）、進捗共有（週次通話の冒頭で手短に報告する・会議）を扱った。前回の申し送りどおり、窓の内側で最終使用が最も古い相手を楽にする一言×Outlook（Day 84）、感謝・お詫び・お断り×Teams（Day 85）、進捗共有×会議（Day 85・87）を選んだ。次回は催促・フォロー×Teams とスモールトーク×Outlook（Day 86）、その次は依頼×Teams・感謝×Outlook（Day 87）を回すとよい。今日の「Thanks for following up on ___ — and sorry for ___.」は e0179（Sorry for the slow reply — ___.）と同じ場面に並べない。「Nothing major to report on ___.」は e0383（___ is going smoothly so far.）、e0165（___ is on track for ___.）と同日に出さない。「Nobody expects you to ___.」は e0397（Don't worry too much about ___ for now.）と並べると重複感が出るので分ける。今回の再出題は e0466・e0473・e0471 とした。優先して再出題する1x項目は e0445・e0451・e0173・e0463・e0465・e0469・e0472。slipped my mind は社内向け、社外の改まったメールでは I overlooked に寄せると添えること。"
  },
- "updated": "2026-12-07T10:11:23.805Z"
+ "updated": "2026-12-08T10:11:15.224Z"
 }
