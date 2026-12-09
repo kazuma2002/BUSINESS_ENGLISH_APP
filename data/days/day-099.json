@@ -1,0 +1,356 @@
+{
+ "version": 1,
+ "day": 99,
+ "date": "2026-12-09",
+ "scenes": [
+  {
+   "title": "催促・フォロー（グループ会社にアクセス権棚卸しの確認をTeamsでやんわり催促する・Day 86とは別表現）",
+   "channel": "Teams",
+   "setting": "四半期のアクセス権棚卸しで、イタリアのグループ会社のMarcoに先週送ったアカウント一覧の確認が止まっている。監査前に締めたいので、Teamsで角を立てずに催促し、終わったら知らせてもらいたい。",
+   "dialogue": {
+    "kind": "chat",
+    "learner": "Ken",
+    "lines": [
+     {
+      "who": "Ken",
+      "text": "Hi Marco, hope your week's off to a good start."
+     },
+     {
+      "who": "Marco",
+      "text": "Hi Ken! Busy as always, but good. What's up?"
+     },
+     {
+      "who": "Ken",
+      "text": "**Just circling back on** the access review list I sent last Tuesday."
+     },
+     {
+      "who": "Marco",
+      "text": "Ah, right. Sorry, it's been sitting in my inbox."
+     },
+     {
+      "who": "Ken",
+      "text": "No worries. **It's the last thing we need before** we can close the review for the audit."
+     },
+     {
+      "who": "Marco",
+      "text": "Understood. Is it just a yes or no for each account?"
+     },
+     {
+      "who": "Ken",
+      "text": "Pretty much. Just flag any accounts that should be removed."
+     },
+     {
+      "who": "Marco",
+      "text": "OK. There are a couple of contractors I need to check with HR, though."
+     },
+     {
+      "who": "Ken",
+      "text": "That's fine — you can mark those as pending for now."
+     },
+     {
+      "who": "Marco",
+      "text": "Great, that makes it easier. I should be able to finish it tomorrow."
+     },
+     {
+      "who": "Ken",
+      "text": "Perfect. **Could you give this a thumbs-up once** it's done?"
+     },
+     {
+      "who": "Marco",
+      "text": "Sure, will do."
+     },
+     {
+      "who": "Ken",
+      "text": "Thanks a lot, Marco. Really appreciate it."
+     },
+     {
+      "who": "Marco",
+      "text": "Anytime!"
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "先週送ったアカウント一覧の件で、改めて声をかける",
+     "frame": "Just circling back on ___ (from ___).",
+     "review": false,
+     "tone": "催促の圧を下げて話題に戻す定番の書き出し。チャット・メールの両方で使え、メールでは I wanted to circle back on ___. とやや丁寧にする。",
+     "examples": [
+      "Just circling back on the budget numbers from Monday.",
+      "I wanted to circle back on the contract renewal we discussed earlier this month."
+     ],
+     "subs": [
+      "my question about the license count",
+      "the test plan",
+      "yesterday's call"
+     ],
+     "expr": "e0567"
+    },
+    {
+     "ja": "これがそろえば監査向けに棚卸しを締められる、最後の一つだと伝える",
+     "frame": "It's the last thing we need before ___.",
+     "review": false,
+     "tone": "相手の作業が全体のボトルネックであることを、責めずに事実として伝える。メールでは This is the last item we need before ___. と書いてもよい。",
+     "examples": [
+      "It's the last thing we need before go-live.",
+      "Your approval is the last thing we need before we can issue the purchase order."
+     ],
+     "subs": [
+      "we can submit the report",
+      "the cut-over",
+      "we send it to headquarters"
+     ],
+     "expr": "e0568"
+    },
+    {
+     "ja": "終わったらこのメッセージにいいねで知らせてほしいと頼む",
+     "frame": "Could you give this a thumbs-up once ___?",
+     "review": true,
+     "expr": "e0472",
+     "tone": "完了報告の手間を最小にする頼み方。Teams・Slackなどのチャット向けで、メールでは Could you drop me a quick note once ___? に置き換える。",
+     "examples": [
+      "Could you give this a thumbs-up once you've seen it?",
+      "Could you drop me a quick note once the form has been submitted?"
+     ],
+     "subs": [
+      "you've updated the sheet",
+      "the change is deployed",
+      "you've read it"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "スモールトーク（来日した相手に資料を送るメールの冒頭で、出張の話をする・Day 86とは別表現）",
+   "channel": "Outlook",
+   "setting": "シンガポールのグループ会社のAnnaが先週東京のワークショップに来ていた。資料と宣言したアクション一覧を送るメールの冒頭で、出張や東京での話に軽く触れて関係を温めたい。",
+   "dialogue": {
+    "kind": "mail",
+    "learner": "Ken Sato",
+    "mails": [
+     {
+      "from": "Ken Sato",
+      "to": "Anna Tan",
+      "subject": "Slides and action list from last week's workshop",
+      "body": "Hi Anna,\n\n**It was great to connect with** you in person last week. **I hope you had a smooth trip back to** Singapore.\n\n**I'm glad you got to** try some proper ramen **while you were in** Tokyo — hopefully the place near the office lived up to the hype.\n\nAs promised, I've attached the slides from the workshop, along with the action list we agreed on. Could you share them with your team when you have a chance?\n\nIf anything in the action list doesn't match your notes, just let me know.\n\nBest regards,\nKen"
+     },
+     {
+      "from": "Anna Tan",
+      "to": "Ken Sato",
+      "subject": "RE: Slides and action list from last week's workshop",
+      "body": "Hi Ken,\n\nThanks so much for having us — it was really nice to finally put faces to names. The flight back was smooth, and yes, the ramen was every bit as good as you said!\n\nThanks for the slides and the action list. I'll share them with the team at our Thursday meeting and let you know if anything needs updating.\n\nHope to see you in Singapore sometime next year.\n\nBest,\nAnna"
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "先週直接会えてよかったと、メールの冒頭で書く",
+     "frame": "It was great to connect with ___ (today).",
+     "review": true,
+     "expr": "e0525",
+     "tone": "会った後の最初のメールの定番の書き出し。in person を足すと対面だったことが伝わる。チャットでは Great to meet you (in person) last week! と短くする。",
+     "examples": [
+      "Great to connect with you at the kickoff yesterday!",
+      "It was great to connect with your team in person during my visit to Bangkok."
+     ],
+     "subs": [
+      "you in person",
+      "everyone at the workshop",
+      "you on the call"
+     ]
+    },
+    {
+     "ja": "シンガポールまで無事に帰れたならよいがと気遣う",
+     "frame": "I hope you had a smooth trip back (to ___).",
+     "review": false,
+     "tone": "出張・来訪の後の気遣いの定型。社内外どちらにも使える。チャットでは Hope the trip back was OK! と軽くする。",
+     "examples": [
+      "Hope the trip back to London was OK!",
+      "I hope you had a smooth trip back to Frankfurt after the steering committee."
+     ],
+     "subs": [
+      "home",
+      "the office",
+      "Manila"
+     ],
+     "expr": "e0569"
+    },
+    {
+     "ja": "東京にいる間にちゃんとしたラーメンを食べられてよかったと書く",
+     "frame": "I'm glad you got to ___ while you were in ___.",
+     "review": false,
+     "tone": "滞在中の体験に触れて親しみを出す。仕事の話でも使え、I'm glad you got to meet the team while you were here. のように書ける。",
+     "examples": [
+      "Glad you got to see the cherry blossoms while you were here!",
+      "I'm glad you got to meet the operations team while you were in Osaka."
+     ],
+     "subs": [
+      "see a bit of the city",
+      "visit the data center",
+      "catch up with the local team"
+     ],
+     "expr": "e0570"
+    }
+   ]
+  },
+  {
+   "title": "依頼（紹介された初めてのベンダー担当者に、Teamsでログの抽出を頼む・Day 87とは別表現）",
+   "channel": "Teams",
+   "setting": "ベンダーのPMであるDanielから、インフラ担当のRaviを紹介された。セキュリティ点検のため、11月分のVPNログの抽出をTeamsで初めて頼みたい。",
+   "dialogue": {
+    "kind": "chat",
+    "learner": "Ken",
+    "lines": [
+     {
+      "who": "Ken",
+      "text": "Hi Ravi, I'm Ken from the corporate IT team. **I got your name from** Daniel — he mentioned you look after the VPN logs."
+     },
+     {
+      "who": "Ravi",
+      "text": "Hi Ken, nice to meet you. Yes, that's me."
+     },
+     {
+      "who": "Ken",
+      "text": "Great. **Is now a good time to** ask a quick favor?"
+     },
+     {
+      "who": "Ravi",
+      "text": "Sure, go ahead."
+     },
+     {
+      "who": "Ken",
+      "text": "We're running a security check and need the VPN login logs for November."
+     },
+     {
+      "who": "Ravi",
+      "text": "I can pull those. Do you need all users, or just a specific group?"
+     },
+     {
+      "who": "Ken",
+      "text": "All users, but only failed logins and logins from outside Japan."
+     },
+     {
+      "who": "Ravi",
+      "text": "Got it. The raw export is quite large, though. Is a CSV OK?"
+     },
+     {
+      "who": "Ken",
+      "text": "CSV is perfect. **If it's easier, I can** send you the list of fields we actually need."
+     },
+     {
+      "who": "Ravi",
+      "text": "That would help, yes. Then I can filter it before sending."
+     },
+     {
+      "who": "Ken",
+      "text": "Great, I'll send it over in a few minutes. Would Friday be OK for the export?"
+     },
+     {
+      "who": "Ravi",
+      "text": "Friday should be fine."
+     },
+     {
+      "who": "Ken",
+      "text": "Thanks so much, Ravi. Really appreciate your help."
+     },
+     {
+      "who": "Ravi",
+      "text": "No problem. Nice to meet you!"
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "Danielからあなたの名前を聞いたと、連絡した経緯を伝える",
+     "frame": "I got your name from ___ (— ___).",
+     "review": false,
+     "tone": "初めての相手に連絡する理由を一言で示すくだけた型。メールでは ___ suggested I reach out to you about ___. の方が丁寧である。",
+     "examples": [
+      "I got your name from Priya — she said you know the billing system best.",
+      "I got your name from our account manager, who mentioned you handle the SAP interfaces."
+     ],
+     "subs": [
+      "your manager",
+      "the service desk",
+      "the project lead"
+     ],
+     "expr": "e0571"
+    },
+    {
+     "ja": "今ちょっとしたお願いをしてもよいか尋ねる",
+     "frame": "Is now a good time to ___? / Would ___ be a good time to ___?",
+     "review": true,
+     "expr": "e0469",
+     "tone": "本題の前に相手の都合を確かめる。チャット・口頭向けで、メールでは Would ___ be a good time to ___? と日時を指定する。",
+     "examples": [
+      "Is now a good time to go through the test results?",
+      "Would Thursday afternoon be a good time to walk you through the new workflow?"
+     ],
+     "subs": [
+      "ask a quick question",
+      "share my screen",
+      "talk about the budget"
+     ]
+    },
+    {
+     "ja": "その方が楽なら、必要な項目の一覧をこちらから送ると申し出る",
+     "frame": "If it's easier, I can ___.",
+     "review": false,
+     "tone": "相手の手間を減らす代案を、押しつけずに差し出す。チャット・メールの両方で使え、メールでは If it would be easier, I would be happy to ___. と丁寧にする。",
+     "examples": [
+      "If it's easier, I can just call you.",
+      "If it would be easier, I would be happy to prepare a template for you to fill in."
+     ],
+     "subs": [
+      "set up a short call",
+      "fill in the form for you",
+      "send you a sample file"
+     ],
+     "expr": "e0572"
+    }
+   ]
+  }
+ ],
+ "backfill": [
+  {
+   "expr": "e0035",
+   "tone": "単発の確認で終わらせず、定期的な場を設けようと提案する型。going forward で今後の運用だとわかる。",
+   "examples": [
+    "Let's set up a regular check-in on the migration going forward.",
+    "I suggest we set up a regular check-in on the support tickets going forward, perhaps every other Monday."
+   ],
+   "subs": [
+    "the open issues",
+    "the license usage",
+    "the rollout"
+   ]
+  },
+  {
+   "expr": "e0036",
+   "tone": "自分たちに決定権がないことを角を立てずに説明する型。purview はやや硬いので、チャットでは That's ___'s call, not ours. と言う。",
+   "examples": [
+    "That's really the security team's call, not ours.",
+    "This falls under the group CIO's purview, so we can't make the call unilaterally."
+   ],
+   "subs": [
+    "headquarters",
+    "the legal team",
+    "the steering committee"
+   ]
+  },
+  {
+   "expr": "e0037",
+   "tone": "責任の所在とリスクを率直に示す口語的な型。社内向けで、社外の改まった場では We would be accountable for ___. に寄せる。",
+   "examples": [
+    "We're on the hook for the downtime if this goes sideways.",
+    "If the cut-over fails, we would be accountable for any delay to the monthly closing."
+   ],
+   "subs": [
+    "the extra costs",
+    "the data loss",
+    "the audit findings"
+   ]
+  }
+ ],
+ "handoff": "3巡目の47日目。今日は催促・フォロー（アクセス権棚卸しの確認をやんわり催促する・Teams）、スモールトーク（来日した相手に資料を送るメールの冒頭で出張の話をする・Outlook）、依頼（紹介された初めてのベンダー担当者にログ抽出を頼む・Teams）を扱った。前回の申し送りどおり、催促・フォロー×Teams とスモールトーク×Outlook（Day 86）、依頼×Teams（Day 87）を回した。次回は感謝×Outlook（Day 87）と、日程調整×会議（Day 88）・会議の入り×会議（Day 88）のうち片方、加えて相手を楽にする一言×Teams（Day 88）を回すとよい。今日の「Just circling back on ___.」は e0245（Bumping ___ up in case it got buried.）、e0415（Just a gentle nudge on ___.）と同じ場面に並べない。「I got your name from ___.」は e0148（___ suggested I reach out to you about ___.）と同日に出さない。「If it's easier, I can ___.」は e0502（Happy to jump on a quick call if ___.）と並べると重複感が出るので分ける。今回の再出題は e0472・e0525・e0469 とした。優先して再出題する1x項目は e0445・e0451・e0173・e0463・e0465・e0475・e0479・e0480。thumbs-up はチャット専用で、メールでは drop me a quick note に置き換えると添えること。"
+}

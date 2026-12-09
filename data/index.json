@@ -1,7 +1,7 @@
 {
  "version": 1,
  "app": "Daily Business English",
- "latestDay": 98,
+ "latestDay": 99,
  "days": [
   {
    "day": 1,
@@ -5466,11 +5466,72 @@
      ]
     }
    ]
+  },
+  {
+   "day": 99,
+   "date": "2026-12-09",
+   "file": "days/day-099.json",
+   "scenes": [
+    {
+     "title": "催促・フォロー（グループ会社にアクセス権棚卸しの確認をTeamsでやんわり催促する・Day 86とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0567",
+       "review": false
+      },
+      {
+       "id": "e0568",
+       "review": false
+      },
+      {
+       "id": "e0472",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "スモールトーク（来日した相手に資料を送るメールの冒頭で、出張の話をする・Day 86とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0525",
+       "review": true
+      },
+      {
+       "id": "e0569",
+       "review": false
+      },
+      {
+       "id": "e0570",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "依頼（紹介された初めてのベンダー担当者に、Teamsでログの抽出を頼む・Day 87とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0571",
+       "review": false
+      },
+      {
+       "id": "e0469",
+       "review": true
+      },
+      {
+       "id": "e0572",
+       "review": false
+      }
+     ]
+    }
+   ]
   }
  ],
  "handoff": {
-  "day": 98,
-  "text": "3巡目の46日目。今日は相手を楽にする一言（新ツールの手順書を送り、詰まったら聞いてほしいと伝える・Outlook）、感謝・お詫び・お断り（返信の遅れを詫び回答時期を約束する・Teams）、進捗共有（週次通話の冒頭で手短に報告する・会議）を扱った。前回の申し送りどおり、窓の内側で最終使用が最も古い相手を楽にする一言×Outlook（Day 84）、感謝・お詫び・お断り×Teams（Day 85）、進捗共有×会議（Day 85・87）を選んだ。次回は催促・フォロー×Teams とスモールトーク×Outlook（Day 86）、その次は依頼×Teams・感謝×Outlook（Day 87）を回すとよい。今日の「Thanks for following up on ___ — and sorry for ___.」は e0179（Sorry for the slow reply — ___.）と同じ場面に並べない。「Nothing major to report on ___.」は e0383（___ is going smoothly so far.）、e0165（___ is on track for ___.）と同日に出さない。「Nobody expects you to ___.」は e0397（Don't worry too much about ___ for now.）と並べると重複感が出るので分ける。今回の再出題は e0466・e0473・e0471 とした。優先して再出題する1x項目は e0445・e0451・e0173・e0463・e0465・e0469・e0472。slipped my mind は社内向け、社外の改まったメールでは I overlooked に寄せると添えること。"
+  "day": 99,
+  "text": "3巡目の47日目。今日は催促・フォロー（アクセス権棚卸しの確認をやんわり催促する・Teams）、スモールトーク（来日した相手に資料を送るメールの冒頭で出張の話をする・Outlook）、依頼（紹介された初めてのベンダー担当者にログ抽出を頼む・Teams）を扱った。前回の申し送りどおり、催促・フォロー×Teams とスモールトーク×Outlook（Day 86）、依頼×Teams（Day 87）を回した。次回は感謝×Outlook（Day 87）と、日程調整×会議（Day 88）・会議の入り×会議（Day 88）のうち片方、加えて相手を楽にする一言×Teams（Day 88）を回すとよい。今日の「Just circling back on ___.」は e0245（Bumping ___ up in case it got buried.）、e0415（Just a gentle nudge on ___.）と同じ場面に並べない。「I got your name from ___.」は e0148（___ suggested I reach out to you about ___.）と同日に出さない。「If it's easier, I can ___.」は e0502（Happy to jump on a quick call if ___.）と並べると重複感が出るので分ける。今回の再出題は e0472・e0525・e0469 とした。優先して再出題する1x項目は e0445・e0451・e0173・e0463・e0465・e0475・e0479・e0480。thumbs-up はチャット専用で、メールでは drop me a quick note に置き換えると添えること。"
  },
- "updated": "2026-12-08T10:11:15.224Z"
+ "updated": "2026-12-09T10:11:14.916Z"
 }

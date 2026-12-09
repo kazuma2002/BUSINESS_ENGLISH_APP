@@ -732,9 +732,16 @@
     8,
     19
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "単発の確認で終わらせず、定期的な場を設けようと提案する型。going forward で今後の運用だとわかる。",
+   "examples": [
+    "Let's set up a regular check-in on the migration going forward.",
+    "I suggest we set up a regular check-in on the support tickets going forward, perhaps every other Monday."
+   ],
+   "subs": [
+    "the open issues",
+    "the license usage",
+    "the rollout"
+   ]
   },
   {
    "id": "e0036",
@@ -746,9 +753,16 @@
    "days": [
     9
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "自分たちに決定権がないことを角を立てずに説明する型。purview はやや硬いので、チャットでは That's ___'s call, not ours. と言う。",
+   "examples": [
+    "That's really the security team's call, not ours.",
+    "This falls under the group CIO's purview, so we can't make the call unilaterally."
+   ],
+   "subs": [
+    "headquarters",
+    "the legal team",
+    "the steering committee"
+   ]
   },
   {
    "id": "e0037",
@@ -760,9 +774,16 @@
    "days": [
     9
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "責任の所在とリスクを率直に示す口語的な型。社内向けで、社外の改まった場では We would be accountable for ___. に寄せる。",
+   "examples": [
+    "We're on the hook for the downtime if this goes sideways.",
+    "If the cut-over fails, we would be accountable for any delay to the monthly closing."
+   ],
+   "subs": [
+    "the extra costs",
+    "the data loss",
+    "the audit findings"
+   ]
   },
   {
    "id": "e0038",
@@ -7228,11 +7249,19 @@
    "channel": "会議",
    "firstDay": 83,
    "days": [
-    83
+    83,
+    99
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "本題の前に相手の都合を確かめる。チャット・口頭向けで、メールでは Would ___ be a good time to ___? と日時を指定する。",
+   "examples": [
+    "Is now a good time to go through the test results?",
+    "Would Thursday afternoon be a good time to walk you through the new workflow?"
+   ],
+   "subs": [
+    "ask a quick question",
+    "share my screen",
+    "talk about the budget"
+   ]
   },
   {
    "id": "e0470",
@@ -7278,11 +7307,19 @@
    "channel": "Teams",
    "firstDay": 83,
    "days": [
-    83
+    83,
+    99
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "完了報告の手間を最小にする頼み方。Teams・Slackなどのチャット向けで、メールでは Could you drop me a quick note once ___? に置き換える。",
+   "examples": [
+    "Could you give this a thumbs-up once you've seen it?",
+    "Could you drop me a quick note once the form has been submitted?"
+   ],
+   "subs": [
+    "you've updated the sheet",
+    "the change is deployed",
+    "you've read it"
+   ]
   },
   {
    "id": "e0473",
@@ -8210,17 +8247,23 @@
    "channel": "Outlook",
    "firstDay": 92,
    "days": [
-    92
+    92,
+    99
    ],
-   "tone": "初回や久しぶりの打ち合わせ後の、温かい書き出しの定番。オンライン会議でも使える。connect to ではなく connect with にする。",
+   "tone": "会った後の最初のメールの定番の書き出し。in person を足すと対面だったことが伝わる。チャットでは Great to meet you (in person) last week! と短くする。",
    "examples": [
     "Great to connect with you earlier — let's keep in touch.",
-    "It was great to connect with you and your team at yesterday's kickoff."
+    "It was great to connect with you and your team at yesterday's kickoff.",
+    "Great to connect with you at the kickoff yesterday!",
+    "It was great to connect with your team in person during my visit to Bangkok."
    ],
    "subs": [
     "you and the team",
     "everyone in Singapore",
-    "your project lead"
+    "your project lead",
+    "you in person",
+    "everyone at the workshop",
+    "you on the call"
    ]
   },
   {
@@ -9083,7 +9126,133 @@
     "the first round of interviews",
     "the user training"
    ]
+  },
+  {
+   "id": "e0567",
+   "frame": "Just circling back on ___ (from ___).",
+   "ja": "先週送ったアカウント一覧の件で、改めて声をかける",
+   "scene": "催促・フォロー（グループ会社にアクセス権棚卸しの確認をTeamsでやんわり催促する・Day 86とは別表現）",
+   "channel": "Teams",
+   "firstDay": 99,
+   "days": [
+    99
+   ],
+   "tone": "催促の圧を下げて話題に戻す定番の書き出し。チャット・メールの両方で使え、メールでは I wanted to circle back on ___. とやや丁寧にする。",
+   "examples": [
+    "Just circling back on the budget numbers from Monday.",
+    "I wanted to circle back on the contract renewal we discussed earlier this month."
+   ],
+   "subs": [
+    "my question about the license count",
+    "the test plan",
+    "yesterday's call"
+   ]
+  },
+  {
+   "id": "e0568",
+   "frame": "It's the last thing we need before ___.",
+   "ja": "これがそろえば監査向けに棚卸しを締められる、最後の一つだと伝える",
+   "scene": "催促・フォロー（グループ会社にアクセス権棚卸しの確認をTeamsでやんわり催促する・Day 86とは別表現）",
+   "channel": "Teams",
+   "firstDay": 99,
+   "days": [
+    99
+   ],
+   "tone": "相手の作業が全体のボトルネックであることを、責めずに事実として伝える。メールでは This is the last item we need before ___. と書いてもよい。",
+   "examples": [
+    "It's the last thing we need before go-live.",
+    "Your approval is the last thing we need before we can issue the purchase order."
+   ],
+   "subs": [
+    "we can submit the report",
+    "the cut-over",
+    "we send it to headquarters"
+   ]
+  },
+  {
+   "id": "e0569",
+   "frame": "I hope you had a smooth trip back (to ___).",
+   "ja": "シンガポールまで無事に帰れたならよいがと気遣う",
+   "scene": "スモールトーク（来日した相手に資料を送るメールの冒頭で、出張の話をする・Day 86とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 99,
+   "days": [
+    99
+   ],
+   "tone": "出張・来訪の後の気遣いの定型。社内外どちらにも使える。チャットでは Hope the trip back was OK! と軽くする。",
+   "examples": [
+    "Hope the trip back to London was OK!",
+    "I hope you had a smooth trip back to Frankfurt after the steering committee."
+   ],
+   "subs": [
+    "home",
+    "the office",
+    "Manila"
+   ]
+  },
+  {
+   "id": "e0570",
+   "frame": "I'm glad you got to ___ while you were in ___.",
+   "ja": "東京にいる間にちゃんとしたラーメンを食べられてよかったと書く",
+   "scene": "スモールトーク（来日した相手に資料を送るメールの冒頭で、出張の話をする・Day 86とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 99,
+   "days": [
+    99
+   ],
+   "tone": "滞在中の体験に触れて親しみを出す。仕事の話でも使え、I'm glad you got to meet the team while you were here. のように書ける。",
+   "examples": [
+    "Glad you got to see the cherry blossoms while you were here!",
+    "I'm glad you got to meet the operations team while you were in Osaka."
+   ],
+   "subs": [
+    "see a bit of the city",
+    "visit the data center",
+    "catch up with the local team"
+   ]
+  },
+  {
+   "id": "e0571",
+   "frame": "I got your name from ___ (— ___).",
+   "ja": "Danielからあなたの名前を聞いたと、連絡した経緯を伝える",
+   "scene": "依頼（紹介された初めてのベンダー担当者に、Teamsでログの抽出を頼む・Day 87とは別表現）",
+   "channel": "Teams",
+   "firstDay": 99,
+   "days": [
+    99
+   ],
+   "tone": "初めての相手に連絡する理由を一言で示すくだけた型。メールでは ___ suggested I reach out to you about ___. の方が丁寧である。",
+   "examples": [
+    "I got your name from Priya — she said you know the billing system best.",
+    "I got your name from our account manager, who mentioned you handle the SAP interfaces."
+   ],
+   "subs": [
+    "your manager",
+    "the service desk",
+    "the project lead"
+   ]
+  },
+  {
+   "id": "e0572",
+   "frame": "If it's easier, I can ___.",
+   "ja": "その方が楽なら、必要な項目の一覧をこちらから送ると申し出る",
+   "scene": "依頼（紹介された初めてのベンダー担当者に、Teamsでログの抽出を頼む・Day 87とは別表現）",
+   "channel": "Teams",
+   "firstDay": 99,
+   "days": [
+    99
+   ],
+   "tone": "相手の手間を減らす代案を、押しつけずに差し出す。チャット・メールの両方で使え、メールでは If it would be easier, I would be happy to ___. と丁寧にする。",
+   "examples": [
+    "If it's easier, I can just call you.",
+    "If it would be easier, I would be happy to prepare a template for you to fill in."
+   ],
+   "subs": [
+    "set up a short call",
+    "fill in the form for you",
+    "send you a sample file"
+   ]
   }
  ],
- "updated": "2026-12-08T10:11:15.224Z"
+ "updated": "2026-12-09T10:11:14.916Z"
 }
