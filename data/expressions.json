@@ -795,9 +795,16 @@
    "days": [
     9
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "全社・グループ展開の前に関係者の合意を取る必要性を示す型。buy-in は「納得して乗ってもらうこと」で、単なる承認より広い。",
+   "examples": [
+    "We need to get buy-in from the local IT teams before we roll this out group-wide.",
+    "We will need to get buy-in from the regional CFOs before we roll the new approval flow out group-wide."
+   ],
+   "subs": [
+    "the business units",
+    "the regional heads",
+    "the end users"
+   ]
   },
   {
    "id": "e0039",
@@ -809,9 +816,16 @@
    "days": [
     9
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "判断権の所在を明確にし、自分が決められないことを角を立てずに伝える型。会議でもメールでも使える。",
+   "examples": [
+    "Ultimately, the decision rests with our CIO.",
+    "Ultimately, the decision rests with the steering committee, so we will share your proposal with them next week."
+   ],
+   "subs": [
+    "headquarters",
+    "the project sponsor",
+    "the legal team"
+   ]
   },
   {
    "id": "e0040",
@@ -823,9 +837,16 @@
    "days": [
     9
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "リスクや論点を上位者・関係部署に早めに上げておく必要を示す型。flag up は英国寄りで、米国では flag this to ___ も多い。",
+   "examples": [
+    "We need to flag this up to security before we proceed.",
+    "We need to flag this up to the parent company's compliance team before we proceed with the contract."
+   ],
+   "subs": [
+    "the CISO",
+    "the audit team",
+    "our manager"
+   ]
   },
   {
    "id": "e0041",
@@ -5289,11 +5310,19 @@
    "channel": "会議",
    "firstDay": 61,
    "days": [
-    61
+    61,
+    100
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "「本当に助かった」を強めに言う口語寄りの型。社外の改まったメールでは ___ was extremely helpful. に置き換える。",
+   "examples": [
+    "That checklist was a real lifesaver.",
+    "The workaround you shared last week was a real lifesaver during the cut-over weekend."
+   ],
+   "subs": [
+    "Your summary",
+    "The template",
+    "The extra hands"
+   ]
   },
   {
    "id": "e0340",
@@ -6871,11 +6900,19 @@
    "channel": "Outlook",
    "firstDay": 79,
    "days": [
-    79
+    79,
+    100
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "時間を確保済みだと伝え、相手にも同じ枠を見込んでもらう型。口頭でもメールでもそのまま使える。",
+   "examples": [
+    "I've set aside half an hour for questions at the end.",
+    "I have set aside two hours on Tuesday afternoon for the design review."
+   ],
+   "subs": [
+    "the whole morning",
+    "30 minutes",
+    "some time next week"
+   ]
   },
   {
    "id": "e0446",
@@ -7435,11 +7472,19 @@
    "channel": "Outlook",
    "firstDay": 84,
    "days": [
-    84
+    84,
+    100
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "相手が感じている義務感を外す丁寧な型。謝罪・急ぎ対応・完璧な準備などに広く使える。チャットでは No need to ___. に縮めてよい。",
+   "examples": [
+    "Please don't feel you need to reply tonight.",
+    "Please do not feel you need to prepare a formal presentation for Thursday."
+   ],
+   "subs": [
+    "apologize",
+    "have all the answers",
+    "join every call"
+   ]
   },
   {
    "id": "e0481",
@@ -9252,7 +9297,133 @@
     "fill in the form for you",
     "send you a sample file"
    ]
+  },
+  {
+   "id": "e0573",
+   "frame": "Would ___ give you enough time to ___?",
+   "ja": "8日なら、休み明けにメールを片付ける時間が十分あるか尋ねる",
+   "scene": "日程調整（グループ会社との通話の終わりに、年明け最初の打ち合わせ日をその場で決める・Day 88とは別表現）",
+   "channel": "会議",
+   "firstDay": 100,
+   "days": [
+    100
+   ],
+   "tone": "相手の準備時間を気づかいながら日程を提案する型。押しつけ感がなく、社内外どちらにも使える。",
+   "examples": [
+    "Would Thursday give you enough time to check the numbers?",
+    "Would the end of next week give your team enough time to review the draft contract?"
+   ],
+   "subs": [
+    "Monday",
+    "two weeks",
+    "the 15th"
+   ]
+  },
+  {
+   "id": "e0574",
+   "frame": "Let's aim for ___ (and adjust if needed).",
+   "ja": "ひとまず先方の時間で10時を目安にし、必要なら調整しようと言う",
+   "scene": "日程調整（グループ会社との通話の終わりに、年明け最初の打ち合わせ日をその場で決める・Day 88とは別表現）",
+   "channel": "会議",
+   "firstDay": 100,
+   "days": [
+    100
+   ],
+   "tone": "日時や目標を「仮の目安」として置く軽い型。確定ではないことが伝わる。メールでは Let's tentatively aim for ___. とするとより丁寧になる。",
+   "examples": [
+    "Let's aim for Friday and adjust if needed.",
+    "Let's tentatively aim for mid-February for the go-live and adjust if needed once testing starts."
+   ],
+   "subs": [
+    "the end of the month",
+    "two sessions a week",
+    "a 30-minute slot"
+   ]
+  },
+  {
+   "id": "e0575",
+   "frame": "No harm done — ___.",
+   "ja": "まだ作業を始めていなかったので、実害はなかったと伝える",
+   "scene": "相手を楽にする一言（グループ会社の担当者が誤ったファイルを送って謝ってきたので、気にしなくていいと伝える・Day 88とは別表現）",
+   "channel": "Teams",
+   "firstDay": 100,
+   "days": [
+    100
+   ],
+   "tone": "相手のミスを軽く受け流す定番の一言。後ろに理由を添えると相手がさらに安心する。チャット・口頭向けで、メールでは It didn't cause any issues on our side. に寄せる。",
+   "examples": [
+    "No harm done — I caught it before the meeting.",
+    "No harm done — the figures had not yet been shared outside the team."
+   ],
+   "subs": [
+    "we hadn't sent it out yet",
+    "it was only a draft",
+    "I fixed it on my end"
+   ]
+  },
+  {
+   "id": "e0576",
+   "frame": "These things happen(, especially ___).",
+   "ja": "版がたくさん出回っていると、こういうことは起きるものだと言う",
+   "scene": "相手を楽にする一言（グループ会社の担当者が誤ったファイルを送って謝ってきたので、気にしなくていいと伝える・Day 88とは別表現）",
+   "channel": "Teams",
+   "firstDay": 100,
+   "days": [
+    100
+   ],
+   "tone": "ミスを個人の責任にせず、状況のせいとして和らげる型。especially 以下で事情に理解を示せる。",
+   "examples": [
+    "These things happen, especially at the end of the year.",
+    "These things happen, especially when several teams are updating the same file."
+   ],
+   "subs": [
+    "on a Friday",
+    "during a migration",
+    "when we're all rushing"
+   ]
+  },
+  {
+   "id": "e0577",
+   "frame": "You (really) went above and beyond (to ___).",
+   "ja": "期待以上のことをしてくれたと伝える",
+   "scene": "感謝（年末に急ぎのデータ提出に対応してくれたグループ会社の担当者にメールで礼を言う・Day 87・89とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 100,
+   "days": [
+    100
+   ],
+   "tone": "通常の範囲を超えた対応への強い感謝。具体的に何をしてくれたかを続けると形式的に聞こえない。メールでも口頭でも使える。",
+   "examples": [
+    "You really went above and beyond on this one — thanks!",
+    "You went above and beyond to make sure the migration finished before the holidays."
+   ],
+   "subs": [
+    "to get it done on time",
+    "with the testing",
+    "for the team"
+   ]
+  },
+  {
+   "id": "e0578",
+   "frame": "___ meant (that) we could ___.",
+   "ja": "素早く対応してくれたおかげで、報告を2日早く終えられたと伝える",
+   "scene": "感謝（年末に急ぎのデータ提出に対応してくれたグループ会社の担当者にメールで礼を言う・Day 87・89とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 100,
+   "days": [
+    100
+   ],
+   "tone": "相手の行動がどんな結果につながったかを示し、礼に具体性を持たせる型。チャットでもメールでも自然に使える。",
+   "examples": [
+    "Your quick reply meant we could close the ticket today.",
+    "Your early feedback meant that we could fix the design issues before the vendor started development."
+   ],
+   "subs": [
+    "Your help",
+    "Having the data early",
+    "The extra test run"
+   ]
   }
  ],
- "updated": "2026-12-09T10:11:14.916Z"
+ "updated": "2026-12-10T10:11:16.442Z"
 }

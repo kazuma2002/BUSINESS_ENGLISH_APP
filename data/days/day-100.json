@@ -1,0 +1,348 @@
+{
+ "version": 1,
+ "day": 100,
+ "date": "2026-12-10",
+ "scenes": [
+  {
+   "title": "日程調整（グループ会社との通話の終わりに、年明け最初の打ち合わせ日をその場で決める・Day 88とは別表現）",
+   "channel": "会議",
+   "setting": "ドイツのグループ会社のLenaと、ID管理基盤の更改について週次通話をしている。終わり際に、年末年始の休暇を踏まえて年明け最初の打ち合わせ日をその場で決めたい。",
+   "dialogue": {
+    "kind": "chat",
+    "learner": "Ken",
+    "lines": [
+     {
+      "who": "Ken",
+      "text": "Before we wrap up, could we quickly agree on our first meeting next year?"
+     },
+     {
+      "who": "Lena",
+      "text": "Good idea. I'm off until January 6th, though."
+     },
+     {
+      "who": "Ken",
+      "text": "No problem. **Would the 8th give you enough time to** catch up on your emails first?"
+     },
+     {
+      "who": "Lena",
+      "text": "The 8th should be fine. Morning your time would be late afternoon for me, right?"
+     },
+     {
+      "who": "Ken",
+      "text": "Yes, 5 p.m. here would be 9 a.m. in Frankfurt."
+     },
+     {
+      "who": "Lena",
+      "text": "Hmm, 9 a.m. is usually packed with internal stand-ups."
+     },
+     {
+      "who": "Ken",
+      "text": "Then **let's aim for** 10 a.m. your time **and adjust if needed**."
+     },
+     {
+      "who": "Lena",
+      "text": "That works. How long should we plan for?"
+     },
+     {
+      "who": "Ken",
+      "text": "There's quite a lot to cover, so **I've set aside an hour for** it on my side."
+     },
+     {
+      "who": "Lena",
+      "text": "An hour sounds right. Should we include the vendor as well?"
+     },
+     {
+      "who": "Ken",
+      "text": "Let's keep the first one internal and bring them in the week after."
+     },
+     {
+      "who": "Lena",
+      "text": "Agreed. Will you send the invite?"
+     },
+     {
+      "who": "Ken",
+      "text": "Yes, I'll send it out today with a draft agenda."
+     },
+     {
+      "who": "Lena",
+      "text": "Perfect. Thanks, Ken."
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "8日なら、休み明けにメールを片付ける時間が十分あるか尋ねる",
+     "frame": "Would ___ give you enough time to ___?",
+     "review": false,
+     "tone": "相手の準備時間を気づかいながら日程を提案する型。押しつけ感がなく、社内外どちらにも使える。",
+     "examples": [
+      "Would Thursday give you enough time to check the numbers?",
+      "Would the end of next week give your team enough time to review the draft contract?"
+     ],
+     "subs": [
+      "Monday",
+      "two weeks",
+      "the 15th"
+     ],
+     "expr": "e0573"
+    },
+    {
+     "ja": "ひとまず先方の時間で10時を目安にし、必要なら調整しようと言う",
+     "frame": "Let's aim for ___ (and adjust if needed).",
+     "review": false,
+     "tone": "日時や目標を「仮の目安」として置く軽い型。確定ではないことが伝わる。メールでは Let's tentatively aim for ___. とするとより丁寧になる。",
+     "examples": [
+      "Let's aim for Friday and adjust if needed.",
+      "Let's tentatively aim for mid-February for the go-live and adjust if needed once testing starts."
+     ],
+     "subs": [
+      "the end of the month",
+      "two sessions a week",
+      "a 30-minute slot"
+     ],
+     "expr": "e0574"
+    },
+    {
+     "ja": "こちらでは1時間を確保してあると伝える",
+     "frame": "I've set aside ___ for ___.",
+     "review": true,
+     "expr": "e0445",
+     "tone": "時間を確保済みだと伝え、相手にも同じ枠を見込んでもらう型。口頭でもメールでもそのまま使える。",
+     "examples": [
+      "I've set aside half an hour for questions at the end.",
+      "I have set aside two hours on Tuesday afternoon for the design review."
+     ],
+     "subs": [
+      "the whole morning",
+      "30 minutes",
+      "some time next week"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "相手を楽にする一言（グループ会社の担当者が誤ったファイルを送って謝ってきたので、気にしなくていいと伝える・Day 88とは別表現）",
+   "channel": "Teams",
+   "setting": "シンガポールのグループ会社のMarcusから、ライセンス棚卸しの古い版のファイルを送ってしまったとTeamsで謝罪が来た。大事には至っていないので、気にしなくていいと伝えたい。",
+   "dialogue": {
+    "kind": "chat",
+    "learner": "Ken",
+    "lines": [
+     {
+      "who": "Marcus",
+      "text": "Hi Ken, I'm so sorry — I just realized I sent you last month's version of the license list."
+     },
+     {
+      "who": "Ken",
+      "text": "Hi Marcus, thanks for flagging it. **No harm done** — I hadn't started on it yet."
+     },
+     {
+      "who": "Marcus",
+      "text": "Phew. I'll send the correct one in a minute."
+     },
+     {
+      "who": "Ken",
+      "text": "Great. **These things happen**, especially with so many versions flying around."
+     },
+     {
+      "who": "Marcus",
+      "text": "True. We had three people editing it this week."
+     },
+     {
+      "who": "Ken",
+      "text": "That explains it. Maybe we could keep a single copy on SharePoint from now on?"
+     },
+     {
+      "who": "Marcus",
+      "text": "Good idea. I'll set that up today."
+     },
+     {
+      "who": "Marcus",
+      "text": "Here's the right file. Sorry again for the trouble."
+     },
+     {
+      "who": "Ken",
+      "text": "Got it, thanks. **Please don't feel you need to** apologize — it really wasn't a problem."
+     },
+     {
+      "who": "Marcus",
+      "text": "Thanks, that's kind of you."
+     },
+     {
+      "who": "Ken",
+      "text": "I'll go through it tomorrow and let you know if anything looks odd."
+     },
+     {
+      "who": "Marcus",
+      "text": "Sounds good. Have a good evening!"
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "まだ作業を始めていなかったので、実害はなかったと伝える",
+     "frame": "No harm done — ___.",
+     "review": false,
+     "tone": "相手のミスを軽く受け流す定番の一言。後ろに理由を添えると相手がさらに安心する。チャット・口頭向けで、メールでは It didn't cause any issues on our side. に寄せる。",
+     "examples": [
+      "No harm done — I caught it before the meeting.",
+      "No harm done — the figures had not yet been shared outside the team."
+     ],
+     "subs": [
+      "we hadn't sent it out yet",
+      "it was only a draft",
+      "I fixed it on my end"
+     ],
+     "expr": "e0575"
+    },
+    {
+     "ja": "版がたくさん出回っていると、こういうことは起きるものだと言う",
+     "frame": "These things happen(, especially ___).",
+     "review": false,
+     "tone": "ミスを個人の責任にせず、状況のせいとして和らげる型。especially 以下で事情に理解を示せる。",
+     "examples": [
+      "These things happen, especially at the end of the year.",
+      "These things happen, especially when several teams are updating the same file."
+     ],
+     "subs": [
+      "on a Friday",
+      "during a migration",
+      "when we're all rushing"
+     ],
+     "expr": "e0576"
+    },
+    {
+     "ja": "謝らなくていい、本当に問題なかったと伝える",
+     "frame": "Please don't feel you need to ___.",
+     "review": true,
+     "expr": "e0480",
+     "tone": "相手が感じている義務感を外す丁寧な型。謝罪・急ぎ対応・完璧な準備などに広く使える。チャットでは No need to ___. に縮めてよい。",
+     "examples": [
+      "Please don't feel you need to reply tonight.",
+      "Please do not feel you need to prepare a formal presentation for Thursday."
+     ],
+     "subs": [
+      "apologize",
+      "have all the answers",
+      "join every call"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "感謝（年末に急ぎのデータ提出に対応してくれたグループ会社の担当者にメールで礼を言う・Day 87・89とは別表現）",
+   "channel": "Outlook",
+   "setting": "本社への年次IT資産報告のため、米国のグループ会社のSarahに急ぎでサーバー台帳のデータを頼み、期限前に出してもらえた。報告を無事に提出できたので、メールでしっかり礼を伝えたい。",
+   "dialogue": {
+    "kind": "mail",
+    "learner": "Ken Sato",
+    "mails": [
+     {
+      "from": "Ken Sato",
+      "to": "Sarah Collins",
+      "subject": "Thank you – server inventory data",
+      "body": "Hi Sarah,\n\nI wanted to let you know that we submitted the annual IT asset report to headquarters this morning.\n\nThank you so much for pulling the server inventory data together at such short notice. **You really went above and beyond** — I know you had to check several systems by hand to get the figures right.\n\n**Your quick turnaround meant we could** finish the report two days early, and HQ had no follow-up questions. The notes you added on the decommissioned servers **were a real lifesaver** during our internal review.\n\nIf there's ever anything I can help with on your side, please let me know.\n\nBest regards,\nKen"
+     },
+     {
+      "from": "Sarah Collins",
+      "to": "Ken Sato",
+      "subject": "RE: Thank you – server inventory data",
+      "body": "Hi Ken,\n\nThanks for the kind note — I'm glad it all came together in time.\n\nIt was actually a good chance for us to clean up our own records, so it helped us too. I'll keep the sheet updated so next year should be much easier.\n\nHave a great holiday season!\n\nBest,\nSarah"
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "期待以上のことをしてくれたと伝える",
+     "frame": "You (really) went above and beyond (to ___).",
+     "review": false,
+     "tone": "通常の範囲を超えた対応への強い感謝。具体的に何をしてくれたかを続けると形式的に聞こえない。メールでも口頭でも使える。",
+     "examples": [
+      "You really went above and beyond on this one — thanks!",
+      "You went above and beyond to make sure the migration finished before the holidays."
+     ],
+     "subs": [
+      "to get it done on time",
+      "with the testing",
+      "for the team"
+     ],
+     "expr": "e0577"
+    },
+    {
+     "ja": "素早く対応してくれたおかげで、報告を2日早く終えられたと伝える",
+     "frame": "___ meant (that) we could ___.",
+     "review": false,
+     "tone": "相手の行動がどんな結果につながったかを示し、礼に具体性を持たせる型。チャットでもメールでも自然に使える。",
+     "examples": [
+      "Your quick reply meant we could close the ticket today.",
+      "Your early feedback meant that we could fix the design issues before the vendor started development."
+     ],
+     "subs": [
+      "Your help",
+      "Having the data early",
+      "The extra test run"
+     ],
+     "expr": "e0578"
+    },
+    {
+     "ja": "廃止済みサーバーについての注記が本当に助かったと伝える",
+     "frame": "___ was a real lifesaver.",
+     "review": true,
+     "expr": "e0339",
+     "tone": "「本当に助かった」を強めに言う口語寄りの型。社外の改まったメールでは ___ was extremely helpful. に置き換える。",
+     "examples": [
+      "That checklist was a real lifesaver.",
+      "The workaround you shared last week was a real lifesaver during the cut-over weekend."
+     ],
+     "subs": [
+      "Your summary",
+      "The template",
+      "The extra hands"
+     ]
+    }
+   ]
+  }
+ ],
+ "backfill": [
+  {
+   "expr": "e0038",
+   "tone": "全社・グループ展開の前に関係者の合意を取る必要性を示す型。buy-in は「納得して乗ってもらうこと」で、単なる承認より広い。",
+   "examples": [
+    "We need to get buy-in from the local IT teams before we roll this out group-wide.",
+    "We will need to get buy-in from the regional CFOs before we roll the new approval flow out group-wide."
+   ],
+   "subs": [
+    "the business units",
+    "the regional heads",
+    "the end users"
+   ]
+  },
+  {
+   "expr": "e0039",
+   "tone": "判断権の所在を明確にし、自分が決められないことを角を立てずに伝える型。会議でもメールでも使える。",
+   "examples": [
+    "Ultimately, the decision rests with our CIO.",
+    "Ultimately, the decision rests with the steering committee, so we will share your proposal with them next week."
+   ],
+   "subs": [
+    "headquarters",
+    "the project sponsor",
+    "the legal team"
+   ]
+  },
+  {
+   "expr": "e0040",
+   "tone": "リスクや論点を上位者・関係部署に早めに上げておく必要を示す型。flag up は英国寄りで、米国では flag this to ___ も多い。",
+   "examples": [
+    "We need to flag this up to security before we proceed.",
+    "We need to flag this up to the parent company's compliance team before we proceed with the contract."
+   ],
+   "subs": [
+    "the CISO",
+    "the audit team",
+    "our manager"
+   ]
+  }
+ ],
+ "handoff": "3巡目の48日目。今日は日程調整（年明け最初の打ち合わせ日を通話の終わりに決める・会議）、相手を楽にする一言（誤ったファイルを送って謝ってきた相手に気にしなくていいと伝える・Teams）、感謝（急ぎのデータ提出に対応してくれた相手にメールで礼を言う・Outlook）を扱った。直近14日の場面×チャネルが全組み合わせで埋まっているため、最終出題が古い順に回した。次回は関係づくり×Teams（Day 90）、進捗共有×Teams（Day 91）、確認・聞き返し×会議（Day 90）、催促・フォロー×Outlook（Day 92）、スモールトーク×Teams（Day 92）から選ぶとよい。今日の「No harm done — ___.」「These things happen.」は e0397（Don't worry too much about ___ for now.）と同じ場面に並べない。「Let's aim for ___.」は e0500（Let's pencil in ___ for now）と意味が近いので同日に出さない。「___ meant we could ___.」は e0497（Thanks to ___, we were able to ___.）と同日に出さない。今回の再出題は e0445・e0480・e0339 とした。優先して再出題する1x項目は e0451・e0173・e0463・e0465・e0475・e0479・e0483・e0484。lifesaver は口語寄りなので、社外の改まったメールでは extremely helpful に置き換えると添えること。"
+}

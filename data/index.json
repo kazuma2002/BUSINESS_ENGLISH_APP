@@ -1,7 +1,7 @@
 {
  "version": 1,
  "app": "Daily Business English",
- "latestDay": 99,
+ "latestDay": 100,
  "days": [
   {
    "day": 1,
@@ -5527,11 +5527,72 @@
      ]
     }
    ]
+  },
+  {
+   "day": 100,
+   "date": "2026-12-10",
+   "file": "days/day-100.json",
+   "scenes": [
+    {
+     "title": "日程調整（グループ会社との通話の終わりに、年明け最初の打ち合わせ日をその場で決める・Day 88とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0573",
+       "review": false
+      },
+      {
+       "id": "e0574",
+       "review": false
+      },
+      {
+       "id": "e0445",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "相手を楽にする一言（グループ会社の担当者が誤ったファイルを送って謝ってきたので、気にしなくていいと伝える・Day 88とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0575",
+       "review": false
+      },
+      {
+       "id": "e0576",
+       "review": false
+      },
+      {
+       "id": "e0480",
+       "review": true
+      }
+     ]
+    },
+    {
+     "title": "感謝（年末に急ぎのデータ提出に対応してくれたグループ会社の担当者にメールで礼を言う・Day 87・89とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0577",
+       "review": false
+      },
+      {
+       "id": "e0578",
+       "review": false
+      },
+      {
+       "id": "e0339",
+       "review": true
+      }
+     ]
+    }
+   ]
   }
  ],
  "handoff": {
-  "day": 99,
-  "text": "3巡目の47日目。今日は催促・フォロー（アクセス権棚卸しの確認をやんわり催促する・Teams）、スモールトーク（来日した相手に資料を送るメールの冒頭で出張の話をする・Outlook）、依頼（紹介された初めてのベンダー担当者にログ抽出を頼む・Teams）を扱った。前回の申し送りどおり、催促・フォロー×Teams とスモールトーク×Outlook（Day 86）、依頼×Teams（Day 87）を回した。次回は感謝×Outlook（Day 87）と、日程調整×会議（Day 88）・会議の入り×会議（Day 88）のうち片方、加えて相手を楽にする一言×Teams（Day 88）を回すとよい。今日の「Just circling back on ___.」は e0245（Bumping ___ up in case it got buried.）、e0415（Just a gentle nudge on ___.）と同じ場面に並べない。「I got your name from ___.」は e0148（___ suggested I reach out to you about ___.）と同日に出さない。「If it's easier, I can ___.」は e0502（Happy to jump on a quick call if ___.）と並べると重複感が出るので分ける。今回の再出題は e0472・e0525・e0469 とした。優先して再出題する1x項目は e0445・e0451・e0173・e0463・e0465・e0475・e0479・e0480。thumbs-up はチャット専用で、メールでは drop me a quick note に置き換えると添えること。"
+  "day": 100,
+  "text": "3巡目の48日目。今日は日程調整（年明け最初の打ち合わせ日を通話の終わりに決める・会議）、相手を楽にする一言（誤ったファイルを送って謝ってきた相手に気にしなくていいと伝える・Teams）、感謝（急ぎのデータ提出に対応してくれた相手にメールで礼を言う・Outlook）を扱った。直近14日の場面×チャネルが全組み合わせで埋まっているため、最終出題が古い順に回した。次回は関係づくり×Teams（Day 90）、進捗共有×Teams（Day 91）、確認・聞き返し×会議（Day 90）、催促・フォロー×Outlook（Day 92）、スモールトーク×Teams（Day 92）から選ぶとよい。今日の「No harm done — ___.」「These things happen.」は e0397（Don't worry too much about ___ for now.）と同じ場面に並べない。「Let's aim for ___.」は e0500（Let's pencil in ___ for now）と意味が近いので同日に出さない。「___ meant we could ___.」は e0497（Thanks to ___, we were able to ___.）と同日に出さない。今回の再出題は e0445・e0480・e0339 とした。優先して再出題する1x項目は e0451・e0173・e0463・e0465・e0475・e0479・e0483・e0484。lifesaver は口語寄りなので、社外の改まったメールでは extremely helpful に置き換えると添えること。"
  },
- "updated": "2026-12-09T10:11:14.916Z"
+ "updated": "2026-12-10T10:11:16.442Z"
 }
