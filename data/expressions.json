@@ -858,9 +858,16 @@
    "days": [
     10
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "説明の途中で一部に焦点を絞る合図。for a moment で「すぐ全体に戻る」ことを示し、聞き手を迷わせない。会議・プレゼン向き。",
+   "examples": [
+    "Let's zoom in on the Singapore numbers for a moment.",
+    "Before we move on to the timeline, let us zoom in on the cost breakdown for a moment."
+   ],
+   "subs": [
+    "the open defects",
+    "last month's incidents",
+    "the license costs"
+   ]
   },
   {
    "id": "e0042",
@@ -873,9 +880,16 @@
     10,
     22
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "情報や決定を自分たちへの影響に言い換える型。報告を「だから何か」につなげる。口頭・メールどちらにも使える。",
+   "examples": [
+    "What this means for us is one more week of testing.",
+    "What this means for us is that the go-live date will need to move to the end of March."
+   ],
+   "subs": [
+    "a tighter budget",
+    "more manual work in January",
+    "an extra approval step"
+   ]
   },
   {
    "id": "e0043",
@@ -887,9 +901,16 @@
    "days": [
     10
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "注意点を大げさにせず挙げる型。flag は「念のため目印を付ける」程度の軽さで、問題提起ほど強くない。",
+   "examples": [
+    "One thing worth flagging here is the license cost.",
+    "One thing worth flagging here is that the current contract renews automatically in April."
+   ],
+   "subs": [
+    "the data retention rule",
+    "the dependency on the network upgrade",
+    "the holiday schedule"
+   ]
   },
   {
    "id": "e0044",
@@ -1947,11 +1968,19 @@
    "channel": "Teams",
    "firstDay": 23,
    "days": [
-    23
+    23,
+    101
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "催促の角を取る定番の書き出し。friendly で責める意図がないことを示す。チャットでは Quick reminder: ___ と短くしてよい。",
+   "examples": [
+    "Quick reminder that the timesheets are due today!",
+    "Just a friendly reminder that the access review responses are due by the end of next week."
+   ],
+   "subs": [
+    "the budget forms",
+    "the security training",
+    "the vendor evaluation sheets"
+   ]
   },
   {
    "id": "e0114",
@@ -3186,11 +3215,19 @@
    "channel": "会議",
    "firstDay": 37,
    "days": [
-    37
+    37,
+    101
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "聞き間違えやすい2択を示して確かめる型。fifteen/fifty、Tuesday/Thursday など音が近い語に特に有効。口頭・チャット向き。",
+   "examples": [
+    "Sorry, was that Tuesday or Thursday?",
+    "Just to confirm the figure in your earlier email, was that 1.3 million or 3.1 million yen?"
+   ],
+   "subs": [
+    "the 13th or the 30th",
+    "AM or PM",
+    "version 2 or version 3"
+   ]
   },
   {
    "id": "e0197",
@@ -7018,11 +7055,19 @@
    "channel": "Teams",
    "firstDay": 80,
    "days": [
-    80
+    80,
+    101
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "用件なしで声をかける理由を軽く添える型。主語 I を省いた口語形でチャット向き。メールでは I thought I would reach out since ___ と主語を入れる。",
+   "examples": [
+    "Thought I'd say hi since we'll be on the same workstream from next week.",
+    "I thought I would reach out and say hi since we will be working together on the data platform project."
+   ],
+   "subs": [
+    "you've just joined the team",
+    "we're both in the steering committee",
+    "you're new to the Tokyo office"
+   ]
   },
   {
    "id": "e0452",
@@ -9423,7 +9468,133 @@
     "Having the data early",
     "The extra test run"
    ]
+  },
+  {
+   "id": "e0579",
+   "frame": "We haven't been formally introduced, but ___.",
+   "ja": "正式に紹介されてはいないがと前置きして、自分の役割を伝える",
+   "scene": "関係づくり（ベンダー側の新メンバーがプロジェクトのチャネルに加わったので、Teamsでこちらから最初に挨拶する・Day 80・90とは別表現）",
+   "channel": "Teams",
+   "firstDay": 101,
+   "days": [
+    101
+   ],
+   "tone": "紹介を経ずに話しかける気まずさを先に解く前置き。チャット・口頭・メールのいずれでも使え、後ろに自分の役割か用件を続ける。",
+   "examples": [
+    "We haven't been formally introduced, but I'm Ken from the IT planning team.",
+    "We have not been formally introduced, but I am the project lead for the ERP upgrade and wanted to connect before the workshop."
+   ],
+   "subs": [
+    "I look after the security reviews",
+    "I'm the one who sent the survey",
+    "I work with Sophie on the migration"
+   ]
+  },
+  {
+   "id": "e0580",
+   "frame": "It'd be good to have a quick sync at some point to ___.",
+   "ja": "どこかで短く打ち合わせて、未決事項を一緒に確認できるとよいと提案する",
+   "scene": "関係づくり（ベンダー側の新メンバーがプロジェクトのチャネルに加わったので、Teamsでこちらから最初に挨拶する・Day 80・90とは別表現）",
+   "channel": "Teams",
+   "firstDay": 101,
+   "days": [
+    101
+   ],
+   "tone": "日時を決めずに場を持つ意思だけを示す、圧の弱い提案。sync は社内外で通じる口語で、改まったメールでは a short call に置き換える。",
+   "examples": [
+    "It'd be good to have a quick sync at some point to compare notes.",
+    "It would be good to have a short call at some point next week to agree on the test approach."
+   ],
+   "subs": [
+    "walk through the timeline",
+    "agree on the handover",
+    "clarify the roles"
+   ]
+  },
+  {
+   "id": "e0581",
+   "frame": "Could you drop ___ in the chat?",
+   "ja": "回線が悪いので、相手の電話番号をチャットに貼ってほしいと頼む",
+   "scene": "確認・聞き返し（音声が不安定なベンダーとの通話で、数字や連絡先を聞き返して復唱する・Day 86・90とは別表現）",
+   "channel": "会議",
+   "firstDay": 101,
+   "days": [
+    101
+   ],
+   "tone": "聞き取りにくい情報を文字でもらう、通話中の実用的な一言。drop は口語でやわらかい。メールや改まった場面では share ___ in the chat / send ___ by email にする。",
+   "examples": [
+    "Could you drop the link in the chat?",
+    "Could you please share the ticket number in the chat so that everyone has it for reference?"
+   ],
+   "subs": [
+    "the file path",
+    "the server names",
+    "the meeting ID"
+   ]
+  },
+  {
+   "id": "e0582",
+   "frame": "Let me read that back to you: ___.",
+   "ja": "聞いた内容をこれから復唱して確認すると切り出す",
+   "scene": "確認・聞き返し（音声が不安定なベンダーとの通話で、数字や連絡先を聞き返して復唱する・Day 86・90とは別表現）",
+   "channel": "会議",
+   "firstDay": 101,
+   "days": [
+    101
+   ],
+   "tone": "数字・日時・手順を自分の言葉で繰り返し、認識のずれを防ぐ型。通話向けで、メールでは To make sure I have this right, ___ と書く。",
+   "examples": [
+    "Let me read that back to you: room 4B, 2 p.m., bring your laptop.",
+    "To make sure I have this right, the vendor will deliver the hardware on the 14th and install it on the 15th."
+   ],
+   "subs": [
+    "the order number",
+    "the steps",
+    "the new go-live date"
+   ]
+  },
+  {
+   "id": "e0583",
+   "frame": "We're nearly there — only ___ (left) to go.",
+   "ja": "ほぼ揃っていて、残りはあと2拠点だけだと伝える",
+   "scene": "催促・フォロー（グループ各社にライセンス棚卸しの提出期限をメールでリマインドする・Day 89・92とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 101,
+   "days": [
+    101
+   ],
+   "tone": "進み具合を前向きに伝え、残りの人に「あと少し」と感じてもらう型。催促の圧を下げつつ未提出者を意識させる。チャット・メールどちらにも使える。",
+   "examples": [
+    "We're nearly there — only three tickets left to go.",
+    "We are nearly there, with only the Bangkok and Jakarta offices left to go."
+   ],
+   "subs": [
+    "two test cases",
+    "one approval",
+    "a few sign-offs"
+   ]
+  },
+  {
+   "id": "e0584",
+   "frame": "Please let us know if ___ is likely to be a problem(, and we'll ___).",
+   "ja": "金曜の期限が難しそうなら知らせてほしい、何とか調整すると伝える",
+   "scene": "催促・フォロー（グループ各社にライセンス棚卸しの提出期限をメールでリマインドする・Day 89・92とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 101,
+   "days": [
+    101
+   ],
+   "tone": "期限を守れない相手に早めに言い出す逃げ道を作る型。和らげたまま期限は保てる。チャットでは Let me know if ___ is going to be tricky. とくだける。",
+   "examples": [
+    "Let me know if Monday is going to be tricky for you.",
+    "Please let us know if the new schedule is likely to be a problem for your team, and we will look at alternatives."
+   ],
+   "subs": [
+    "the cut-off date",
+    "the file format",
+    "the review timing"
+   ]
   }
  ],
- "updated": "2026-12-10T10:11:16.442Z"
+ "updated": "2026-12-11T10:11:36.611Z"
 }

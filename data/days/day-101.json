@@ -1,0 +1,348 @@
+{
+ "version": 1,
+ "day": 101,
+ "date": "2026-12-11",
+ "scenes": [
+  {
+   "title": "関係づくり（ベンダー側の新メンバーがプロジェクトのチャネルに加わったので、Teamsでこちらから最初に挨拶する・Day 80・90とは別表現）",
+   "channel": "Teams",
+   "setting": "ネットワーク更改プロジェクトのTeamsチャネルに、ベンダー側のインフラ担当Marcoが追加された。まだ紹介の場がないので、Kenからチャットで挨拶し、一度短く話す機会を作りたい。",
+   "dialogue": {
+    "kind": "chat",
+    "learner": "Ken",
+    "lines": [
+     {
+      "who": "Ken",
+      "text": "Hi Marco, **thought I'd say hi since** you've just joined the project channel."
+     },
+     {
+      "who": "Marco",
+      "text": "Hi Ken! Thanks for reaching out. I was added yesterday."
+     },
+     {
+      "who": "Ken",
+      "text": "**We haven't been formally introduced, but** I'm handling the network renewal on the client side."
+     },
+     {
+      "who": "Marco",
+      "text": "Nice to meet you. Sophie mentioned your name at our internal kickoff."
+     },
+     {
+      "who": "Ken",
+      "text": "Good to hear. How are you finding the project so far?"
+     },
+     {
+      "who": "Marco",
+      "text": "Still reading through the documents, to be honest. There's a lot."
+     },
+     {
+      "who": "Ken",
+      "text": "Totally understandable. The high-level design is the best place to start."
+     },
+     {
+      "who": "Marco",
+      "text": "Thanks, I'll start with that one."
+     },
+     {
+      "who": "Ken",
+      "text": "**It'd be good to have a quick sync at some point to** go through the open items together."
+     },
+     {
+      "who": "Marco",
+      "text": "That would be great. Maybe early next week?"
+     },
+     {
+      "who": "Ken",
+      "text": "Sure, I'll send you a couple of options."
+     },
+     {
+      "who": "Marco",
+      "text": "Perfect. Looking forward to working with you."
+     },
+     {
+      "who": "Ken",
+      "text": "Same here. Welcome aboard!"
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "相手がプロジェクトのチャネルに加わったばかりなので、挨拶しておこうと思ったと伝える",
+     "frame": "Thought I'd (reach out and) say hi since ___.",
+     "review": true,
+     "expr": "e0451",
+     "tone": "用件なしで声をかける理由を軽く添える型。主語 I を省いた口語形でチャット向き。メールでは I thought I would reach out since ___ と主語を入れる。",
+     "examples": [
+      "Thought I'd say hi since we'll be on the same workstream from next week.",
+      "I thought I would reach out and say hi since we will be working together on the data platform project."
+     ],
+     "subs": [
+      "you've just joined the team",
+      "we're both in the steering committee",
+      "you're new to the Tokyo office"
+     ]
+    },
+    {
+     "ja": "正式に紹介されてはいないがと前置きして、自分の役割を伝える",
+     "frame": "We haven't been formally introduced, but ___.",
+     "review": false,
+     "tone": "紹介を経ずに話しかける気まずさを先に解く前置き。チャット・口頭・メールのいずれでも使え、後ろに自分の役割か用件を続ける。",
+     "examples": [
+      "We haven't been formally introduced, but I'm Ken from the IT planning team.",
+      "We have not been formally introduced, but I am the project lead for the ERP upgrade and wanted to connect before the workshop."
+     ],
+     "subs": [
+      "I look after the security reviews",
+      "I'm the one who sent the survey",
+      "I work with Sophie on the migration"
+     ],
+     "expr": "e0579"
+    },
+    {
+     "ja": "どこかで短く打ち合わせて、未決事項を一緒に確認できるとよいと提案する",
+     "frame": "It'd be good to have a quick sync at some point to ___.",
+     "review": false,
+     "tone": "日時を決めずに場を持つ意思だけを示す、圧の弱い提案。sync は社内外で通じる口語で、改まったメールでは a short call に置き換える。",
+     "examples": [
+      "It'd be good to have a quick sync at some point to compare notes.",
+      "It would be good to have a short call at some point next week to agree on the test approach."
+     ],
+     "subs": [
+      "walk through the timeline",
+      "agree on the handover",
+      "clarify the roles"
+     ],
+     "expr": "e0580"
+    }
+   ]
+  },
+  {
+   "title": "確認・聞き返し（音声が不安定なベンダーとの通話で、数字や連絡先を聞き返して復唱する・Day 86・90とは別表現）",
+   "channel": "会議",
+   "setting": "インドのベンダーのArjunと、週末のサーバー移行の段取りを通話で確認している。回線が不安定で、台数や夜間の連絡先が聞き取りにくい。Kenは聞き返し、最後に要点を復唱したい。",
+   "dialogue": {
+    "kind": "chat",
+    "learner": "Ken",
+    "lines": [
+     {
+      "who": "Arjun",
+      "text": "So the cutover starts at 11 p.m. on Saturday, with about fifteen servers in the first batch."
+     },
+     {
+      "who": "Ken",
+      "text": "Sorry, **was that fifteen or fifty**?"
+     },
+     {
+      "who": "Arjun",
+      "text": "Fifteen, one-five. The remaining thirty-five go in the second batch."
+     },
+     {
+      "who": "Ken",
+      "text": "Got it, thanks. And who's our contact on your side during the night?"
+     },
+     {
+      "who": "Arjun",
+      "text": "That'll be Deepak. His mobile is plus nine one, nine eight four..."
+     },
+     {
+      "who": "Ken",
+      "text": "Sorry, the line isn't great. **Could you drop his number in the chat**?"
+     },
+     {
+      "who": "Arjun",
+      "text": "Sure, I've just sent it."
+     },
+     {
+      "who": "Ken",
+      "text": "Thanks, I've got it. **Let me read that back to you:** we start at 11 p.m. Saturday, fifteen servers first, and Deepak is on call."
+     },
+     {
+      "who": "Arjun",
+      "text": "That's right. Oh, and the rollback decision point is 3 a.m."
+     },
+     {
+      "who": "Ken",
+      "text": "3 a.m. Japan time, I assume?"
+     },
+     {
+      "who": "Arjun",
+      "text": "Yes, Japan time."
+     },
+     {
+      "who": "Ken",
+      "text": "Great. I'll add that to the runbook and share it after the call."
+     },
+     {
+      "who": "Arjun",
+      "text": "Thanks, Ken. Talk to you on Saturday."
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "15台か50台か聞き取れなかったので、どちらだったか確かめる",
+     "frame": "Was that ___ or ___?",
+     "review": true,
+     "expr": "e0196",
+     "tone": "聞き間違えやすい2択を示して確かめる型。fifteen/fifty、Tuesday/Thursday など音が近い語に特に有効。口頭・チャット向き。",
+     "examples": [
+      "Sorry, was that Tuesday or Thursday?",
+      "Just to confirm the figure in your earlier email, was that 1.3 million or 3.1 million yen?"
+     ],
+     "subs": [
+      "the 13th or the 30th",
+      "AM or PM",
+      "version 2 or version 3"
+     ]
+    },
+    {
+     "ja": "回線が悪いので、相手の電話番号をチャットに貼ってほしいと頼む",
+     "frame": "Could you drop ___ in the chat?",
+     "review": false,
+     "tone": "聞き取りにくい情報を文字でもらう、通話中の実用的な一言。drop は口語でやわらかい。メールや改まった場面では share ___ in the chat / send ___ by email にする。",
+     "examples": [
+      "Could you drop the link in the chat?",
+      "Could you please share the ticket number in the chat so that everyone has it for reference?"
+     ],
+     "subs": [
+      "the file path",
+      "the server names",
+      "the meeting ID"
+     ],
+     "expr": "e0581"
+    },
+    {
+     "ja": "聞いた内容をこれから復唱して確認すると切り出す",
+     "frame": "Let me read that back to you: ___.",
+     "review": false,
+     "tone": "数字・日時・手順を自分の言葉で繰り返し、認識のずれを防ぐ型。通話向けで、メールでは To make sure I have this right, ___ と書く。",
+     "examples": [
+      "Let me read that back to you: room 4B, 2 p.m., bring your laptop.",
+      "To make sure I have this right, the vendor will deliver the hardware on the 14th and install it on the 15th."
+     ],
+     "subs": [
+      "the order number",
+      "the steps",
+      "the new go-live date"
+     ],
+     "expr": "e0582"
+    }
+   ]
+  },
+  {
+   "title": "催促・フォロー（グループ各社にライセンス棚卸しの提出期限をメールでリマインドする・Day 89・92とは別表現）",
+   "channel": "Outlook",
+   "setting": "Kenはグループ各社のIT担当に、年次のソフトウェアライセンス棚卸しの提出を依頼している。期限の金曜を前に、未提出の拠点も含めた全員宛てに、責めない調子でリマインドを送りたい。",
+   "dialogue": {
+    "kind": "mail",
+    "learner": "Ken Sato",
+    "mails": [
+     {
+      "from": "Ken Sato",
+      "to": "Group IT contacts",
+      "subject": "Reminder: Software license inventory due Friday, Dec 18",
+      "body": "Hi all,\n\n**Just a friendly reminder that** the annual software license inventory **is due** this Friday, December 18.\n\nThank you to everyone who has already sent theirs in. **We're nearly there — only** two sites **to go**.\n\nIf you haven't had a chance yet, the template and instructions are in the shared folder (FY2026 > License Inventory). It should take around 30 minutes.\n\n**Please let us know if** the Friday deadline **is likely to be a problem, and we'll** work something out.\n\nThanks again for your help.\n\nBest regards,\nKen"
+     },
+     {
+      "from": "Tom Hughes",
+      "to": "Ken Sato",
+      "subject": "RE: Reminder: Software license inventory due Friday, Dec 18",
+      "body": "Hi Ken,\n\nThanks for the reminder, and sorry for the delay on our side. We had a couple of late changes to our design software licenses that we wanted to reflect first.\n\nI'll send our inventory by Thursday at the latest.\n\nBest,\nTom"
+     }
+    ]
+   },
+   "items": [
+    {
+     "ja": "年次のライセンス棚卸しの期限が今週金曜だと、念のため知らせる",
+     "frame": "Just a friendly reminder that ___ (is due ___).",
+     "review": true,
+     "expr": "e0113",
+     "tone": "催促の角を取る定番の書き出し。friendly で責める意図がないことを示す。チャットでは Quick reminder: ___ と短くしてよい。",
+     "examples": [
+      "Quick reminder that the timesheets are due today!",
+      "Just a friendly reminder that the access review responses are due by the end of next week."
+     ],
+     "subs": [
+      "the budget forms",
+      "the security training",
+      "the vendor evaluation sheets"
+     ]
+    },
+    {
+     "ja": "ほぼ揃っていて、残りはあと2拠点だけだと伝える",
+     "frame": "We're nearly there — only ___ (left) to go.",
+     "review": false,
+     "tone": "進み具合を前向きに伝え、残りの人に「あと少し」と感じてもらう型。催促の圧を下げつつ未提出者を意識させる。チャット・メールどちらにも使える。",
+     "examples": [
+      "We're nearly there — only three tickets left to go.",
+      "We are nearly there, with only the Bangkok and Jakarta offices left to go."
+     ],
+     "subs": [
+      "two test cases",
+      "one approval",
+      "a few sign-offs"
+     ],
+     "expr": "e0583"
+    },
+    {
+     "ja": "金曜の期限が難しそうなら知らせてほしい、何とか調整すると伝える",
+     "frame": "Please let us know if ___ is likely to be a problem(, and we'll ___).",
+     "review": false,
+     "tone": "期限を守れない相手に早めに言い出す逃げ道を作る型。和らげたまま期限は保てる。チャットでは Let me know if ___ is going to be tricky. とくだける。",
+     "examples": [
+      "Let me know if Monday is going to be tricky for you.",
+      "Please let us know if the new schedule is likely to be a problem for your team, and we will look at alternatives."
+     ],
+     "subs": [
+      "the cut-off date",
+      "the file format",
+      "the review timing"
+     ],
+     "expr": "e0584"
+    }
+   ]
+  }
+ ],
+ "backfill": [
+  {
+   "expr": "e0041",
+   "tone": "説明の途中で一部に焦点を絞る合図。for a moment で「すぐ全体に戻る」ことを示し、聞き手を迷わせない。会議・プレゼン向き。",
+   "examples": [
+    "Let's zoom in on the Singapore numbers for a moment.",
+    "Before we move on to the timeline, let us zoom in on the cost breakdown for a moment."
+   ],
+   "subs": [
+    "the open defects",
+    "last month's incidents",
+    "the license costs"
+   ]
+  },
+  {
+   "expr": "e0042",
+   "tone": "情報や決定を自分たちへの影響に言い換える型。報告を「だから何か」につなげる。口頭・メールどちらにも使える。",
+   "examples": [
+    "What this means for us is one more week of testing.",
+    "What this means for us is that the go-live date will need to move to the end of March."
+   ],
+   "subs": [
+    "a tighter budget",
+    "more manual work in January",
+    "an extra approval step"
+   ]
+  },
+  {
+   "expr": "e0043",
+   "tone": "注意点を大げさにせず挙げる型。flag は「念のため目印を付ける」程度の軽さで、問題提起ほど強くない。",
+   "examples": [
+    "One thing worth flagging here is the license cost.",
+    "One thing worth flagging here is that the current contract renews automatically in April."
+   ],
+   "subs": [
+    "the data retention rule",
+    "the dependency on the network upgrade",
+    "the holiday schedule"
+   ]
+  }
+ ],
+ "handoff": "3巡目の49日目。今日は関係づくり（ベンダー側の新メンバーにTeamsで最初に挨拶する）、確認・聞き返し（音声が不安定な通話で数字や連絡先を聞き返し、復唱する・会議）、催促・フォロー（グループ各社に提出期限をメールでリマインドする・Outlook）を扱った。次回は進捗共有×Teams（Day 91）、スモールトーク×Teams（Day 92）、会議の入り×会議（Day 93）、進捗共有×Outlook（Day 93）、確認・聞き返し×Outlook（Day 93）から選ぶとよい。今日の「Let me read that back to you: ___.」は e0511（Let me make sure I've got this right）・e0082（So, to recap）と機能が近いので同日に出さない。「Could you drop ___ in the chat?」は e0189（I've dropped ___ in the channel）と取り違えやすいので、並べるなら依頼と報告の違いを tone で示す。「We haven't been formally introduced, but ___.」は e0211（I wanted to introduce myself before we ___）と同じ場面に並べない。「Please let us know if ___ is likely to be a problem」は e0572（If it's easier, I can ___）と同日に出さない。今回の再出題は e0451・e0196・e0113 とした。優先して再出題する1x項目は e0173・e0463・e0465・e0475・e0479・e0483・e0484・e0158・e0416。"
+}

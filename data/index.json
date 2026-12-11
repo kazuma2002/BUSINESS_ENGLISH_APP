@@ -1,7 +1,7 @@
 {
  "version": 1,
  "app": "Daily Business English",
- "latestDay": 100,
+ "latestDay": 101,
  "days": [
   {
    "day": 1,
@@ -5588,11 +5588,72 @@
      ]
     }
    ]
+  },
+  {
+   "day": 101,
+   "date": "2026-12-11",
+   "file": "days/day-101.json",
+   "scenes": [
+    {
+     "title": "関係づくり（ベンダー側の新メンバーがプロジェクトのチャネルに加わったので、Teamsでこちらから最初に挨拶する・Day 80・90とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0451",
+       "review": true
+      },
+      {
+       "id": "e0579",
+       "review": false
+      },
+      {
+       "id": "e0580",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "確認・聞き返し（音声が不安定なベンダーとの通話で、数字や連絡先を聞き返して復唱する・Day 86・90とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0196",
+       "review": true
+      },
+      {
+       "id": "e0581",
+       "review": false
+      },
+      {
+       "id": "e0582",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "催促・フォロー（グループ各社にライセンス棚卸しの提出期限をメールでリマインドする・Day 89・92とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0113",
+       "review": true
+      },
+      {
+       "id": "e0583",
+       "review": false
+      },
+      {
+       "id": "e0584",
+       "review": false
+      }
+     ]
+    }
+   ]
   }
  ],
  "handoff": {
-  "day": 100,
-  "text": "3巡目の48日目。今日は日程調整（年明け最初の打ち合わせ日を通話の終わりに決める・会議）、相手を楽にする一言（誤ったファイルを送って謝ってきた相手に気にしなくていいと伝える・Teams）、感謝（急ぎのデータ提出に対応してくれた相手にメールで礼を言う・Outlook）を扱った。直近14日の場面×チャネルが全組み合わせで埋まっているため、最終出題が古い順に回した。次回は関係づくり×Teams（Day 90）、進捗共有×Teams（Day 91）、確認・聞き返し×会議（Day 90）、催促・フォロー×Outlook（Day 92）、スモールトーク×Teams（Day 92）から選ぶとよい。今日の「No harm done — ___.」「These things happen.」は e0397（Don't worry too much about ___ for now.）と同じ場面に並べない。「Let's aim for ___.」は e0500（Let's pencil in ___ for now）と意味が近いので同日に出さない。「___ meant we could ___.」は e0497（Thanks to ___, we were able to ___.）と同日に出さない。今回の再出題は e0445・e0480・e0339 とした。優先して再出題する1x項目は e0451・e0173・e0463・e0465・e0475・e0479・e0483・e0484。lifesaver は口語寄りなので、社外の改まったメールでは extremely helpful に置き換えると添えること。"
+  "day": 101,
+  "text": "3巡目の49日目。今日は関係づくり（ベンダー側の新メンバーにTeamsで最初に挨拶する）、確認・聞き返し（音声が不安定な通話で数字や連絡先を聞き返し、復唱する・会議）、催促・フォロー（グループ各社に提出期限をメールでリマインドする・Outlook）を扱った。次回は進捗共有×Teams（Day 91）、スモールトーク×Teams（Day 92）、会議の入り×会議（Day 93）、進捗共有×Outlook（Day 93）、確認・聞き返し×Outlook（Day 93）から選ぶとよい。今日の「Let me read that back to you: ___.」は e0511（Let me make sure I've got this right）・e0082（So, to recap）と機能が近いので同日に出さない。「Could you drop ___ in the chat?」は e0189（I've dropped ___ in the channel）と取り違えやすいので、並べるなら依頼と報告の違いを tone で示す。「We haven't been formally introduced, but ___.」は e0211（I wanted to introduce myself before we ___）と同じ場面に並べない。「Please let us know if ___ is likely to be a problem」は e0572（If it's easier, I can ___）と同日に出さない。今回の再出題は e0451・e0196・e0113 とした。優先して再出題する1x項目は e0173・e0463・e0465・e0475・e0479・e0483・e0484・e0158・e0416。"
  },
- "updated": "2026-12-10T10:11:16.442Z"
+ "updated": "2026-12-11T10:11:36.611Z"
 }
