@@ -922,9 +922,16 @@
    "days": [
     10
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "比較の結果、ひとつが突出していることを示す型。プレゼンや報告で結論を先に示すときに使う。",
+   "examples": [
+    "Compared to last quarter, the ticket volume stands out.",
+    "Compared to the other two vendors, Vendor B stands out in terms of support quality."
+   ],
+   "subs": [
+    "the other regions",
+    "the previous release",
+    "the industry average"
+   ]
   },
   {
    "id": "e0045",
@@ -936,9 +943,16 @@
    "days": [
     10
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "議論を受けて現状と次の一手をまとめる型。会議の後半で話を収束させたいときに使う。",
+   "examples": [
+    "So, where does that leave us? We wait for the vendor's fix.",
+    "So, where does that leave us? In short, we will proceed with option A and revisit the budget in April."
+   ],
+   "subs": [
+    "we go ahead as planned",
+    "we need more data",
+    "we escalate to headquarters"
+   ]
   },
   {
    "id": "e0046",
@@ -951,9 +965,16 @@
     11,
     24
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "合意済みの内容を短く文面で残す型。相手に返信の負担をかけない軽い連絡に向く。",
+   "examples": [
+    "Just a quick note to confirm tomorrow's call at 3.",
+    "Just a quick note to confirm that we have received your invoice for November."
+   ],
+   "subs": [
+    "the new deadline",
+    "the meeting room",
+    "your attendance"
+   ]
   },
   {
    "id": "e0047",
@@ -2874,11 +2895,19 @@
    "channel": "会議",
    "firstDay": 33,
    "days": [
-    33
+    33,
+    102
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "オンライン会議の冒頭で使う定番の雑談の入口。出張中や在宅かどうかが自然に話題になる。米国式の綴りは dialing。",
+   "examples": [
+    "Morning, Tom — where are you dialling in from today?",
+    "It is good to see so many of you. Where is everyone dialling in from today?"
+   ],
+   "subs": [
+    "joining us from",
+    "calling in from",
+    "working from"
+   ]
   },
   {
    "id": "e0174",
@@ -7447,11 +7476,19 @@
    "channel": "Teams",
    "firstDay": 84,
    "days": [
-    84
+    84,
+    102
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "自分の理解を示したうえで確認する型。相手の説明を否定せずに確かめられる。メールでもそのまま使える。",
+   "examples": [
+    "Correct me if I'm wrong, but wasn't the deadline moved to Friday?",
+    "Correct me if I am wrong, but I understand the fee includes on-site support."
+   ],
+   "subs": [
+    "the price includes training",
+    "this only applies to new users",
+    "we need a separate contract"
+   ]
   },
   {
    "id": "e0476",
@@ -7735,11 +7772,19 @@
    "channel": "会議",
    "firstDay": 87,
    "days": [
-    87
+    87,
+    102
    ],
-   "tone": "",
-   "examples": [],
-   "subs": []
+   "tone": "やむを得ない延期を事実として伝える型。had to で「自分たちの判断ではあるが仕方なく」の含みが出る。",
+   "examples": [
+    "We've had to push the demo back to next week.",
+    "Unfortunately, we have had to push the go-live back to early February."
+   ],
+   "subs": [
+    "the training session",
+    "the cut-over",
+    "the review meeting"
+   ]
   },
   {
    "id": "e0496",
@@ -9594,7 +9639,133 @@
     "the file format",
     "the review timing"
    ]
+  },
+  {
+   "id": "e0585",
+   "frame": "It turns out (that) ___.",
+   "ja": "（調べてみたら）ベンダー側でネットワーク設定をやり直す必要があるとわかった、と伝える",
+   "scene": "進捗共有（ベンダー側の設定やり直しで、テスト環境の引き渡しが遅れるとTeamsでグループ会社に伝える・Day 87・91とは別表現）",
+   "channel": "Teams",
+   "firstDay": 102,
+   "days": [
+    102
+   ],
+   "tone": "後から判明した事実を淡々と伝える型。言い訳がましくならず、チャットでもメールでも使える。",
+   "examples": [
+    "It turns out the meeting room is double-booked.",
+    "It turns out that the license renewal requires approval from headquarters."
+   ],
+   "subs": [
+    "the error was on our side",
+    "the file was corrupted",
+    "we need an extra security review"
+   ]
+  },
+  {
+   "id": "e0586",
+   "frame": "Will that cause any issues (for ___) on your end?",
+   "ja": "それでそちら側に何か支障が出るかを尋ねる",
+   "scene": "進捗共有（ベンダー側の設定やり直しで、テスト環境の引き渡しが遅れるとTeamsでグループ会社に伝える・Day 87・91とは別表現）",
+   "channel": "Teams",
+   "firstDay": 102,
+   "days": [
+    102
+   ],
+   "tone": "変更を伝えた直後に、相手側への影響を気づかう一言。メールでは Please let me know if this causes any issues on your end. の形にする。",
+   "examples": [
+    "Will that cause any issues for your team on your end?",
+    "Please let me know if the new date will cause any issues on your end."
+   ],
+   "subs": [
+    "your testers",
+    "the month-end close",
+    "your local rollout"
+   ]
+  },
+  {
+   "id": "e0587",
+   "frame": "I think we've got everyone (we need), so ___.",
+   "ja": "全員そろったようなので始めようと切り出す",
+   "scene": "会議の入り（ベンダーとグループ会社との月例通話で、参加者が揃ったのを確かめ、録画の了承を取って始める・Day 88・93とは別表現）",
+   "channel": "会議",
+   "firstDay": 102,
+   "days": [
+    102
+   ],
+   "tone": "待機から本題へ移る合図。I think で断定を避けるので、遅れて来る人がいても角が立たない。",
+   "examples": [
+    "I think we've got everyone, so let's start.",
+    "I think we have everyone we need, so let us begin with a quick review of last month's actions."
+   ],
+   "subs": [
+    "let's kick off",
+    "I'll hand over to Anna",
+    "let's dive in"
+   ]
+  },
+  {
+   "id": "e0588",
+   "frame": "Is everyone OK if I record this (for ___)?",
+   "ja": "来られなかった人のために録画してよいか全員に確かめる",
+   "scene": "会議の入り（ベンダーとグループ会社との月例通話で、参加者が揃ったのを確かめ、録画の了承を取って始める・Day 88・93とは別表現）",
+   "channel": "会議",
+   "firstDay": 102,
+   "days": [
+    102
+   ],
+   "tone": "録画前に了承を取る型。目的を for ___ で添えると受け入れられやすい。社外が入る会議では必ず一言入れる。",
+   "examples": [
+    "Is everyone OK if I record this for Mark?",
+    "Before we start, is everyone OK if I record this session for those who could not attend?"
+   ],
+   "subs": [
+    "the minutes",
+    "the team in Manila",
+    "future reference"
+   ]
+  },
+  {
+   "id": "e0589",
+   "frame": "I want to make sure I pass on the right information to ___.",
+   "ja": "グループ各社に正しい情報を伝えたいので、と確認の理由を添える",
+   "scene": "確認・聞き返し（ベンダーの保守対応範囲の説明について、自分の解釈が合っているかメールで確かめる・Day 93とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 102,
+   "days": [
+    102
+   ],
+   "tone": "確認の目的を示して、相手に「疑われている」と感じさせない前置き。チャットでは Just want to make sure I tell ___ the right thing. に崩せる。",
+   "examples": [
+    "I want to make sure I pass on the right info to my team.",
+    "Before I share this with the steering committee, I want to make sure I pass on the right information to them."
+   ],
+   "subs": [
+    "our users",
+    "the auditors",
+    "the regional managers"
+   ]
+  },
+  {
+   "id": "e0590",
+   "frame": "Does that mean (that) ___?",
+   "ja": "それはつまり、金曜夜の依頼は月曜に対応されるということか、と言い換えて確かめる",
+   "scene": "確認・聞き返し（ベンダーの保守対応範囲の説明について、自分の解釈が合っているかメールで確かめる・Day 93とは別表現）",
+   "channel": "Outlook",
+   "firstDay": 102,
+   "days": [
+    102
+   ],
+   "tone": "相手の言葉を自分の言葉で具体例に置き換えて確かめる型。e0116（When you say ___, do you mean ___?）は語の意味の確認、こちらは帰結の確認に使う。",
+   "examples": [
+    "Does that mean we can skip the second test?",
+    "Does that mean that the current licenses will remain valid until the end of March?"
+   ],
+   "subs": [
+    "we need to resubmit",
+    "the old system stays read-only",
+    "users have to log in again"
+   ]
   }
  ],
- "updated": "2026-12-11T10:11:36.611Z"
+ "updated": "2026-12-12T10:11:28.994Z"
 }

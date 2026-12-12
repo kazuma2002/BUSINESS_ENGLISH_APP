@@ -1,7 +1,7 @@
 {
  "version": 1,
  "app": "Daily Business English",
- "latestDay": 101,
+ "latestDay": 102,
  "days": [
   {
    "day": 1,
@@ -5649,11 +5649,72 @@
      ]
     }
    ]
+  },
+  {
+   "day": 102,
+   "date": "2026-12-12",
+   "file": "days/day-102.json",
+   "scenes": [
+    {
+     "title": "進捗共有（ベンダー側の設定やり直しで、テスト環境の引き渡しが遅れるとTeamsでグループ会社に伝える・Day 87・91とは別表現）",
+     "channel": "Teams",
+     "expr": [
+      {
+       "id": "e0585",
+       "review": false
+      },
+      {
+       "id": "e0495",
+       "review": true
+      },
+      {
+       "id": "e0586",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "会議の入り（ベンダーとグループ会社との月例通話で、参加者が揃ったのを確かめ、録画の了承を取って始める・Day 88・93とは別表現）",
+     "channel": "会議",
+     "expr": [
+      {
+       "id": "e0173",
+       "review": true
+      },
+      {
+       "id": "e0587",
+       "review": false
+      },
+      {
+       "id": "e0588",
+       "review": false
+      }
+     ]
+    },
+    {
+     "title": "確認・聞き返し（ベンダーの保守対応範囲の説明について、自分の解釈が合っているかメールで確かめる・Day 93とは別表現）",
+     "channel": "Outlook",
+     "expr": [
+      {
+       "id": "e0589",
+       "review": false
+      },
+      {
+       "id": "e0475",
+       "review": true
+      },
+      {
+       "id": "e0590",
+       "review": false
+      }
+     ]
+    }
+   ]
   }
  ],
  "handoff": {
-  "day": 101,
-  "text": "3巡目の49日目。今日は関係づくり（ベンダー側の新メンバーにTeamsで最初に挨拶する）、確認・聞き返し（音声が不安定な通話で数字や連絡先を聞き返し、復唱する・会議）、催促・フォロー（グループ各社に提出期限をメールでリマインドする・Outlook）を扱った。次回は進捗共有×Teams（Day 91）、スモールトーク×Teams（Day 92）、会議の入り×会議（Day 93）、進捗共有×Outlook（Day 93）、確認・聞き返し×Outlook（Day 93）から選ぶとよい。今日の「Let me read that back to you: ___.」は e0511（Let me make sure I've got this right）・e0082（So, to recap）と機能が近いので同日に出さない。「Could you drop ___ in the chat?」は e0189（I've dropped ___ in the channel）と取り違えやすいので、並べるなら依頼と報告の違いを tone で示す。「We haven't been formally introduced, but ___.」は e0211（I wanted to introduce myself before we ___）と同じ場面に並べない。「Please let us know if ___ is likely to be a problem」は e0572（If it's easier, I can ___）と同日に出さない。今回の再出題は e0451・e0196・e0113 とした。優先して再出題する1x項目は e0173・e0463・e0465・e0475・e0479・e0483・e0484・e0158・e0416。"
+  "day": 102,
+  "text": "3巡目の50日目。今日は進捗共有（テスト環境の引き渡しの遅れをTeamsで伝える）、会議の入り（月例通話で参加者の揃いを確かめ、録画の了承を取って始める・会議）、確認・聞き返し（ベンダーの保守範囲の説明について解釈が合っているかメールで確かめる・Outlook）を扱った。次回はスモールトーク×Teams（Day 92）、進捗共有×Outlook（Day 93）、関係づくり×会議（Day 94）、会議の締め×Teams（Day 94）、スモールトーク×会議（Day 94）から選ぶとよい。今日の「Does that mean ___?」は e0116（When you say ___, do you mean ___?）・e0325（Am I right in thinking ___?）と取り違えやすいので同日に出さない。「I think we've got everyone, so ___」は e0281（Let's give it another minute or two for ___ to join）・e0174（we should probably get started）と同じ場面に並べない。「It turns out (that) ___」は e0197（We've hit a bit of a snag with ___）と組み合わせると自然な遅延報告になるので、再出題時は並べてもよい。今回の再出題は e0495・e0173・e0475 とした。優先して再出題する1x項目は e0463・e0465・e0479・e0483・e0484・e0158・e0416・e0496・e0281。"
  },
- "updated": "2026-12-11T10:11:36.611Z"
+ "updated": "2026-12-12T10:11:28.994Z"
 }
